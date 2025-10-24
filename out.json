@@ -1,0 +1,1770 @@
+{
+  "headings": [
+    {
+      "page_start": 10,
+      "bbox": [
+        84.95899963378906,
+        107.9467544555664,
+        245.0240936279297,
+        125.8436508178711
+      ],
+      "title": "MCỤHCƯLƠỤNCG 1 - ĐẶT VẤN ĐỀ",
+      "title_raw": "CHƯƠNG 1 - ĐẶT VẤN ĐỀ",
+      "match_score": 0.875,
+      "toc_ref": {
+        "page_hint": 10,
+        "toc_text": "MCỤHCƯLƠỤNCG 1 - ĐẶT VẤN ĐỀ ... 10"
+      }
+    },
+    {
+      "page_start": 10,
+      "bbox": [
+        78.0,
+        139.38775634765625,
+        545.3871459960938,
+        336.4127197265625
+      ],
+      "title": "1. 1Bốicảnh,vấnđề",
+      "title_raw": "1.1 Bối cảnh, vấn đề",
+      "match_score": 0.8735,
+      "toc_ref": {
+        "page_hint": 10,
+        "toc_text": "    1.1Bốicảnh,vấnđề ... 10"
+      }
+    },
+    {
+      "page_start": 10,
+      "bbox": [
+        78.0,
+        346.62774658203125,
+        542.3939819335938,
+        454.0126953125
+      ],
+      "title": "1. 2Giảiphápđềra",
+      "title_raw": "1.2 Giải pháp đềra",
+      "match_score": 0.8887,
+      "toc_ref": {
+        "page_hint": 10,
+        "toc_text": "    1.2Giảiphápđềra ... 10"
+      }
+    },
+    {
+      "page_start": 10,
+      "bbox": [
+        78.0,
+        464.2277526855469,
+        247.67990112304688,
+        496.85272216796875
+      ],
+      "title": "1. 3Môtảhệthốngtổngquan",
+      "title_raw": "1.3 Mô tảhệthống tổng quan",
+      "match_score": 0.9196,
+      "toc_ref": {
+        "page_hint": 10,
+        "toc_text": "    1.3Môtảhệthốngtổngquan ... 10"
+      }
+    },
+    {
+      "page_start": 11,
+      "bbox": [
+        84.95899963378906,
+        167.22775268554688,
+        199.4340057373047,
+        185.12464904785156
+      ],
+      "title": "1. 4Cấutrúcbáocáo",
+      "title_raw": "1.4 Cấu trúc báo cáo",
+      "match_score": 0.8735,
+      "toc_ref": {
+        "page_hint": 11,
+        "toc_text": "    1.4Cấutrúcbáocáo ... 11"
+      }
+    },
+    {
+      "page_start": 12,
+      "bbox": [
+        84.95899963378906,
+        122.8277587890625,
+        311.3805847167969,
+        140.7246551513672
+      ],
+      "title": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG",
+      "title_raw": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG",
+      "match_score": 1.0,
+      "toc_ref": {
+        "page_hint": 12,
+        "toc_text": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG ... 12"
+      }
+    },
+    {
+      "page_start": 12,
+      "bbox": [
+        78.0,
+        154.2677459716797,
+        545.7461547851562,
+        652.8527221679688
+      ],
+      "title": "2. 1Kiếnthứcvềkiếntrúcphầnmềm",
+      "title_raw": "2.1 Kiến thức vềkiến trúc phần mềm",
+      "match_score": 0.9167,
+      "toc_ref": {
+        "page_hint": 12,
+        "toc_text": "    2.1Kiếnthứcvềkiếntrúcphầnmềm ... 12"
+      }
+    },
+    {
+      "page_start": 12,
+      "bbox": [
+        78.0,
+        154.2677459716797,
+        545.7461547851562,
+        652.8527221679688
+      ],
+      "title": "2. 2Kiếnthứcvềtrítuệnhântạoliênquanđếnđềtài",
+      "title_raw": "2.2 Kiến thức vềtrí tuệnhân tạo liên quan đến đềtài",
+      "match_score": 0.9291,
+      "toc_ref": {
+        "page_hint": 12,
+        "toc_text": "    2.2Kiếnthứcvềtrítuệnhântạoliênquanđếnđềtài ... 12"
+      }
+    },
+    {
+      "page_start": 12,
+      "bbox": [
+        84.95899963378906,
+        663.7454833984375,
+        323.02734375,
+        681.2020874023438
+      ],
+      "title": "CHƯƠNG 3 - PHÂN TÍCH HỆ THỐNG",
+      "title_raw": "CHƯƠNG 3 - PHÂN TÍCH HỆTHỐNG",
+      "match_score": 0.9825,
+      "toc_ref": {
+        "page_hint": 12,
+        "toc_text": "CHƯƠNG 3 - PHÂN TÍCH HỆ THỐNG ... 12"
+      }
+    },
+    {
+      "page_start": 12,
+      "bbox": [
+        78.0,
+        695.1067504882812,
+        312.6984558105469,
+        772.4927368164062
+      ],
+      "title": "3. 1Thuthậpyêucầu",
+      "title_raw": "3.1 Thu thập yêu cầu",
+      "match_score": 0.8735,
+      "toc_ref": {
+        "page_hint": 12,
+        "toc_text": "    3.1Thuthậpyêucầu ... 12"
+      }
+    },
+    {
+      "page_start": 13,
+      "bbox": [
+        78.0,
+        244.9877471923828,
+        536.9768676757812,
+        531.6527099609375
+      ],
+      "title": "3. 2Yêucầuchứcnăng",
+      "title_raw": "3.2 Yêu cầu chức năng",
+      "match_score": 0.8833,
+      "toc_ref": {
+        "page_hint": 13,
+        "toc_text": "    3.2Yêucầuchứcnăng ... 13"
+      }
+    },
+    {
+      "page_start": 13,
+      "bbox": [
+        78.0,
+        541.98779296875,
+        544.4271850585938,
+        638.4526977539062
+      ],
+      "title": "3. 3Yêucầuphichứcnăng",
+      "title_raw": "3.3 Yêu cầu phi chức năng",
+      "match_score": 0.8872,
+      "toc_ref": {
+        "page_hint": 13,
+        "toc_text": "    3.3Yêucầuphichứcnăng ... 13"
+      }
+    },
+    {
+      "page_start": 13,
+      "bbox": [
+        84.95899963378906,
+        651.5467529296875,
+        355.0802001953125,
+        669.443603515625
+      ],
+      "title": "3. 4BiểuđồUsecasetổngquátvàmôtảtácnhân",
+      "title_raw": "3.4 Biểu đồUse case tổng quát và mô tảtác nhân",
+      "match_score": 0.9142,
+      "toc_ref": {
+        "page_hint": 13,
+        "toc_text": "    3.4BiểuđồUsecasetổngquátvàmôtảtácnhân ... 13"
+      }
+    },
+    {
+      "page_start": 14,
+      "bbox": [
+        84.95899963378906,
+        756.6677856445312,
+        205.05447387695312,
+        774.564697265625
+      ],
+      "title": "3. 5MôtảcácUsecase",
+      "title_raw": "3.5 Mô tảcác Usecase",
+      "match_score": 0.9071,
+      "toc_ref": {
+        "page_hint": 14,
+        "toc_text": "    3.5MôtảcácUsecase ... 14"
+      }
+    },
+    {
+      "page_start": 20,
+      "bbox": [
+        78.0,
+        464.70672607421875,
+        230.63235473632812,
+        497.21270751953125
+      ],
+      "title": "3. 6Biểuđồhoạtđộng",
+      "title_raw": "3.6 Biểu đồhoạt động",
+      "match_score": 0.9071,
+      "toc_ref": {
+        "page_hint": 20,
+        "toc_text": "    3.6Biểuđồhoạtđộng ... 20"
+      }
+    },
+    {
+      "page_start": 21,
+      "bbox": [
+        78.0,
+        575.8277587890625,
+        488.5068664550781,
+        608.4526977539062
+      ],
+      "title": "3. 7Tổngkếtchương",
+      "title_raw": "3.7 Tổng kết chương",
+      "match_score": 0.8985,
+      "toc_ref": {
+        "page_hint": 21,
+        "toc_text": "    3.7Tổngkếtchương ... 21"
+      }
+    },
+    {
+      "page_start": 22,
+      "bbox": [
+        84.95899963378906,
+        137.8277587890625,
+        378.340576171875,
+        155.7246551513672
+      ],
+      "title": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾ HỆ THỐNG",
+      "title_raw": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾHỆTHỐNG",
+      "match_score": 0.973,
+      "toc_ref": {
+        "page_hint": 22,
+        "toc_text": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾ HỆ THỐNG ... 22"
+      }
+    },
+    {
+      "page_start": 22,
+      "bbox": [
+        84.95899963378906,
+        169.2677459716797,
+        205.89584350585938,
+        187.16464233398438
+      ],
+      "title": "4. 1Kiếntrúctổngthể",
+      "title_raw": "4.1 Kiến trúc tổng thể",
+      "match_score": 0.8921,
+      "toc_ref": {
+        "page_hint": 22,
+        "toc_text": "    4.1Kiếntrúctổngthể ... 22"
+      }
+    },
+    {
+      "page_start": 23,
+      "bbox": [
+        78.0,
+        327.7877502441406,
+        325.77685546875,
+        360.4127197265625
+      ],
+      "title": "4. 2Biểuđồtuầntự(tốithiểu4Usecase)",
+      "title_raw": "4.2 Biểu đồtuần tự(tối thiểu 4 Use case)",
+      "match_score": 0.9232,
+      "toc_ref": {
+        "page_hint": 23,
+        "toc_text": "    4.2Biểuđồtuầntự(tốithiểu4Usecase) ... 23"
+      }
+    },
+    {
+      "page_start": 26,
+      "bbox": [
+        84.95899963378906,
+        428.34674072265625,
+        223.80020141601562,
+        446.24365234375
+      ],
+      "title": "4. 3Thiếtkếcơsởdữliệu",
+      "title_raw": "4.3 Thiết kếcơ sởdữliệu",
+      "match_score": 0.928,
+      "toc_ref": {
+        "page_hint": 26,
+        "toc_text": "    4.3Thiếtkếcơsởdữliệu ... 26"
+      }
+    },
+    {
+      "page_start": 27,
+      "bbox": [
+        78.0,
+        122.34675598144531,
+        458.6265563964844,
+        154.85269165039062
+      ],
+      "title": "4. 4Tổngkếtchương",
+      "title_raw": "4.4 Tổng kết chương",
+      "match_score": 0.8985,
+      "toc_ref": {
+        "page_hint": 27,
+        "toc_text": "    4.4Tổngkếtchương ... 27"
+      }
+    },
+    {
+      "page_start": 28,
+      "bbox": [
+        84.95899963378906,
+        122.8277587890625,
+        344.2769470214844,
+        140.7246551513672
+      ],
+      "title": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI",
+      "title_raw": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI",
+      "match_score": 1.0,
+      "toc_ref": {
+        "page_hint": 28,
+        "toc_text": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI ... 28"
+      }
+    },
+    {
+      "page_start": 28,
+      "bbox": [
+        78.0,
+        154.2677459716797,
+        545.2749633789062,
+        530.6926879882812
+      ],
+      "title": "5. 1Yêucầuvàphươngphápxâydựng",
+      "title_raw": "5.1 Yêu cầu và phương pháp xây dựng",
+      "match_score": 0.9025,
+      "toc_ref": {
+        "page_hint": 28,
+        "toc_text": "    5.1Yêucầuvàphươngphápxâydựng ... 28"
+      }
+    },
+    {
+      "page_start": 28,
+      "bbox": [
+        78.0,
+        541.0277709960938,
+        542.754638671875,
+        767.8126831054688
+      ],
+      "title": "5. 2Đặctảquátrìnhxâydựngvàkiếntrúcsửdụng",
+      "title_raw": "5.2 Đặc tảquá trình xây dựng và kiến trúc sửdụng",
+      "match_score": 0.9206,
+      "toc_ref": {
+        "page_hint": 28,
+        "toc_text": "    5.2Đặctảquátrìnhxâydựngvàkiếntrúcsửdụng ... 28"
+      }
+    },
+    {
+      "page_start": 29,
+      "bbox": [
+        78.0,
+        152.22775268554688,
+        539.8713989257812,
+        274.4927062988281
+      ],
+      "title": "5. 3Lýdolựachọnphươngpháp",
+      "title_raw": "5.3 Lý do lựa chọn phương pháp",
+      "match_score": 0.8962,
+      "toc_ref": {
+        "page_hint": 29,
+        "toc_text": "    5.3Lýdolựachọnphươngpháp ... 29"
+      }
+    },
+    {
+      "page_start": 29,
+      "bbox": [
+        78.0,
+        284.8277282714844,
+        545.274658203125,
+        466.85272216796875
+      ],
+      "title": "5. 4Mộtsốgiớihạncủahệthốngvàgiảipháp",
+      "title_raw": "5.4 Một sốgiới hạn của hệthống và giải pháp",
+      "match_score": 0.9184,
+      "toc_ref": {
+        "page_hint": 29,
+        "toc_text": "    5.4Mộtsốgiớihạncủahệthốngvàgiảipháp ... 29"
+      }
+    },
+    {
+      "page_start": 29,
+      "bbox": [
+        78.0,
+        478.62774658203125,
+        543.114990234375,
+        572.0927124023438
+      ],
+      "title": "5. 5Tổngkếtchương5",
+      "title_raw": "5.5 Tổng kết chương 5",
+      "match_score": 0.8833,
+      "toc_ref": {
+        "page_hint": 29,
+        "toc_text": "    5.5Tổngkếtchương5 ... 29"
+      }
+    },
+    {
+      "page_start": 30,
+      "bbox": [
+        84.95899963378906,
+        122.8277587890625,
+        307.06158447265625,
+        140.7246551513672
+      ],
+      "title": "CHƯƠNG 6 - KIỂM THỬ HỆ THỐNG",
+      "title_raw": "CHƯƠNG 6 - KIỂM THỬHỆTHỐNG",
+      "match_score": 0.963,
+      "toc_ref": {
+        "page_hint": 30,
+        "toc_text": "CHƯƠNG 6 - KIỂM THỬ HỆ THỐNG ... 30"
+      }
+    },
+    {
+      "page_start": 30,
+      "bbox": [
+        78.0,
+        154.2677459716797,
+        442.6482238769531,
+        202.0436553955078
+      ],
+      "title": "6. 1Kiểmthửgiaodiện",
+      "title_raw": "6.1 Kiểm thửgiao diện",
+      "match_score": 0.9149,
+      "toc_ref": {
+        "page_hint": 30,
+        "toc_text": "    6.1Kiểmthửgiaodiện ... 30"
+      }
+    },
+    {
+      "page_start": 30,
+      "bbox": [
+        78.0,
+        346.62774658203125,
+        525.8289184570312,
+        483.8927001953125
+      ],
+      "title": "6. 2Kiểmthửhệthống",
+      "title_raw": "6.2 Kiểm thửhệthống",
+      "match_score": 0.9324,
+      "toc_ref": {
+        "page_hint": 30,
+        "toc_text": "    6.2Kiểmthửhệthống ... 30"
+      }
+    },
+    {
+      "page_start": 30,
+      "bbox": [
+        84.95899963378906,
+        522.0677490234375,
+        311.6323547363281,
+        539.964599609375
+      ],
+      "title": "6. 3Kiểmthửchứcnăng(40cakiểmthử)",
+      "title_raw": "6.3 Kiểm thửchức năng (40 ca kiểm thử)",
+      "match_score": 0.9157,
+      "toc_ref": {
+        "page_hint": 30,
+        "toc_text": "    6.3Kiểmthửchứcnăng(40cakiểmthử) ... 30"
+      }
+    },
+    {
+      "page_start": 36,
+      "bbox": [
+        84.95899963378906,
+        122.34675598144531,
+        239.27500915527344,
+        140.24365234375
+      ],
+      "title": "6. 4Kiểmthửphichứcnăng",
+      "title_raw": "6.4 Kiểm thửphi chức năng",
+      "match_score": 0.9136,
+      "toc_ref": {
+        "page_hint": 36,
+        "toc_text": "    6.4Kiểmthửphichứcnăng ... 36"
+      }
+    },
+    {
+      "page_start": 36,
+      "bbox": [
+        84.95899963378906,
+        390.187744140625,
+        198.83399963378906,
+        408.08465576171875
+      ],
+      "title": "6. 5Tổngkếtchương",
+      "title_raw": "6.5 Tổng kết chương",
+      "match_score": 0.8985,
+      "toc_ref": {
+        "page_hint": 36,
+        "toc_text": "    6.5Tổngkếtchương ... 36"
+      }
+    },
+    {
+      "page_start": 37,
+      "bbox": [
+        84.95899963378906,
+        122.8277587890625,
+        391.669921875,
+        140.7246551513672
+      ],
+      "title": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+      "title_raw": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+      "match_score": 1.0,
+      "toc_ref": {
+        "page_hint": 37,
+        "toc_text": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN ... 37"
+      }
+    },
+    {
+      "page_start": 37,
+      "bbox": [
+        84.95899963378906,
+        154.2677459716797,
+        152.52020263671875,
+        172.16464233398438
+      ],
+      "title": "7. 1Kếtluận",
+      "title_raw": "7.1 Kết luận",
+      "match_score": 0.85,
+      "toc_ref": {
+        "page_hint": 37,
+        "toc_text": "    7.1Kếtluận ... 37"
+      }
+    },
+    {
+      "page_start": 37,
+      "bbox": [
+        78.0,
+        735.3067626953125,
+        258.1171875,
+        767.8126831054688
+      ],
+      "title": "7. 2Hướngpháttriển",
+      "title_raw": "7.2 Hướng phát triển",
+      "match_score": 0.9071,
+      "toc_ref": {
+        "page_hint": 37,
+        "toc_text": "    7.2Hướngpháttriển ... 37"
+      }
+    }
+  ],
+  "flow_by_page": {
+    "1": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          61.901289282836416,
+          47.99088059276147,
+          561.6702256244963,
+          794.2490738102023
+        ],
+        "meta": {
+          "rows": 7,
+          "cols": 7
+        }
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "2": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "3": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "4": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.45809830781627,
+          501.2647477913936,
+          551.353344077357,
+          701.1467654602451
+        ],
+        "meta": {
+          "rows": 5,
+          "cols": 4
+        }
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "5": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "6": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "7": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "8": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "9": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          484.22798518096323,
+          560.950443190975,
+          686.269592476489
+        ],
+        "meta": {
+          "rows": 6,
+          "cols": 2
+        }
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "10": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "MCỤHCƯLƠỤNCG 1 - ĐẶT VẤN ĐỀ",
+        "title_raw": "CHƯƠNG 1 - ĐẶT VẤN ĐỀ",
+        "bbox": [
+          84.95899963378906,
+          107.9467544555664,
+          245.0240936279297,
+          125.8436508178711
+        ],
+        "toc_ref": {
+          "page_hint": 10,
+          "toc_text": "MCỤHCƯLƠỤNCG 1 - ĐẶT VẤN ĐỀ ... 10"
+        },
+        "match_score": 0.875
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "1. 1Bốicảnh,vấnđề",
+        "title_raw": "1.1 Bối cảnh, vấn đề",
+        "bbox": [
+          78.0,
+          139.38775634765625,
+          545.3871459960938,
+          336.4127197265625
+        ],
+        "toc_ref": {
+          "page_hint": 10,
+          "toc_text": "    1.1Bốicảnh,vấnđề ... 10"
+        },
+        "match_score": 0.8735
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "1. 2Giảiphápđềra",
+        "title_raw": "1.2 Giải pháp đềra",
+        "bbox": [
+          78.0,
+          346.62774658203125,
+          542.3939819335938,
+          454.0126953125
+        ],
+        "toc_ref": {
+          "page_hint": 10,
+          "toc_text": "    1.2Giảiphápđềra ... 10"
+        },
+        "match_score": 0.8887
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "1. 3Môtảhệthốngtổngquan",
+        "title_raw": "1.3 Mô tảhệthống tổng quan",
+        "bbox": [
+          78.0,
+          464.2277526855469,
+          247.67990112304688,
+          496.85272216796875
+        ],
+        "toc_ref": {
+          "page_hint": 10,
+          "toc_text": "    1.3Môtảhệthốngtổngquan ... 10"
+        },
+        "match_score": 0.9196
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "11": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "1. 4Cấutrúcbáocáo",
+        "title_raw": "1.4 Cấu trúc báo cáo",
+        "bbox": [
+          84.95899963378906,
+          167.22775268554688,
+          199.4340057373047,
+          185.12464904785156
+        ],
+        "toc_ref": {
+          "page_hint": 11,
+          "toc_text": "    1.4Cấutrúcbáocáo ... 11"
+        },
+        "match_score": 0.8735
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "12": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG",
+        "title_raw": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG",
+        "bbox": [
+          84.95899963378906,
+          122.8277587890625,
+          311.3805847167969,
+          140.7246551513672
+        ],
+        "toc_ref": {
+          "page_hint": 12,
+          "toc_text": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG ... 12"
+        },
+        "match_score": 1.0
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "2. 1Kiếnthứcvềkiếntrúcphầnmềm",
+        "title_raw": "2.1 Kiến thức vềkiến trúc phần mềm",
+        "bbox": [
+          78.0,
+          154.2677459716797,
+          545.7461547851562,
+          652.8527221679688
+        ],
+        "toc_ref": {
+          "page_hint": 12,
+          "toc_text": "    2.1Kiếnthứcvềkiếntrúcphầnmềm ... 12"
+        },
+        "match_score": 0.9167
+      },
+      {
+        "kind": "HEADING",
+        "title": "2. 2Kiếnthứcvềtrítuệnhântạoliênquanđếnđềtài",
+        "title_raw": "2.2 Kiến thức vềtrí tuệnhân tạo liên quan đến đềtài",
+        "bbox": [
+          78.0,
+          154.2677459716797,
+          545.7461547851562,
+          652.8527221679688
+        ],
+        "toc_ref": {
+          "page_hint": 12,
+          "toc_text": "    2.2Kiếnthứcvềtrítuệnhântạoliênquanđếnđềtài ... 12"
+        },
+        "match_score": 0.9291
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 3 - PHÂN TÍCH HỆ THỐNG",
+        "title_raw": "CHƯƠNG 3 - PHÂN TÍCH HỆTHỐNG",
+        "bbox": [
+          84.95899963378906,
+          663.7454833984375,
+          323.02734375,
+          681.2020874023438
+        ],
+        "toc_ref": {
+          "page_hint": 12,
+          "toc_text": "CHƯƠNG 3 - PHÂN TÍCH HỆ THỐNG ... 12"
+        },
+        "match_score": 0.9825
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 1Thuthậpyêucầu",
+        "title_raw": "3.1 Thu thập yêu cầu",
+        "bbox": [
+          78.0,
+          695.1067504882812,
+          312.6984558105469,
+          772.4927368164062
+        ],
+        "toc_ref": {
+          "page_hint": 12,
+          "toc_text": "    3.1Thuthậpyêucầu ... 12"
+        },
+        "match_score": 0.8735
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "13": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          75.33722804190168,
+          201.80165289256198,
+          548.4742143432716,
+          283.6261043032203
+        ],
+        "meta": {
+          "rows": 1,
+          "cols": 1
+        }
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 2Yêucầuchứcnăng",
+        "title_raw": "3.2 Yêu cầu chức năng",
+        "bbox": [
+          78.0,
+          244.9877471923828,
+          536.9768676757812,
+          531.6527099609375
+        ],
+        "toc_ref": {
+          "page_hint": 13,
+          "toc_text": "    3.2Yêucầuchứcnăng ... 13"
+        },
+        "match_score": 0.8833
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 3Yêucầuphichứcnăng",
+        "title_raw": "3.3 Yêu cầu phi chức năng",
+        "bbox": [
+          78.0,
+          541.98779296875,
+          544.4271850585938,
+          638.4526977539062
+        ],
+        "toc_ref": {
+          "page_hint": 13,
+          "toc_text": "    3.3Yêucầuphichứcnăng ... 13"
+        },
+        "match_score": 0.8872
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          75.33722804190168,
+          638.2787118837275,
+          402.1184528605963,
+          731.141065830721
+        ],
+        "meta": {
+          "rows": 1,
+          "cols": 1
+        }
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 4BiểuđồUsecasetổngquátvàmôtảtácnhân",
+        "title_raw": "3.4 Biểu đồUse case tổng quát và mô tảtác nhân",
+        "bbox": [
+          84.95899963378906,
+          651.5467529296875,
+          355.0802001953125,
+          669.443603515625
+        ],
+        "toc_ref": {
+          "page_hint": 13,
+          "toc_text": "    3.4BiểuđồUsecasetổngquátvàmôtảtácnhân ... 13"
+        },
+        "match_score": 0.9142
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "14": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          76.7767929089444,
+          111.57879737817042,
+          547.0346494762288,
+          303.7822741521801
+        ],
+        "meta": {
+          "rows": 6,
+          "cols": 4
+        }
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 5MôtảcácUsecase",
+        "title_raw": "3.5 Mô tảcác Usecase",
+        "bbox": [
+          84.95899963378906,
+          756.6677856445312,
+          205.05447387695312,
+          774.564697265625
+        ],
+        "toc_ref": {
+          "page_hint": 14,
+          "toc_text": "    3.5MôtảcácUsecase ... 14"
+        },
+        "match_score": 0.9071
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "15": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          156.4502707324024,
+          561.6702256244963,
+          234.43545169563978
+        ],
+        "meta": {
+          "rows": 5,
+          "cols": 2
+        }
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          340.7352522086064,
+          561.6702256244963,
+          731.141065830721
+        ],
+        "meta": {
+          "rows": 18,
+          "cols": 9
+        }
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "16": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          124.77628954117982,
+          542.7159548751007,
+          262.03020803647763
+        ],
+        "meta": {
+          "rows": 4,
+          "cols": 6
+        }
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          291.78455400398974,
+          561.6702256244963,
+          746.0182388144771
+        ],
+        "meta": {
+          "rows": 16,
+          "cols": 8
+        }
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "17": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          75.34568253063551,
+          561.6702256244963,
+          746.0182388144771
+        ],
+        "meta": {
+          "rows": 25,
+          "cols": 7
+        }
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "18": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          74.38586491878029,
+          561.6702256244963,
+          350.09347392419494
+        ],
+        "meta": {
+          "rows": 12,
+          "cols": 7
+        }
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          379.84781989170705,
+          542.7159548751007,
+          532.4588201766885
+        ],
+        "meta": {
+          "rows": 5,
+          "cols": 6
+        }
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          562.2131661442006,
+          561.6702256244963,
+          746.0182388144771
+        ],
+        "meta": {
+          "rows": 2,
+          "cols": 2
+        }
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "19": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          135.57423767455114,
+          561.6702256244963,
+          243.31376460530066
+        ],
+        "meta": {
+          "rows": 5,
+          "cols": 2
+        }
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          273.06811057281277,
+          561.6702256244963,
+          595.0869193502423
+        ],
+        "meta": {
+          "rows": 14,
+          "cols": 7
+        }
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          639.7184383015104,
+          542.7159548751007,
+          716.263892846965
+        ],
+        "meta": {
+          "rows": 2,
+          "cols": 6
+        }
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "20": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          403.60330578512395,
+          561.6702256244963,
+          746.0182388144771
+        ],
+        "meta": {
+          "rows": 12,
+          "cols": 9
+        }
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 6Biểuđồhoạtđộng",
+        "title_raw": "3.6 Biểu đồhoạt động",
+        "bbox": [
+          78.0,
+          464.70672607421875,
+          230.63235473632812,
+          497.21270751953125
+        ],
+        "toc_ref": {
+          "page_hint": 20,
+          "toc_text": "    3.6Biểuđồhoạtđộng ... 20"
+        },
+        "match_score": 0.9071
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "21": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          77.97643029814665,
+          292.50441721288115,
+          173.46756647864623,
+          746.0182388144771
+        ],
+        "meta": {
+          "rows": 3,
+          "cols": 2
+        }
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          82.77497985495567,
+          293.22428042177256,
+          545.3551571313457,
+          743.8586491878028
+        ],
+        "meta": {
+          "rows": 4,
+          "cols": 2
+        }
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 7Tổngkếtchương",
+        "title_raw": "3.7 Tổng kết chương",
+        "bbox": [
+          78.0,
+          575.8277587890625,
+          488.5068664550781,
+          608.4526977539062
+        ],
+        "toc_ref": {
+          "page_hint": 21,
+          "toc_text": "    3.7Tổngkếtchương ... 21"
+        },
+        "match_score": 0.8985
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "22": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾ HỆ THỐNG",
+        "title_raw": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾHỆTHỐNG",
+        "bbox": [
+          84.95899963378906,
+          137.8277587890625,
+          378.340576171875,
+          155.7246551513672
+        ],
+        "toc_ref": {
+          "page_hint": 22,
+          "toc_text": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾ HỆ THỐNG ... 22"
+        },
+        "match_score": 0.973
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "4. 1Kiếntrúctổngthể",
+        "title_raw": "4.1 Kiến trúc tổng thể",
+        "bbox": [
+          84.95899963378906,
+          169.2677459716797,
+          205.89584350585938,
+          187.16464233398438
+        ],
+        "toc_ref": {
+          "page_hint": 22,
+          "toc_text": "    4.1Kiếntrúctổngthể ... 22"
+        },
+        "match_score": 0.8921
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "23": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "4. 2Biểuđồtuầntự(tốithiểu4Usecase)",
+        "title_raw": "4.2 Biểu đồtuần tự(tối thiểu 4 Use case)",
+        "bbox": [
+          78.0,
+          327.7877502441406,
+          325.77685546875,
+          360.4127197265625
+        ],
+        "toc_ref": {
+          "page_hint": 23,
+          "toc_text": "    4.2Biểuđồtuầntự(tốithiểu4Usecase) ... 23"
+        },
+        "match_score": 0.9232
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "24": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "25": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "26": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "4. 3Thiếtkếcơsởdữliệu",
+        "title_raw": "4.3 Thiết kếcơ sởdữliệu",
+        "bbox": [
+          84.95899963378906,
+          428.34674072265625,
+          223.80020141601562,
+          446.24365234375
+        ],
+        "toc_ref": {
+          "page_hint": 26,
+          "toc_text": "    4.3Thiếtkếcơsởdữliệu ... 26"
+        },
+        "match_score": 0.928
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "27": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "4. 4Tổngkếtchương",
+        "title_raw": "4.4 Tổng kết chương",
+        "bbox": [
+          78.0,
+          122.34675598144531,
+          458.6265563964844,
+          154.85269165039062
+        ],
+        "toc_ref": {
+          "page_hint": 27,
+          "toc_text": "    4.4Tổngkếtchương ... 27"
+        },
+        "match_score": 0.8985
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "28": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI",
+        "title_raw": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI",
+        "bbox": [
+          84.95899963378906,
+          122.8277587890625,
+          344.2769470214844,
+          140.7246551513672
+        ],
+        "toc_ref": {
+          "page_hint": 28,
+          "toc_text": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI ... 28"
+        },
+        "match_score": 1.0
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "5. 1Yêucầuvàphươngphápxâydựng",
+        "title_raw": "5.1 Yêu cầu và phương pháp xây dựng",
+        "bbox": [
+          78.0,
+          154.2677459716797,
+          545.2749633789062,
+          530.6926879882812
+        ],
+        "toc_ref": {
+          "page_hint": 28,
+          "toc_text": "    5.1Yêucầuvàphươngphápxâydựng ... 28"
+        },
+        "match_score": 0.9025
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "5. 2Đặctảquátrìnhxâydựngvàkiếntrúcsửdụng",
+        "title_raw": "5.2 Đặc tảquá trình xây dựng và kiến trúc sửdụng",
+        "bbox": [
+          78.0,
+          541.0277709960938,
+          542.754638671875,
+          767.8126831054688
+        ],
+        "toc_ref": {
+          "page_hint": 28,
+          "toc_text": "    5.2Đặctảquátrìnhxâydựngvàkiếntrúcsửdụng ... 28"
+        },
+        "match_score": 0.9206
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "29": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "5. 3Lýdolựachọnphươngpháp",
+        "title_raw": "5.3 Lý do lựa chọn phương pháp",
+        "bbox": [
+          78.0,
+          152.22775268554688,
+          539.8713989257812,
+          274.4927062988281
+        ],
+        "toc_ref": {
+          "page_hint": 29,
+          "toc_text": "    5.3Lýdolựachọnphươngpháp ... 29"
+        },
+        "match_score": 0.8962
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "5. 4Mộtsốgiớihạncủahệthốngvàgiảipháp",
+        "title_raw": "5.4 Một sốgiới hạn của hệthống và giải pháp",
+        "bbox": [
+          78.0,
+          284.8277282714844,
+          545.274658203125,
+          466.85272216796875
+        ],
+        "toc_ref": {
+          "page_hint": 29,
+          "toc_text": "    5.4Mộtsốgiớihạncủahệthốngvàgiảipháp ... 29"
+        },
+        "match_score": 0.9184
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "5. 5Tổngkếtchương5",
+        "title_raw": "5.5 Tổng kết chương 5",
+        "bbox": [
+          78.0,
+          478.62774658203125,
+          543.114990234375,
+          572.0927124023438
+        ],
+        "toc_ref": {
+          "page_hint": 29,
+          "toc_text": "    5.5Tổngkếtchương5 ... 29"
+        },
+        "match_score": 0.8833
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "30": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 6 - KIỂM THỬ HỆ THỐNG",
+        "title_raw": "CHƯƠNG 6 - KIỂM THỬHỆTHỐNG",
+        "bbox": [
+          84.95899963378906,
+          122.8277587890625,
+          307.06158447265625,
+          140.7246551513672
+        ],
+        "toc_ref": {
+          "page_hint": 30,
+          "toc_text": "CHƯƠNG 6 - KIỂM THỬ HỆ THỐNG ... 30"
+        },
+        "match_score": 0.963
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "6. 1Kiểmthửgiaodiện",
+        "title_raw": "6.1 Kiểm thửgiao diện",
+        "bbox": [
+          78.0,
+          154.2677459716797,
+          442.6482238769531,
+          202.0436553955078
+        ],
+        "toc_ref": {
+          "page_hint": 30,
+          "toc_text": "    6.1Kiểmthửgiaodiện ... 30"
+        },
+        "match_score": 0.9149
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "6. 2Kiểmthửhệthống",
+        "title_raw": "6.2 Kiểm thửhệthống",
+        "bbox": [
+          78.0,
+          346.62774658203125,
+          525.8289184570312,
+          483.8927001953125
+        ],
+        "toc_ref": {
+          "page_hint": 30,
+          "toc_text": "    6.2Kiểmthửhệthống ... 30"
+        },
+        "match_score": 0.9324
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "6. 3Kiểmthửchứcnăng(40cakiểmthử)",
+        "title_raw": "6.3 Kiểm thửchức năng (40 ca kiểm thử)",
+        "bbox": [
+          84.95899963378906,
+          522.0677490234375,
+          311.6323547363281,
+          539.964599609375
+        ],
+        "toc_ref": {
+          "page_hint": 30,
+          "toc_text": "    6.3Kiểmthửchứcnăng(40cakiểmthử) ... 30"
+        },
+        "match_score": 0.9157
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "31": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "32": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "33": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "34": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "35": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "36": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "6. 4Kiểmthửphichứcnăng",
+        "title_raw": "6.4 Kiểm thửphi chức năng",
+        "bbox": [
+          84.95899963378906,
+          122.34675598144531,
+          239.27500915527344,
+          140.24365234375
+        ],
+        "toc_ref": {
+          "page_hint": 36,
+          "toc_text": "    6.4Kiểmthửphichứcnăng ... 36"
+        },
+        "match_score": 0.9136
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "6. 5Tổngkếtchương",
+        "title_raw": "6.5 Tổng kết chương",
+        "bbox": [
+          84.95899963378906,
+          390.187744140625,
+          198.83399963378906,
+          408.08465576171875
+        ],
+        "toc_ref": {
+          "page_hint": 36,
+          "toc_text": "    6.5Tổngkếtchương ... 36"
+        },
+        "match_score": 0.8985
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "37": [
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+        "title_raw": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+        "bbox": [
+          84.95899963378906,
+          122.8277587890625,
+          391.669921875,
+          140.7246551513672
+        ],
+        "toc_ref": {
+          "page_hint": 37,
+          "toc_text": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN ... 37"
+        },
+        "match_score": 1.0
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "7. 1Kếtluận",
+        "title_raw": "7.1 Kết luận",
+        "bbox": [
+          84.95899963378906,
+          154.2677459716797,
+          152.52020263671875,
+          172.16464233398438
+        ],
+        "toc_ref": {
+          "page_hint": 37,
+          "toc_text": "    7.1Kếtluận ... 37"
+        },
+        "match_score": 0.85
+      },
+      {
+        "kind": "TEXT"
+      },
+      {
+        "kind": "HEADING",
+        "title": "7. 2Hướngpháttriển",
+        "title_raw": "7.2 Hướng phát triển",
+        "bbox": [
+          78.0,
+          735.3067626953125,
+          258.1171875,
+          767.8126831054688
+        ],
+        "toc_ref": {
+          "page_hint": 37,
+          "toc_text": "    7.2Hướngpháttriển ... 37"
+        },
+        "match_score": 0.9071
+      },
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "38": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "39": [
+      {
+        "kind": "TEXT"
+      }
+    ],
+    "40": [
+      {
+        "kind": "TEXT"
+      }
+    ]
+  },
+  "options": {
+    "detect_tables": true,
+    "detect_images": true,
+    "heading_collapse_gap": 8.0
+  }
+}

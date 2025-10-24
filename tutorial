@@ -1,0 +1,104 @@
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+pip install pdfplumber
+pip install PyMuPDF
+pip install pandas
+pip install opencv-python
+pip install camelot-py[cv]
+
+python heading_txt.py "D:\extractv3\input\vietlehoang-trang.pdf"
+python v12.py "D:\extractv3\input\vietlehoang-trang.pdf"
+python v12.py "D:\extractv3\input\vietlehoang-trang.pdf" --json
+python v12.py "D:\extractv3\input\vietlehoang-trang.pdf" --pages 1-10
+python heading_txt.py "D:\extractv3\input\thangkieuduc.pdf"
+Lấy ra các heading txt
+
+python heading_json.py --pdf "D:\extractv3\input\tungluuquang.pdf" --toc "D:\extractv3\heading_txt\tungluuquang.txt" --out "D:\extractv3\heading_json\tungluuquang.json"
+python heading_json.py --pdf "D:\extractv3\input\thangkieuduc.pdf" --toc "D:\extractv3\heading_txt\thangkieuduc.txt" --out "D:\extractv3\heading_json\thangkieuduc.json"
+từ heading txt tìm heading dạng json
+
+python selected_heading.py --input "D:\extractv3\heading_json\thangkieuduc.json" --output "D:\extractv3\selected_heading\selected_heading.json"
+
+
+từ heading json tổng lấy ra heading cần tìm thực sự
+
+python selected_pdf.py --pdf "D:\extractv3\input\thangkieuduc.pdf" --json "D:\extractv3\selected_heading\selected_heading.json" --out "D:\extractv3\selected_pdf" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+python selected_pdf.py --pdf "D:\extractv3\input\thangkieuduc.pdf" --json "D:\extractv3\heading_json\thangkieuduc.json" --out "D:\extractv3" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+từ heading cần tìm thực sự cắt pdf đoạn heading đó
+
+python UC_table.py
+từ đoạn pdf bị cắt lấy ra các usecase table từ pdf dạng xlsx
+
+
+
+
+
+prompt_ds.py
+gửi chain prompt cho LLM 
+đồng thời sẽ lấy các usecase table gửi cho LLM nữa.
+khi nhận scenario sẽ chỉ hiện ra scenario còn cái data input test sẽ được lưu ở database; và khi mà người dùng nhấn nút gentest case thì sẽ hiện ra testcase đó
+test_connect_db.py
+các kết quả sẽ được lưu vào trong database này.
+
+
+
+
+
+
+
+
+
+python struc.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc_txt "D:/extractv3/heading_txt/thangkieuduc.txt"
+
+python struc3.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc_txt "D:/extractv3/heading_txt/thangkieuduc.txt"
+
+python struc4.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --detect-tables lattice --detect-images
+
+
+python struc5.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --detect-tables lattice --detect-images --out-json "E:/out.json"
+python struc6.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --detect-tables lattice --detect-images --out-json "E:/out.json"
+
+
+python struc8.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --detect-tables lattice --detect-images --heading-collapse-gap 8.0 --out-json "D:/extractv3/out.json"
+
+python struc9.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --detect-tables lattice --detect-images --out-json "D:/extractv3/out.json"
+
+python struc10.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --detect-tables lattice --detect-images --out-json "D:/extractv3/out/out.json"
+
+
+python struc11.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --detect-tables lattice --detect-images --between-y-pad 1.0 --ignore-top-mm 8 --ignore-bottom-mm 10 --min-word-len 2 --out-json "D:/extractv3/out/out11.json"
+python struc11.py --pdf "D:/extractv3/input/tungluuquang.pdf" --toc "D:/extractv3/heading_txt/tungluuquang.txt" --detect-tables lattice --detect-images --between-y-pad 1.0 --ignore-top-mm 8 --ignore-bottom-mm 10 --min-word-len 2 --out-json "D:/extractv3/out/tungluuquang11.json"
+
+
+
+python struc13.py --pdf "D:/extractv3/input/tungluuquang.pdf" --toc "D:/extractv3/heading_txt/tungluuquang.txt" --detect-tables lattice --detect-images --prefer-table-over-image --between-y-pad 1.0 --ignore-top-mm 8 --ignore-bottom-mm 10 --min-word-len 2 --out-json "D:/extractv3/out/tungluuquang13.json"
+python struc13.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --detect-tables lattice --detect-images --prefer-table-over-image --between-y-pad 1.0 --ignore-top-mm 8 --ignore-bottom-mm 10 --min-word-len 2 --out-json "D:/extractv3/out/thangkieuduc13.json"
+
+
+
+
+python struc14.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --detect-tables lattice --detect-images --prefer-table-over-image --out-json "D:/extractv3/out/thangkieuduc14.json"
+
+python struc14.py --pdf "D:/extractv3/input/tungluuquang.pdf" --toc "D:/extractv3/heading_txt/tungluuquang.txt" --detect-tables lattice --detect-images --prefer-table-over-image --out-json "D:/extractv3/out/tungluuquang14.json"
+
+
+
+python struc15.py --pdf "D:/extractv3/input/tungluuquang.pdf" --toc "D:/extractv3/heading_txt/tungluuquang.txt" --detect-tables lattice --detect-images --prefer-table-over-image --table-on-image-overlap-threshold 0.5 --image-inside-table-overlap-threshold 0.35 --require-image-center-inside-table --min-image-size 20 --out-json "D:/extractv3/out/tungluuquang15.json"
+
+python struc16.py --pdf "D:/extractv3/input/tungluuquang.pdf" --toc "D:/extractv3/heading_txt/tungluuquang.txt" --detect-tables lattice --detect-images --prefer-table-over-image --table-on-image-overlap-threshold 0.5 --image-inside-table-overlap-threshold 0.35 --require-image-center-inside-table --table-page-cover-frac 0.8 --table-edge-margin-pt 12 --min-image-size 20 --out-json "D:/extractv3/out/tungluuquang16.json"
+
+python struc16.py --pdf "D:/extractv3/input/vietlehoang-trang.pdf" --toc "D:/extractv3/heading_txt/vietlehoang-trang.txt" --detect-tables lattice --detect-images --prefer-table-over-image --table-on-image-overlap-threshold 0.5 --image-inside-table-overlap-threshold 0.35 --require-image-center-inside-table --table-page-cover-frac 0.8 --table-edge-margin-pt 12 --min-image-size 20 --out-json "D:/extractv3/out/vietlehoang-trang16.json"
+
+
+python struc17_improved.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --detect-tables lattice --detect-images --prefer-table-over-image --out-json "D:/extractv3/out/vietlehoang-trang16.json"
+
+
+python struc18_v11_with_headings_v1.py --pdf "D:/extractv3/input/thangkieuduc.pdf" --toc "D:/extractv3/heading_txt/thangkieuduc.txt" --include-content --out-json "D:/extractv3/out/thangkieuduc18_corrected.json"
+
+
+
+
+
+
+

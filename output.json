@@ -1,0 +1,2878 @@
+{
+  "headings": [
+    {
+      "page_start": 10,
+      "bbox": [
+        84.95899963378906,
+        107.9467544555664,
+        245.0240936279297,
+        125.8436508178711
+      ],
+      "title": "MCỤHCƯLƠỤNCG 1 - ĐẶT VẤN ĐỀ",
+      "title_raw": "CHƯƠNG 1 - ĐẶT VẤN ĐỀ",
+      "match_score": 0.925,
+      "toc_ref": {
+        "page_hint": 10,
+        "toc_text": "MCỤHCƯLƠỤNCG 1 - ĐẶT VẤN ĐỀ ... 10"
+      }
+    },
+    {
+      "page_start": 10,
+      "bbox": [
+        84.95899963378906,
+        139.38775634765625,
+        196.17684936523438,
+        157.28465270996094
+      ],
+      "title": "1. 1Bốicảnh,vấnđề",
+      "title_raw": "1.1 Bối cảnh, vấn đề",
+      "match_score": 0.9887,
+      "toc_ref": {
+        "page_hint": 10,
+        "toc_text": "    1.1Bốicảnh,vấnđề ... 10"
+      }
+    },
+    {
+      "page_start": 10,
+      "bbox": [
+        84.95899963378906,
+        346.62774658203125,
+        191.514404296875,
+        364.524658203125
+      ],
+      "title": "1. 2Giảiphápđềra",
+      "title_raw": "1.2 Giải pháp đềra",
+      "match_score": 1.0167,
+      "toc_ref": {
+        "page_hint": 10,
+        "toc_text": "    1.2Giảiphápđềra ... 10"
+      }
+    },
+    {
+      "page_start": 10,
+      "bbox": [
+        84.95899963378906,
+        464.2277526855469,
+        247.67990112304688,
+        482.1246643066406
+      ],
+      "title": "1. 3Môtảhệthốngtổngquan",
+      "title_raw": "1.3 Mô tảhệthống tổng quan",
+      "match_score": 1.0389,
+      "toc_ref": {
+        "page_hint": 10,
+        "toc_text": "    1.3Môtảhệthốngtổngquan ... 10"
+      }
+    },
+    {
+      "page_start": 11,
+      "bbox": [
+        84.95899963378906,
+        167.22775268554688,
+        199.4340057373047,
+        185.12464904785156
+      ],
+      "title": "1. 4Cấutrúcbáocáo",
+      "title_raw": "1.4 Cấu trúc báo cáo",
+      "match_score": 0.9985,
+      "toc_ref": {
+        "page_hint": 11,
+        "toc_text": "    1.4Cấutrúcbáocáo ... 11"
+      }
+    },
+    {
+      "page_start": 12,
+      "bbox": [
+        84.95899963378906,
+        122.8277587890625,
+        311.3805847167969,
+        140.7246551513672
+      ],
+      "title": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG",
+      "title_raw": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG",
+      "match_score": 1.05,
+      "toc_ref": {
+        "page_hint": 12,
+        "toc_text": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG ... 12"
+      }
+    },
+    {
+      "page_start": 12,
+      "bbox": [
+        84.95899963378906,
+        154.2677459716797,
+        290.6273498535156,
+        172.16464233398438
+      ],
+      "title": "2. 1Kiếnthứcvềkiếntrúcphầnmềm",
+      "title_raw": "2.1 Kiến thức vềkiến trúc phần mềm",
+      "match_score": 1.0314,
+      "toc_ref": {
+        "page_hint": 12,
+        "toc_text": "    2.1Kiếnthứcvềkiếntrúcphầnmềm ... 12"
+      }
+    },
+    {
+      "page_start": 12,
+      "bbox": [
+        78.0,
+        214.23495483398438,
+        350.9871520996094,
+        231.6527099609375
+      ],
+      "title": "2. 2Kiếnthứcvềtrítuệnhântạoliênquanđếnđềtài",
+      "title_raw": "2.2 Kiến thức vềtrí tuệnhân tạo liên quan đến đềtài",
+      "match_score": 1.0389,
+      "toc_ref": {
+        "page_hint": 12,
+        "toc_text": "    2.2Kiếnthứcvềtrítuệnhântạoliênquanđếnđềtài ... 12"
+      }
+    },
+    {
+      "page_start": 12,
+      "bbox": [
+        84.95899963378906,
+        663.7454833984375,
+        323.02734375,
+        681.2020874023438
+      ],
+      "title": "CHƯƠNG 3 - PHÂN TÍCH HỆ THỐNG",
+      "title_raw": "CHƯƠNG 3 - PHÂN TÍCH HỆTHỐNG",
+      "match_score": 1.0325,
+      "toc_ref": {
+        "page_hint": 12,
+        "toc_text": "CHƯƠNG 3 - PHÂN TÍCH HỆ THỐNG ... 12"
+      }
+    },
+    {
+      "page_start": 12,
+      "bbox": [
+        84.95899963378906,
+        695.1067504882812,
+        201.60018920898438,
+        713.003662109375
+      ],
+      "title": "3. 1Thuthậpyêucầu",
+      "title_raw": "3.1 Thu thập yêu cầu",
+      "match_score": 0.9985,
+      "toc_ref": {
+        "page_hint": 12,
+        "toc_text": "    3.1Thuthậpyêucầu ... 12"
+      }
+    },
+    {
+      "page_start": 13,
+      "bbox": [
+        84.95899963378906,
+        244.9877471923828,
+        210.11500549316406,
+        262.8846435546875
+      ],
+      "title": "3. 2Yêucầuchứcnăng",
+      "title_raw": "3.2 Yêu cầu chức năng",
+      "match_score": 1.0071,
+      "toc_ref": {
+        "page_hint": 13,
+        "toc_text": "    3.2Yêucầuchứcnăng ... 13"
+      }
+    },
+    {
+      "page_start": 13,
+      "bbox": [
+        84.95899963378906,
+        541.98779296875,
+        231.47500610351562,
+        559.8846435546875
+      ],
+      "title": "3. 3Yêucầuphichứcnăng",
+      "title_raw": "3.3 Yêu cầu phi chức năng",
+      "match_score": 1.0071,
+      "toc_ref": {
+        "page_hint": 13,
+        "toc_text": "    3.3Yêucầuphichứcnăng ... 13"
+      }
+    },
+    {
+      "page_start": 13,
+      "bbox": [
+        84.95899963378906,
+        651.5467529296875,
+        355.0802001953125,
+        669.443603515625
+      ],
+      "title": "3. 4BiểuđồUsecasetổngquátvàmôtảtácnhân",
+      "title_raw": "3.4 Biểu đồUse case tổng quát và mô tảtác nhân",
+      "match_score": 1.025,
+      "toc_ref": {
+        "page_hint": 13,
+        "toc_text": "    3.4BiểuđồUsecasetổngquátvàmôtảtácnhân ... 13"
+      }
+    },
+    {
+      "page_start": 14,
+      "bbox": [
+        84.95899963378906,
+        756.6677856445312,
+        205.05447387695312,
+        774.564697265625
+      ],
+      "title": "3. 5MôtảcácUsecase",
+      "title_raw": "3.5 Mô tảcác Usecase",
+      "match_score": 1.0324,
+      "toc_ref": {
+        "page_hint": 14,
+        "toc_text": "    3.5MôtảcácUsecase ... 14"
+      }
+    },
+    {
+      "page_start": 20,
+      "bbox": [
+        84.95899963378906,
+        464.70672607421875,
+        205.19500732421875,
+        482.6036376953125
+      ],
+      "title": "3. 6Biểuđồhoạtđộng",
+      "title_raw": "3.6 Biểu đồhoạt động",
+      "match_score": 1.0324,
+      "toc_ref": {
+        "page_hint": 20,
+        "toc_text": "    3.6Biểuđồhoạtđộng ... 20"
+      }
+    },
+    {
+      "page_start": 21,
+      "bbox": [
+        84.95899963378906,
+        575.8277587890625,
+        198.83399963378906,
+        593.724609375
+      ],
+      "title": "3. 7Tổngkếtchương",
+      "title_raw": "3.7 Tổng kết chương",
+      "match_score": 1.025,
+      "toc_ref": {
+        "page_hint": 21,
+        "toc_text": "    3.7Tổngkếtchương ... 21"
+      }
+    },
+    {
+      "page_start": 22,
+      "bbox": [
+        84.95899963378906,
+        137.8277587890625,
+        378.340576171875,
+        155.7246551513672
+      ],
+      "title": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾ HỆ THỐNG",
+      "title_raw": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾHỆTHỐNG",
+      "match_score": 1.023,
+      "toc_ref": {
+        "page_hint": 22,
+        "toc_text": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾ HỆ THỐNG ... 22"
+      }
+    },
+    {
+      "page_start": 22,
+      "bbox": [
+        84.95899963378906,
+        169.2677459716797,
+        205.89584350585938,
+        187.16464233398438
+      ],
+      "title": "4. 1Kiếntrúctổngthể",
+      "title_raw": "4.1 Kiến trúc tổng thể",
+      "match_score": 1.0149,
+      "toc_ref": {
+        "page_hint": 22,
+        "toc_text": "    4.1Kiếntrúctổngthể ... 22"
+      }
+    },
+    {
+      "page_start": 23,
+      "bbox": [
+        84.95899963378906,
+        327.7877502441406,
+        307.9096984863281,
+        345.6846618652344
+      ],
+      "title": "4. 2Biểuđồtuầntự(tốithiểu4Usecase)",
+      "title_raw": "4.2 Biểu đồtuần tự(tối thiểu 4 Use case)",
+      "match_score": 1.0288,
+      "toc_ref": {
+        "page_hint": 23,
+        "toc_text": "    4.2Biểuđồtuầntự(tốithiểu4Usecase) ... 23"
+      }
+    },
+    {
+      "page_start": 26,
+      "bbox": [
+        84.95899963378906,
+        428.34674072265625,
+        223.80020141601562,
+        446.24365234375
+      ],
+      "title": "4. 3Thiếtkếcơsởdữliệu",
+      "title_raw": "4.3 Thiết kếcơ sởdữliệu",
+      "match_score": 1.05,
+      "toc_ref": {
+        "page_hint": 26,
+        "toc_text": "    4.3Thiếtkếcơsởdữliệu ... 26"
+      }
+    },
+    {
+      "page_start": 27,
+      "bbox": [
+        84.95899963378906,
+        122.34675598144531,
+        198.83399963378906,
+        140.24365234375
+      ],
+      "title": "4. 4Tổngkếtchương",
+      "title_raw": "4.4 Tổng kết chương",
+      "match_score": 1.025,
+      "toc_ref": {
+        "page_hint": 27,
+        "toc_text": "    4.4Tổngkếtchương ... 27"
+      }
+    },
+    {
+      "page_start": 28,
+      "bbox": [
+        84.95899963378906,
+        122.8277587890625,
+        344.2769470214844,
+        140.7246551513672
+      ],
+      "title": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI",
+      "title_raw": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI",
+      "match_score": 1.05,
+      "toc_ref": {
+        "page_hint": 28,
+        "toc_text": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI ... 28"
+      }
+    },
+    {
+      "page_start": 28,
+      "bbox": [
+        84.95899963378906,
+        154.2677459716797,
+        298.43402099609375,
+        172.16464233398438
+      ],
+      "title": "5. 1Yêucầuvàphươngphápxâydựng",
+      "title_raw": "5.1 Yêu cầu và phương pháp xây dựng",
+      "match_score": 1.0167,
+      "toc_ref": {
+        "page_hint": 28,
+        "toc_text": "    5.1Yêucầuvàphươngphápxâydựng ... 28"
+      }
+    },
+    {
+      "page_start": 28,
+      "bbox": [
+        84.95899963378906,
+        541.0277709960938,
+        367.7950134277344,
+        558.9246826171875
+      ],
+      "title": "5. 2Đặctảquátrìnhxâydựngvàkiếntrúcsửdụng",
+      "title_raw": "5.2 Đặc tảquá trình xây dựng và kiến trúc sửdụng",
+      "match_score": 1.031,
+      "toc_ref": {
+        "page_hint": 28,
+        "toc_text": "    5.2Đặctảquátrìnhxâydựngvàkiếntrúcsửdụng ... 28"
+      }
+    },
+    {
+      "page_start": 29,
+      "bbox": [
+        84.95899963378906,
+        152.22775268554688,
+        265.5592041015625,
+        170.12464904785156
+      ],
+      "title": "5. 3Lýdolựachọnphươngpháp",
+      "title_raw": "5.3 Lý do lựa chọn phương pháp",
+      "match_score": 1.0127,
+      "toc_ref": {
+        "page_hint": 29,
+        "toc_text": "    5.3Lýdolựachọnphươngpháp ... 29"
+      }
+    },
+    {
+      "page_start": 29,
+      "bbox": [
+        84.95899963378906,
+        284.8277282714844,
+        336.00018310546875,
+        302.7246398925781
+      ],
+      "title": "5. 4Mộtsốgiớihạncủahệthốngvàgiảipháp",
+      "title_raw": "5.4 Một sốgiới hạn của hệthống và giải pháp",
+      "match_score": 1.03,
+      "toc_ref": {
+        "page_hint": 29,
+        "toc_text": "    5.4Mộtsốgiớihạncủahệthốngvàgiảipháp ... 29"
+      }
+    },
+    {
+      "page_start": 29,
+      "bbox": [
+        84.95899963378906,
+        478.62774658203125,
+        208.6750030517578,
+        496.524658203125
+      ],
+      "title": "5. 5Tổngkếtchương5",
+      "title_raw": "5.5 Tổng kết chương 5",
+      "match_score": 1.0071,
+      "toc_ref": {
+        "page_hint": 29,
+        "toc_text": "    5.5Tổngkếtchương5 ... 29"
+      }
+    },
+    {
+      "page_start": 30,
+      "bbox": [
+        84.95899963378906,
+        122.8277587890625,
+        307.06158447265625,
+        140.7246551513672
+      ],
+      "title": "CHƯƠNG 6 - KIỂM THỬ HỆ THỐNG",
+      "title_raw": "CHƯƠNG 6 - KIỂM THỬHỆTHỐNG",
+      "match_score": 1.013,
+      "toc_ref": {
+        "page_hint": 30,
+        "toc_text": "CHƯƠNG 6 - KIỂM THỬ HỆ THỐNG ... 30"
+      }
+    },
+    {
+      "page_start": 30,
+      "bbox": [
+        84.95899963378906,
+        154.2677459716797,
+        210.84019470214844,
+        172.16464233398438
+      ],
+      "title": "6. 1Kiểmthửgiaodiện",
+      "title_raw": "6.1 Kiểm thửgiao diện",
+      "match_score": 1.0389,
+      "toc_ref": {
+        "page_hint": 30,
+        "toc_text": "    6.1Kiểmthửgiaodiện ... 30"
+      }
+    },
+    {
+      "page_start": 30,
+      "bbox": [
+        84.95899963378906,
+        346.62774658203125,
+        208.6750030517578,
+        364.524658203125
+      ],
+      "title": "6. 2Kiểmthửhệthống",
+      "title_raw": "6.2 Kiểm thửhệthống",
+      "match_score": 1.0591,
+      "toc_ref": {
+        "page_hint": 30,
+        "toc_text": "    6.2Kiểmthửhệthống ... 30"
+      }
+    },
+    {
+      "page_start": 30,
+      "bbox": [
+        84.95899963378906,
+        522.0677490234375,
+        311.6323547363281,
+        539.964599609375
+      ],
+      "title": "6. 3Kiểmthửchứcnăng(40cakiểmthử)",
+      "title_raw": "6.3 Kiểm thửchức năng (40 ca kiểm thử)",
+      "match_score": 1.021,
+      "toc_ref": {
+        "page_hint": 30,
+        "toc_text": "    6.3Kiểmthửchứcnăng(40cakiểmthử) ... 30"
+      }
+    },
+    {
+      "page_start": 36,
+      "bbox": [
+        84.95899963378906,
+        122.34675598144531,
+        239.27500915527344,
+        140.24365234375
+      ],
+      "title": "6. 4Kiểmthửphichứcnăng",
+      "title_raw": "6.4 Kiểm thửphi chức năng",
+      "match_score": 1.0337,
+      "toc_ref": {
+        "page_hint": 36,
+        "toc_text": "    6.4Kiểmthửphichứcnăng ... 36"
+      }
+    },
+    {
+      "page_start": 36,
+      "bbox": [
+        84.95899963378906,
+        390.187744140625,
+        198.83399963378906,
+        408.08465576171875
+      ],
+      "title": "6. 5Tổngkếtchương",
+      "title_raw": "6.5 Tổng kết chương",
+      "match_score": 1.025,
+      "toc_ref": {
+        "page_hint": 36,
+        "toc_text": "    6.5Tổngkếtchương ... 36"
+      }
+    },
+    {
+      "page_start": 37,
+      "bbox": [
+        84.95899963378906,
+        122.8277587890625,
+        391.669921875,
+        140.7246551513672
+      ],
+      "title": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+      "title_raw": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+      "match_score": 1.05,
+      "toc_ref": {
+        "page_hint": 37,
+        "toc_text": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN ... 37"
+      }
+    },
+    {
+      "page_start": 37,
+      "bbox": [
+        84.95899963378906,
+        154.2677459716797,
+        152.52020263671875,
+        172.16464233398438
+      ],
+      "title": "7. 1Kếtluận",
+      "title_raw": "7.1 Kết luận",
+      "match_score": 0.9921,
+      "toc_ref": {
+        "page_hint": 37,
+        "toc_text": "    7.1Kếtluận ... 37"
+      }
+    },
+    {
+      "page_start": 37,
+      "bbox": [
+        84.95899963378906,
+        735.3067626953125,
+        201.84019470214844,
+        753.20361328125
+      ],
+      "title": "7. 2Hướngpháttriển",
+      "title_raw": "7.2 Hướng phát triển",
+      "match_score": 1.0324,
+      "toc_ref": {
+        "page_hint": 37,
+        "toc_text": "    7.2Hướngpháttriển ... 37"
+      }
+    }
+  ],
+  "flow_by_page": {
+    "1": [
+      {
+        "kind": "TEXT",
+        "text_content": "ĐẠI HỌC QUỐC GIA HÀ NỘI TRƯỜNG ĐẠI HỌC CÔNG NGHỆ BÁO CÁO BÀI TẬP LỚN MÔN CÔNG NGHỆPHẦN MỀM CHỦĐỀ: WEBSITE QUẢN LÍ CÔNG VIỆC THÔNG MINH Nhóm sinh viên thực hiện: Họvà tên Giới tính MSV Khoa Kiều Đức Thắng Nam 23021722 CNTT Nguyễn Duy Trường Giang Nam 21020585 ĐTVT Nguyễn ThịThanh Hiền Nữ 23020533 CNTT Nguyễn Việt Sơn Nam 22026518 CNTT Người hướng dẫn: TS. Nguyễn Đức Anh Hà Nội, 2025",
+        "word_count": 74
+      }
+    ],
+    "2": [
+      {
+        "kind": "TEXT",
+        "text_content": "ĐẠI HỌC QUỐC GIA HÀ NỘI TRƯỜNG ĐẠI HỌC CÔNG NGHỆ CHỦĐỀ: WEBSITE QUẢN LÍ CÔNG VIỆC THÔNG MINH Nhóm sinh viên thực hiện: Họvà tên Giới tính MSV Khoa Kiều Đức Thắng Nam 23021722 CNTT Nguyễn Duy Trường Giang Nam 21020585 ĐTVT Nguyễn ThịThanh Hiền Nữ 23020533 CNTT Nguyễn Việt Sơn Nam 22026518 CNTT Người hướng dẫn: TS. Nguyễn Đức Anh",
+        "word_count": 62
+      }
+    ],
+    "3": [
+      {
+        "kind": "TEXT",
+        "text_content": "CAM KẾT Chúng em cam kết toàn bộnội dung của báo cáo này là kết quảlàm việc trung thực, không sao chép từcác nguồn khác. Nếu có bất kỳsai phạm nào, chúng em xin hoàn toàn chịu trách nhiệm. ............................................................................................",
+        "word_count": 40
+      }
+    ],
+    "4": [
+      {
+        "kind": "TEXT",
+        "text_content": "MÔ TẢĐÓNG GÓP CÁC THÀNH VIÊN: MSV Họtên % đóng góp Mô tảđóng góp chính 23021722 Kiều Đức Thắng 20 Viết tài liệu SRS, báo cáo, giao diện đăng nhập. 22026518 Nguyễn Việt Sơn 35 Backend, Frontend ( 30% ) 21020585 Nguyễn Duy Trường Giang 20 Security, JWT 23020533 Nguyễn ThịThanh Hiền 25 Frontend ( 70% )",
+        "word_count": 57
+      }
+    ],
+    "5": [
+      {
+        "kind": "TEXT",
+        "text_content": "MỤC LỤC CHƯƠNG 1 - ĐẶT VẤN ĐỀ.........................................................................................10 1.1 Bối cảnh, vấn đề................................................................................................................................10 1.2 Giải pháp đềra.................................................................................................................................. 10 1.3 Mô tảhệthống tổng quan..................................................................................................................10 1.4 Cấu trúc báo cáo................................................................................................................................11 CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG....................................................................12 2.1 Kiến thức vềkiến trúc phần mềm..................................................................................................... 12 2.2 Kiến thức vềtrí tuệnhân tạo liên quan đến đềtài.............................................................................12 CHƯƠNG 3 - PHÂN TÍCH HỆTHỐNG................................................................ 12 3.1 Thu thập yêu cầu............................................................................................................................... 12 3.2 Yêu cầu chức năng............................................................................................................................ 13 3.3 Yêu cầu phi chức năng......................................................................................................................13 3.4 Biểu đồUse case tổng quát và mô tảtác nhân..................................................................................13 3.5 Mô tảcác Usecase.............................................................................................................................14 3.6 Biểu đồhoạt động..............................................................................................................................20 3.7 Tổng kết chương................................................................................................................................21 CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾHỆTHỐNG............................................... 22 4.1 Kiến trúc tổng thể..............................................................................................................................22 4.2 Biểu đồtuần tự(tối thiểu 4 Use case)............................................................................................... 23 4.3 Thiết kếcơ sởdữliệu........................................................................................................................26 4.4 Tổng kết chương................................................................................................................................27 CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI..........................................................28 5.1 Yêu cầu và phương pháp xây dựng...................................................................................................28 5.2 Đặc tảquá trình xây dựng và kiến trúc sửdụng................................................................................28 5.3 Lý do lựa chọn phương pháp.............................................................................................................29 5.4 Một sốgiới hạn của hệthống và giải pháp........................................................................................29 5.5 Tổng kết chương 5.............................................................................................................................29 CHƯƠNG 6 - KIỂM THỬHỆTHỐNG..................................................................... 30 6.1 Kiểm thửgiao diện............................................................................................................................30 6.2 Kiểm thửhệthống.............................................................................................................................30 6.3 Kiểm thửchức năng (40 ca kiểm thử)...............................................................................................30 6.4 Kiểm thửphi chức năng.................................................................................................................... 36",
+        "word_count": 204
+      }
+    ],
+    "6": [
+      {
+        "kind": "TEXT",
+        "text_content": "6.5 Tổng kết chương................................................................................................................................36 CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN...........................................37 7.1 Kết luận............................................................................................................................................. 37 7.2 Hướng phát triển................................................................................................................................37",
+        "word_count": 21
+      }
+    ],
+    "7": [
+      {
+        "kind": "TEXT",
+        "text_content": "DANH SÁCH HÌNH VẼ STT Tên hình Trang 1 Biểu đồUse case tổng quát 11 2 Biểu đồhoạt động tổng quát 19 3 Kiến trúc tổng thể(Sơ đồ1) 21 4 Kiến trúc tổng thể(Sơ đồ2) 21 5 Biểu đồtuần tựuse case \"Quản lý công việc\" 22 6 Biểu đồtuần tự\"Chatbot\" 22 7 Biểu đồtuần tự\"Quản lý sắp xếp công việc\" 23 8 Biểu đồtuần tự\"Quản lý nhắc nhởcông việc\" 23 9 Biểu đồtuần tự\"Đồng hồPomodoro\" 24 10 Kiến trúc cơ sởdữliệu 24",
+        "word_count": 82
+      }
+    ],
+    "8": [
+      {
+        "kind": "TEXT",
+        "text_content": "DANH SÁCH BẢNG BIỂU STT Tên bảng Trang 1 Dữliệu tổng quát 14 2 Đặc tảchức năng \"Đăng nhập\" 14 3 Dữliệu chức năng \"Đăng nhập\" 15 4 Đặc tảchức năng \"Đăng ký\" 15 5 Dữliệu chức năng \"Đăng ký\" 16 6 Đặc tảchức năng \"Thêm, sửa, xóa công việc\" 16-17 7 Dữliệu đầu vào chức năng \"thêm công việc\" 18 8 Đặc tảchức năng \"Nhắc nhởcông việc\" 18 9 Dữliệu đầu vào chức năng \"Nhắc nhởcông việc\" 18 10 Đặc tảchức năng \"Chatbot\" 19 11 Đặc tảchức năng đồng hồPomodoro 20 12 Kiểm thửchức năng (40 ca kiểm thử) 28-36 13 Kiểm thửkhảnăng chịu tải 36",
+        "word_count": 107
+      }
+    ],
+    "9": [
+      {
+        "kind": "TEXT",
+        "text_content": "DANH SÁCH THUẬT NGỮVIẾT TẮT Thuật ngữ Ý nghĩa Software Requirements Specifications - SRS Đặc tảyêu cầu phần mềm Use Case Biểu đồmô tảnhững yêu cầu của hệthống Web server Phần mềm máy chủcung cấp các chức năng, tài nguyên cho máy khách AI Trí tuệnhân tạo Pomodoro Chia thời lượng công việc thành các khoảng thời gian, thường là 25 phút, xen giữa bởi các khoảng nghỉngơi ngắn, thường kéo dài 5 phút",
+        "word_count": 74
+      }
+    ],
+    "10": [
+      {
+        "kind": "TEXT",
+        "text_content": "1.3.1 Công nghệsửdụng - Angular : Là một framework frontend TypeScript-based, giúp xây dựng các ứng dụng web single-page (SPA) một cách mạnh mẽvà có tổchức. - Spring boot : là một framework giúp xây dựng các ứng dụng Java backend dễdàng hơn. - JWT ( JSON WEB TOKEN ) : một công nghệphổbiến dùng đểxác thực (authentication) và ủy quyền (authorization) trong ứng dụng web, đặc biệt trong các ứng dụng dùng Spring Boot + Angular hoặc các frontend SPA khác. - Postgresql : một hệquản trịcơ sởdữliệu quan hệmã nguồn mởrất mạnh, thường được dùng với Spring Boot, Node.js, Django, v.v 1.3.2 Kiểm thửsơ bộ: Mục tiêu: Xác minh tính khảthi của hệthống và phát hiện lỗi cơ bản ởgiai đoạn đầu. Phương pháp: - Kiểm thửđơn vị(Unit test) cho các module chính (Spring Boot + JUnit) - Kiểm thửtích hợp API (Postman) - Kiểm thửgiao diện thủcông (Angular) Kết quả: - Xác thực thành công luồng đăng ký/đăng nhập (JWT) - API quản lý công việc hoạt động ổn định (CRUD)",
+        "word_count": 174
+      },
+      {
+        "kind": "HEADING",
+        "title": "1. 3Môtảhệthốngtổngquan",
+        "title_raw": "1.3 Mô tảhệthống tổng quan",
+        "bbox": [
+          84.95899963378906,
+          464.2277526855469,
+          247.67990112304688,
+          482.1246643066406
+        ],
+        "toc_ref": {
+          "page_hint": 10,
+          "toc_text": "    1.3Môtảhệthốngtổngquan ... 10"
+        },
+        "match_score": 1.0389
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Từđó Website Quản lí công việc thông minh ra đời nhằm phục vụkhông chỉlà cá nhân hay nhân viên văn phòng mà có thểđáp ứng nhu cầu rộng rãi hơn như các đội, nhóm, thậm chí là các doanh nghiệp. Với những tiện ích như những ứng dụng hay website quản lí công việc thông thường khác mà phần mềm Quản lí công việc thông minh còn tích hợp AI nhằm mục đích phù hợp hóa trình tựcông việc đểngười dùng có thểtối ưu hóa được thời gian thực hiện công việc.",
+        "word_count": 92
+      },
+      {
+        "kind": "HEADING",
+        "title": "1. 2Giảiphápđềra",
+        "title_raw": "1.2 Giải pháp đềra",
+        "bbox": [
+          84.95899963378906,
+          346.62774658203125,
+          191.514404296875,
+          364.524658203125
+        ],
+        "toc_ref": {
+          "page_hint": 10,
+          "toc_text": "    1.2Giảiphápđềra ... 10"
+        },
+        "match_score": 1.0167
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Sựbùng nổcủa cách mạng công nghiệp 4.0 và đại dịch toàn cầu đã thúc đẩy nhu cầu làm việc linh hoạt (remote/hybrid), dẫn đến những thách thức chưa từng có trong quản lý công việc truyền thống. Các công cụcũ như Excel, Outlook, hay ghi chú giấy bộc lộhạn chếrõ rệt: thiếu đồng bộ, không dựbáo rủi ro, và gây lãng phí 20-30% thời gian cho thao tác thủcông (theo báo cáo của McKinsey, 2022). Đồng thời, sựphát triển vượt bậc của trí tuệnhân tạo (AI), học máy (Machine Learning) và điện toán đám mây đã tạo nền tảng cho giải pháp thếhệmới: website quản lý công việc thông minh. Những nền tảng này ra đời không chỉđểgiải quyết bài toán phân tán địa lý, mà còn tối ưu hóa quy trình bằng cách tựđộng hóa tác vụ, phân tích dữliệu hành vi, và dựđoán điểm nghẽn dựa trên thuật toán. Sựkết hợp giữa nhu cầu cấp thiết của doanh nghiệp (tăng tốc độphản ứng thị trường) và đột phá công nghệđã biến những website này thành xương sống của năng suất hiện đại.",
+        "word_count": 184
+      },
+      {
+        "kind": "HEADING",
+        "title": "1. 1Bốicảnh,vấnđề",
+        "title_raw": "1.1 Bối cảnh, vấn đề",
+        "bbox": [
+          84.95899963378906,
+          139.38775634765625,
+          196.17684936523438,
+          157.28465270996094
+        ],
+        "toc_ref": {
+          "page_hint": 10,
+          "toc_text": "    1.1Bốicảnh,vấnđề ... 10"
+        },
+        "match_score": 0.9887
+      },
+      {
+        "kind": "HEADING",
+        "title": "MCỤHCƯLƠỤNCG 1 - ĐẶT VẤN ĐỀ",
+        "title_raw": "CHƯƠNG 1 - ĐẶT VẤN ĐỀ",
+        "bbox": [
+          84.95899963378906,
+          107.9467544555664,
+          245.0240936279297,
+          125.8436508178711
+        ],
+        "toc_ref": {
+          "page_hint": 10,
+          "toc_text": "MCỤHCƯLƠỤNCG 1 - ĐẶT VẤN ĐỀ ... 10"
+        },
+        "match_score": 0.925
+      }
+    ],
+    "11": [
+      {
+        "kind": "TEXT",
+        "text_content": "Chương 1: Nêu vấn đềhệthống giải quyết Chương 2: Các kiến thức, công nghệáp dụng trong ứng dụng Chương 3: Đặc tảyêu cầu, các biểu đồ Chương 4: Phân tích thiết kếhệthống Chương 5: Xây dựng thành phần AI Chương 6: Kiểm thử Chương 7: Kết luận",
+        "word_count": 47
+      },
+      {
+        "kind": "HEADING",
+        "title": "1. 4Cấutrúcbáocáo",
+        "title_raw": "1.4 Cấu trúc báo cáo",
+        "bbox": [
+          84.95899963378906,
+          167.22775268554688,
+          199.4340057373047,
+          185.12464904785156
+        ],
+        "toc_ref": {
+          "page_hint": 11,
+          "toc_text": "    1.4Cấutrúcbáocáo ... 11"
+        },
+        "match_score": 0.9985
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "- Giao diện hiển thịresponsive trên 3 kích thước màn hình (desktop/tablet/mobile) - Phát hiện + sửa 5 lỗi nghiêm trọng (lỗi xác thực, lỗi hiển thịthời gian) Công cụ: Postman, JUnit 5, Chrome DevTools",
+        "word_count": 35
+      }
+    ],
+    "12": [
+      {
+        "kind": "TEXT",
+        "text_content": "3.1.1. Quá trình thu thập Người dùng: Lê Thanh Nam - sinh viên UET Thời gian bắt đầu thu thập: 14/02/2025 3.1.2. Kết quảthu thập:",
+        "word_count": 25
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 1Thuthậpyêucầu",
+        "title_raw": "3.1 Thu thập yêu cầu",
+        "bbox": [
+          84.95899963378906,
+          695.1067504882812,
+          201.60018920898438,
+          713.003662109375
+        ],
+        "toc_ref": {
+          "page_hint": 12,
+          "toc_text": "    3.1Thuthậpyêucầu ... 12"
+        },
+        "match_score": 0.9985
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 3 - PHÂN TÍCH HỆ THỐNG",
+        "title_raw": "CHƯƠNG 3 - PHÂN TÍCH HỆTHỐNG",
+        "bbox": [
+          84.95899963378906,
+          663.7454833984375,
+          323.02734375,
+          681.2020874023438
+        ],
+        "toc_ref": {
+          "page_hint": 12,
+          "toc_text": "CHƯƠNG 3 - PHÂN TÍCH HỆ THỐNG ... 12"
+        },
+        "match_score": 1.0325
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Đềtài ứng dụng trí tuệnhân tạo (AI) tập trung vào hai lĩnh vực chính: - Xửlý ngôn ngữtựnhiên (NLP - Natural Language Processing) - Mục tiêu: Giúp hệthống hiểu và phản hồi các truy vấn dạng văn bản từngười dùng. - Công nghệáp dụng: Mô hình ngôn ngữlớn (LLM) của OpenAI (o3-mini) đểphân tích ý nghĩa, ngữcảnh câu hỏi. Zero-shot Classification: Phân loại yêu cầu người dùng mà không cần dữliệu huấn luyện trước (sửdụng facebook/bart-large-mnli). - Ứng dụng trong hệthống: Chatbot hỗtrợgợi ý công việc, trảlời câu hỏi vềquản lý thời gian. Tựđộng hóa phản hồi dựa trên ngữcảnh hội thoại. Tích hợp AI vào kiến trúc hệthống - Phương pháp triển khai: Sửdụng API của OpenAI đểgiao tiếp trực tiếp với mô hình AI. Luồng xửlý tối giản: Người dùng →Backend →OpenAI API →Hiển thịkết quả (không qua xửlý trung gian). - Lợi ích: Giảm chi phí triển khai, tận dụng sức mạnh xửlý ngôn ngữcủa mô hình có sẵn. Tốc độphản hồi nhanh (2-4 giây/truy vấn). - Hạn chếvà giải pháp thay thế Hạn chế: Phụthuộc vào bên thứba (OpenAI), không tùy chỉnh hành vi chatbot. Không truy xuất dữliệu riêng của người dùng đểcá nhân hóa phản hồi. Giải pháp tương lai: Lưu trữngữcảnh hội thoại đểcải thiện tính liên tục. Tích hợp cơ chếrule-based đơn giản đểkiểm soát đầu ra. →Công nghệAI giúp hệthống tăng tính tương tác, hỗtrợngười dùng ra quyết định thông minh trong quản lý công việc, đồng thời tối ưu hóa thời gian phát triển sản phẩm.",
+        "word_count": 256
+      },
+      {
+        "kind": "HEADING",
+        "title": "2. 2Kiếnthứcvềtrítuệnhântạoliênquanđếnđềtài",
+        "title_raw": "2.2 Kiến thức vềtrí tuệnhân tạo liên quan đến đềtài",
+        "bbox": [
+          78.0,
+          214.23495483398438,
+          350.9871520996094,
+          231.6527099609375
+        ],
+        "toc_ref": {
+          "page_hint": 12,
+          "toc_text": "    2.2Kiếnthứcvềtrítuệnhântạoliênquanđếnđềtài ... 12"
+        },
+        "match_score": 1.0389
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Đối với kiến trúc và quy trình phát triển của phần mềm Quản lí công việc thông minh, đội ngũ phát triển lựa chọn kiến trúc MVC (Model - View - Controller) - một kiến trúc truyền thống nhưng hiệu quảđểxây dựng các phần mềm.",
+        "word_count": 45
+      },
+      {
+        "kind": "HEADING",
+        "title": "2. 1Kiếnthứcvềkiếntrúcphầnmềm",
+        "title_raw": "2.1 Kiến thức vềkiến trúc phần mềm",
+        "bbox": [
+          84.95899963378906,
+          154.2677459716797,
+          290.6273498535156,
+          172.16464233398438
+        ],
+        "toc_ref": {
+          "page_hint": 12,
+          "toc_text": "    2.1Kiếnthứcvềkiếntrúcphầnmềm ... 12"
+        },
+        "match_score": 1.0314
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG",
+        "title_raw": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG",
+        "bbox": [
+          84.95899963378906,
+          122.8277587890625,
+          311.3805847167969,
+          140.7246551513672
+        ],
+        "toc_ref": {
+          "page_hint": 12,
+          "toc_text": "CHƯƠNG 2 - KIẾN THỨC NỀN TẢNG ... 12"
+        },
+        "match_score": 1.05
+      }
+    ],
+    "13": [
+      {
+        "kind": "HEADING",
+        "title": "3. 4BiểuđồUsecasetổngquátvàmôtảtácnhân",
+        "title_raw": "3.4 Biểu đồUse case tổng quát và mô tảtác nhân",
+        "bbox": [
+          84.95899963378906,
+          651.5467529296875,
+          355.0802001953125,
+          669.443603515625
+        ],
+        "toc_ref": {
+          "page_hint": 13,
+          "toc_text": "    3.4BiểuđồUsecasetổngquátvàmôtảtácnhân ... 13"
+        },
+        "match_score": 1.025
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "- Website hoạt động 24/24, độtrễthấp (<1s), phản hồi nhanh - Sắp xếp tựđộng theo thuộc tính (độưu tiên cao đến thấp,...), tính toán tiến độ, hiệu suất phải chính xác, cập nhật nhanh chóng <1s khi có thay đổi - Đồng hồpomodoro chạy đúng, độtrễ<1s - Không rò rỉ, phát tán thông tin vềlịch trình, công việc của người dùng",
+        "word_count": 61
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 3Yêucầuphichứcnăng",
+        "title_raw": "3.3 Yêu cầu phi chức năng",
+        "bbox": [
+          84.95899963378906,
+          541.98779296875,
+          231.47500610351562,
+          559.8846435546875
+        ],
+        "toc_ref": {
+          "page_hint": 13,
+          "toc_text": "    3.3Yêucầuphichứcnăng ... 13"
+        },
+        "match_score": 1.0071
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "3.2.1 Đăng ký và Đăng nhập Cho phép người dùng đăng ký tài khoản mới bằng email và mật khẩu. Xác thực thông tin đăng nhập, hỗtrợthông báo lỗi khi sai mật khẩu hoặc thông tin. 3.2.2 Tạo công việc Người dùng có thểthêm, sửa, xóa công việc tùy theo nhu cầu của họ. 3.2.3 Sắp xếp công việc Người dùng có thểsắp xếp công việc theo trình tựthời gian chuẩn. 3.2.4 Báo cáo tiến độ, hiệu suất Phần mềm có đồthịđểhiển thịtiến độcông việc của bạn thông qua biểu đồtròn. 3.2.5 Nhắc nhởlàm việc Phần mềm nhắc nhởnhững công việc theo lịch người dùng lựa chọn và hiển thịtrên 1 khung nhất định. 3.2.6 Đồng hồPomodoro Là phiên đồng hồ25 phút ( có thểthay đổi tùy ý người dùng ) đểphục vụcho các yêu cầu cá nhân của người dùng. 3.2.7 AI hỗtrợ AI có thểhỗtrợngười dùng một cách hợp lí vềvấn đềsắp xếp hay quản lí công việc mà người dùng mắc phải.",
+        "word_count": 165
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 2Yêucầuchứcnăng",
+        "title_raw": "3.2 Yêu cầu chức năng",
+        "bbox": [
+          84.95899963378906,
+          244.9877471923828,
+          210.11500549316406,
+          262.8846435546875
+        ],
+        "toc_ref": {
+          "page_hint": 13,
+          "toc_text": "    3.2Yêucầuchứcnăng ... 13"
+        },
+        "match_score": 1.0071
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Yêu cầu chức năng: - Tạo công việc với thời hạn, độưu tiên, sốlần lặp lại,... - Sắp xếp công việc - Báo cáo tiến độ, hiệu suất - Nhắc nhởlàm việc - Tích hợp đồng hồpomodoro - AI hỗtrợ Yêu cầu giao diện:  Giao diện đơn giản, dễdùng, phải mang gam màu năng động",
+        "word_count": 56
+      }
+    ],
+    "14": [
+      {
+        "kind": "HEADING",
+        "title": "3. 5MôtảcácUsecase",
+        "title_raw": "3.5 Mô tảcác Usecase",
+        "bbox": [
+          84.95899963378906,
+          756.6677856445312,
+          205.05447387695312,
+          774.564697265625
+        ],
+        "toc_ref": {
+          "page_hint": 14,
+          "toc_text": "    3.5MôtảcácUsecase ... 14"
+        },
+        "match_score": 1.0324
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Hình 1: Biểu đồUsecase tổng quát Use Case Mô tả Tác nhân (Actor) Kết quảmong muốn Đăng ký tài khoản Người dùng tạo tài khoản mới. Người dùngTài khoản được tạo thành công. Đăng nhập Người dùng đăng nhập vào hệ thống. Người dùngTruy cập thành công vào ứng dụng. Quản lí công việc Người dùng có thểthêm, sửa, xóa các công việc Người dùngHiển thịdanh sách công việc Quản lí nhắc nhở công việc Người dùng xem công việc của mình theo lịch đã chọn Người dùngHiển thịdữliệu công việc Chatbot AI Trợlý ảo AI hướng dẫn người dùng vềcác vấn đềsắp xếp công việc Người dùngChatbot cung cấp thông tin vềcông việc Bảng 1 : Dữliệu tổng quát",
+        "word_count": 120
+      }
+    ],
+    "15": [
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          340.7352522086064,
+          561.6702256244963,
+          731.141065830721
+        ],
+        "text_content": "Người dùng Luồng sựkiện thay thế STT Thực hiện bởi Hành động 6a Hệthống Thông báo lỗi: Cần nhập các trường bắt buộc nhập nếu người dùng nhập thiếu 7a Hệthống Thông báo lỗi: tên đăng nhập và/hoặc mật khẩu chưa đúng nếu không tìm thấy tài khoản và mật khẩu trong hệthống Hậu điều kiện Tác nhân đăng nhập được vào hệthống Bảng 2: Đặc tảchức năng “Đăng nhập” Dữliệu đầu vào gồm các trường dữliệu sau: STT Trường dữliệu Mô tả Tính bắt buộc Điều kiện hợp lệ Ví dụ 1 Tên đăng nhập Văn bản Có Thang123 2 Mật khẩu Văn bản Có Tối thiểu 6 kí tự admin01 Bảng 3: Dữliệu chức năng “Đăng nhập” Mã Use case UC002 Tên use case Đăng ký Tác nhân Người dùng Mô tả Tác nhân đăng ký tài khoản đểsửdụng chức năng của hệthống Sựkiện kích hoạt Click vào nút đăng ký dưới phần đăng nhập Tiền điều kiện Không",
+        "word_count": 161,
+        "meta": {
+          "rows": 18,
+          "cols": 9,
+          "text_content": "Người dùng Luồng sựkiện thay thế STT Thực hiện bởi Hành động 6a Hệthống Thông báo lỗi: Cần nhập các trường bắt buộc nhập nếu người dùng nhập thiếu 7a Hệthống Thông báo lỗi: tên đăng nhập và/hoặc mật khẩu chưa đúng nếu không tìm thấy tài khoản và mật khẩu trong hệthống Hậu điều kiện Tác nhân đăng nhập được vào hệthống Bảng 2: Đặc tảchức năng “Đăng nhập” Dữliệu đầu vào gồm các trường dữliệu sau: STT Trường dữliệu Mô tả Tính bắt buộc Điều kiện hợp lệ Ví dụ 1 Tên đăng nhập Văn bản Có Thang123 2 Mật khẩu Văn bản Có Tối thiểu 6 kí tự admin01 Bảng 3: Dữliệu chức năng “Đăng nhập” Mã Use case UC002 Tên use case Đăng ký Tác nhân Người dùng Mô tả Tác nhân đăng ký tài khoản đểsửdụng chức năng của hệthống Sựkiện kích hoạt Click vào nút đăng ký dưới phần đăng nhập Tiền điều kiện Không",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "Mã Use case",
+              "1": "UC001\nĐăng nhập\nTên use case",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "Tác nhân",
+              "1": "Người dùng",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "Mô tả",
+              "1": "Tác nhân đăng nhập vào hệ thống để sử dụng các chức năng hệ thống",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "Sự kiện kích hoạt",
+              "1": "Click vào nút đăng nhập trên giao diện",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "Tiền điều kiện",
+              "1": "Tác nhân đã có tài khoản trên hệ thống",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "Luồng sự kiện\nchính (Thành\ncông)",
+              "1": "",
+              "2": "STT",
+              "3": "Thực hiện bởi",
+              "4": "",
+              "5": "Hành động",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "1",
+              "3": "Người dùng",
+              "4": "",
+              "5": "Chọn chức năng Đăng nhập",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "2",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Hiển thị giao diện đăng nhập",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "3",
+              "3": "Người dùng",
+              "4": "",
+              "5": "Nhập tên đăng nhập và mật khẩu",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "4",
+              "3": "Người dùng",
+              "4": "",
+              "5": "Yêu cầu đăng nhập",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "5",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Kiểm tra xem người đã nhập các trường\nbắt buộc nhập hay chưa",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "6",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Kiểm tra tài khoản và mật khẩu có hợp\nlệ",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "7",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Hiển thị chức năng tương ứng đối với\nNgười dùng",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "Luồng sự kiện\nthay thế",
+              "1": "",
+              "2": "STT",
+              "3": "",
+              "4": "Thực hiện bởi",
+              "5": "",
+              "6": "Hành động",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "6a",
+              "3": "",
+              "4": "Hệ thống",
+              "5": "",
+              "6": "Thông báo lỗi: Cần nhập các trường bắt\nbuộc nhập nếu người dùng nhập thiếu",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "7a",
+              "3": "",
+              "4": "Hệ thống",
+              "5": "",
+              "6": "Thông báo lỗi: tên đăng nhập và/hoặc\nmật khẩu chưa đúng nếu không tìm thấy\ntài khoản và mật khẩu trong hệ thống",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "Hậu điều kiện",
+              "1": "Tác nhân đăng nhập được vào hệ thống",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": "",
+              "7": "",
+              "8": ""
+            }
+          ]
+        }
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "3 Người dùng Nhập tên đăng nhập và mật khẩu 4 Người dùng Yêu cầu đăng nhập 5 Hệthống Kiểm tra xem người đã nhập các trường bắt buộc nhập hay chưa 6 Hệthống Kiểm tra tài khoản và mật khẩu có hợp lệ 7 Hệthống Hiển thịchức năng tương ứng đối với",
+        "word_count": 53
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          156.4502707324024,
+          561.6702256244963,
+          234.43545169563978
+        ],
+        "text_content": "Sựkiện kích hoạt Click vào nút đăng nhập trên giao diện Tiền điều kiện Tác nhân đã có tài khoản trên hệthống Luồng sựkiện chính (Thành công) STT Thực hiện bởi Hành động 1 Người dùng Chọn chức năng Đăng nhập 2 Hệthống Hiển thịgiao diện đăng nhập",
+        "word_count": 48,
+        "meta": {
+          "rows": 5,
+          "cols": 2,
+          "text_content": "Sựkiện kích hoạt Click vào nút đăng nhập trên giao diện Tiền điều kiện Tác nhân đã có tài khoản trên hệthống Luồng sựkiện chính (Thành công) STT Thực hiện bởi Hành động 1 Người dùng Chọn chức năng Đăng nhập 2 Hệthống Hiển thịgiao diện đăng nhập",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "Mã Use case",
+              "1": "UC002\nĐăng ký\nTên use case"
+            },
+            {
+              "0": "Tác nhân",
+              "1": "Người dùng"
+            },
+            {
+              "0": "Mô tả",
+              "1": "Tác nhân đăng ký tài khoản để sử dụng chức năng của hệ thống"
+            },
+            {
+              "0": "Sự kiện kích hoạt",
+              "1": "Click vào nút đăng ký dưới phần đăng nhập"
+            },
+            {
+              "0": "Tiền điều kiện",
+              "1": "Không"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Mã Use case UC001 Tên use case Đăng nhập Tác nhân Người dùng Mô tả Tác nhân đăng nhập vào hệthống đểsửdụng các chức năng hệthống",
+        "word_count": 26
+      }
+    ],
+    "16": [
+      {
+        "kind": "TEXT",
+        "text_content": "Mã Use case UC003 Tên use case Quản lý công việc",
+        "word_count": 11
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          291.78455400398974,
+          561.6702256244963,
+          746.0182388144771
+        ],
+        "text_content": "hay không 9 Hệthống Lưu thông tin tài khoản và thông báo đăng ký thành công Luồng sựkiện thay thế STT Thực hiện bởi Hành động 6a Hệthống Thông báo lỗi: Cần nhập các trường bắt buộc nhập nếu người dùng nhập thiếu 7a Hệthống Thông báo lỗi: Địa chỉemail không hợp lệnếu địa chỉemail không hợp lệ 8a Hệthống Thông báo lỗi: Mật khẩu xác nhận không trùng với Mật khẩu nếu hai mật khẩu không trùng nhau 9a Hệthống Thông báo lỗi: Mật khẩu cần đảm bảo độan toàn nếu mật khẩu không đảm bảo độan toàn được quy định bởi hệthống (có ít nhất 6 ký tứ) Hậu điều kiện Tài khoản được tạo và lưu trữvào hệthống Bảng 4: Đặc tảchức năng “Đăng ký” Dữliệu đầu vào của chức năng Đăng ký gồm các trường dữliệu sau: STT Trường dữ liệu Mô tả Tính bắt buộc Điều kiện hợp lệ Ví dụ 1 Email Văn bản Có Email không hợp lệ admin01@gmail.com 2 Mật khẩu Văn bản Có Ít nhất 6 kí tự admin01 3 Tên đăng nhập Văn bản Có Thang123 Bảng 5: Dữliệu chức năng “Đăng ký”",
+        "word_count": 193,
+        "meta": {
+          "rows": 16,
+          "cols": 8,
+          "text_content": "hay không 9 Hệthống Lưu thông tin tài khoản và thông báo đăng ký thành công Luồng sựkiện thay thế STT Thực hiện bởi Hành động 6a Hệthống Thông báo lỗi: Cần nhập các trường bắt buộc nhập nếu người dùng nhập thiếu 7a Hệthống Thông báo lỗi: Địa chỉemail không hợp lệnếu địa chỉemail không hợp lệ 8a Hệthống Thông báo lỗi: Mật khẩu xác nhận không trùng với Mật khẩu nếu hai mật khẩu không trùng nhau 9a Hệthống Thông báo lỗi: Mật khẩu cần đảm bảo độan toàn nếu mật khẩu không đảm bảo độan toàn được quy định bởi hệthống (có ít nhất 6 ký tứ) Hậu điều kiện Tài khoản được tạo và lưu trữvào hệthống Bảng 4: Đặc tảchức năng “Đăng ký” Dữliệu đầu vào của chức năng Đăng ký gồm các trường dữliệu sau: STT Trường dữ liệu Mô tả Tính bắt buộc Điều kiện hợp lệ Ví dụ 1 Email Văn bản Có Email không hợp lệ admin01@gmail.com 2 Mật khẩu Văn bản Có Ít nhất 6 kí tự admin01 3 Tên đăng nhập Văn bản Có Thang123 Bảng 5: Dữliệu chức năng “Đăng ký”",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "Luồng sự kiện\nchính (Thành\ncông)",
+              "1": "",
+              "2": "STT",
+              "3": "Thực hiện bởi",
+              "4": "",
+              "5": "Hành động",
+              "6": "",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "1",
+              "3": "Người dùng",
+              "4": "",
+              "5": "Chọn chức năng đăng ký",
+              "6": "",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "2",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Hiển thị giao diện đăng ký",
+              "6": "",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "3",
+              "3": "Người dùng",
+              "4": "",
+              "5": "Nhập các thông tin tài khoản (mô tả phía\ndưới *)",
+              "6": "",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "4",
+              "3": "Người dùng",
+              "4": "",
+              "5": "Yêu cầu đăng ký",
+              "6": "",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "5",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Kiểm tra xem người dùng đã nhập các\ntrường bắt buộc nhập hay chưa",
+              "6": "",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "6",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Kiểm tra địa chỉ email của người dùng có\nhợp lệ không",
+              "6": "",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "7",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Kiểm tra mật khẩu nhập lại và mật khẩu có\ntrùng nhau hay không",
+              "6": "",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "8",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Kiểm tra mật khẩu có đủ mức độ an toàn\nhay không",
+              "6": "",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "9",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Lưu thông tin tài khoản và thông báo đăng\nký thành công",
+              "6": "",
+              "7": ""
+            },
+            {
+              "0": "Luồng sự kiện\nthay thế",
+              "1": "",
+              "2": "STT",
+              "3": "",
+              "4": "Thực hiện bởi",
+              "5": "",
+              "6": "Hành động",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "6a",
+              "3": "",
+              "4": "Hệ thống",
+              "5": "",
+              "6": "Thông báo lỗi: Cần nhập các trường bắt\nbuộc nhập nếu người dùng nhập thiếu",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "7a",
+              "3": "",
+              "4": "Hệ thống",
+              "5": "",
+              "6": "Thông báo lỗi: Địa chỉ email không hợp\nlệ nếu địa chỉ email không hợp lệ",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "8a",
+              "3": "",
+              "4": "Hệ thống",
+              "5": "",
+              "6": "Thông báo lỗi: Mật khẩu xác nhận\nkhông trùng với Mật khẩu nếu hai mật\nkhẩu không trùng nhau",
+              "7": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "9a",
+              "3": "",
+              "4": "Hệ thống",
+              "5": "",
+              "6": "Thông báo lỗi: Mật khẩu cần đảm bảo\nđộ an toàn nếu mật khẩu không đảm bảo\nđộ an toàn được quy định bởi hệ thống\n(có ít nhất 6 ký tứ)",
+              "7": ""
+            },
+            {
+              "0": "Hậu điều kiện",
+              "1": "Tài khoản được tạo và lưu trữ vào hệ thống",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": "",
+              "7": ""
+            }
+          ]
+        }
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "trùng nhau hay không 8 Hệthống Kiểm tra mật khẩu có đủmức độan toàn",
+        "word_count": 14
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          124.77628954117982,
+          542.7159548751007,
+          262.03020803647763
+        ],
+        "text_content": "công) 2 Hệthống Hiển thịgiao diện đăng ký 3 Người dùng Nhập các thông tin tài khoản (mô tảphía dưới *) 4 Người dùng Yêu cầu đăng ký 5 Hệthống Kiểm tra xem người dùng đã nhập các trường bắt buộc nhập hay chưa 6 Hệthống Kiểm tra địa chỉemail của người dùng có hợp lệkhông 7 Hệthống Kiểm tra mật khẩu nhập lại và mật khẩu có",
+        "word_count": 68,
+        "meta": {
+          "rows": 4,
+          "cols": 6,
+          "text_content": "công) 2 Hệthống Hiển thịgiao diện đăng ký 3 Người dùng Nhập các thông tin tài khoản (mô tảphía dưới *) 4 Người dùng Yêu cầu đăng ký 5 Hệthống Kiểm tra xem người dùng đã nhập các trường bắt buộc nhập hay chưa 6 Hệthống Kiểm tra địa chỉemail của người dùng có hợp lệkhông 7 Hệthống Kiểm tra mật khẩu nhập lại và mật khẩu có",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "STT",
+              "1": "Trường dữ\nliệu",
+              "2": "Mô tả",
+              "3": "Tính bắt\nbuộc",
+              "4": "Điều kiện\nhợp lệ",
+              "5": "Ví dụ"
+            },
+            {
+              "0": "1",
+              "1": "Email",
+              "2": "Văn bản",
+              "3": "Có",
+              "4": "Email\nkhông hợp\nlệ",
+              "5": "admin01@gmail.com"
+            },
+            {
+              "0": "2",
+              "1": "Mật khẩu",
+              "2": "Văn bản",
+              "3": "Có",
+              "4": "Ít nhất 6 kí\ntự",
+              "5": "admin01"
+            },
+            {
+              "0": "3",
+              "1": "Tên đăng\nnhập",
+              "2": "Văn bản",
+              "3": "Có",
+              "4": "",
+              "5": "Thang123"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Luồng sựkiện chính (Thành STT Thực hiện bởi Hành động 1 Người dùng Chọn chức năng đăng ký",
+        "word_count": 18
+      }
+    ],
+    "17": [
+      {
+        "kind": "TEXT",
+        "text_content": "công việc sau khi xóa",
+        "word_count": 5
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          75.34568253063551,
+          561.6702256244963,
+          746.0182388144771
+        ],
+        "text_content": "Tác nhân Người dùng Mô tả Thực hiện các tác vụnhư thêm, sửa, xóa công việc Sựkiện kích hoạt Click nút “add”, “edit”, “delete” đểthực hiện các tác vụđó Tiền điều kiện Đăng nhập thành công vào hệthống Luồng sựkiện chính (Thành công) Thêm : Luồng sựkiện chính STT Thực hiện bởi Hành động 1 Người dùng Nhấn vào nút “add” 2 Hệthống Hiển thịcác yêu cầu nhập 3 Người dùng Nhập các yêu cầu mà hệ thống đưa ra vềcông việc 4 Hệthống Hiển thịchi tiết thông tin vừa nhập trên màn hình chính Luồng sựkiện thay thế 2a Hệthống Thông báo nếu không có Sửa (U - Update): Luồng sựkiện chính STT Thực hiện bởi Hành động 1 Người dùng Chọn “edit” tại các công việc muốn chỉnh sửa 2 Hệthống Hiển thịcác thông tin của công việc Người dùng vừa chọn. 3 Người dùng Chỉnh sửa các thông tin công việc và yêu cầu sửa 4 Hệthống Hiển thịcông việc bạn vừa chỉnh sửa lên màn hình chính. Luồng sựkiện thay thế 4a Hệthống Thông báo lỗi nếu các trường nhập liệu không đúng định dạng. 5a Hệthống Thông báo lỗi nếu cập nhật không thành công Xoá (D - Delete): Luồng sựkiện chính STT Thực hiện bởi Hành động 1 Người dùng Chọn “delete” ngay dưới công việc muốn xóa. 2 Hệthống Xóa công việc vừa chọn 3 Hệthống Xoá và hiển thịthứtự",
+        "word_count": 237,
+        "meta": {
+          "rows": 25,
+          "cols": 7,
+          "text_content": "Tác nhân Người dùng Mô tả Thực hiện các tác vụnhư thêm, sửa, xóa công việc Sựkiện kích hoạt Click nút “add”, “edit”, “delete” đểthực hiện các tác vụđó Tiền điều kiện Đăng nhập thành công vào hệthống Luồng sựkiện chính (Thành công) Thêm : Luồng sựkiện chính STT Thực hiện bởi Hành động 1 Người dùng Nhấn vào nút “add” 2 Hệthống Hiển thịcác yêu cầu nhập 3 Người dùng Nhập các yêu cầu mà hệ thống đưa ra vềcông việc 4 Hệthống Hiển thịchi tiết thông tin vừa nhập trên màn hình chính Luồng sựkiện thay thế 2a Hệthống Thông báo nếu không có Sửa (U - Update): Luồng sựkiện chính STT Thực hiện bởi Hành động 1 Người dùng Chọn “edit” tại các công việc muốn chỉnh sửa 2 Hệthống Hiển thịcác thông tin của công việc Người dùng vừa chọn. 3 Người dùng Chỉnh sửa các thông tin công việc và yêu cầu sửa 4 Hệthống Hiển thịcông việc bạn vừa chỉnh sửa lên màn hình chính. Luồng sựkiện thay thế 4a Hệthống Thông báo lỗi nếu các trường nhập liệu không đúng định dạng. 5a Hệthống Thông báo lỗi nếu cập nhật không thành công Xoá (D - Delete): Luồng sựkiện chính STT Thực hiện bởi Hành động 1 Người dùng Chọn “delete” ngay dưới công việc muốn xóa. 2 Hệthống Xóa công việc vừa chọn 3 Hệthống Xoá và hiển thịthứtự",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "Tác nhân",
+              "1": "Người dùng",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Mô tả",
+              "1": "Thực hiện các tác vụ như thêm, sửa, xóa công việc",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Sự kiện kích hoạt",
+              "1": "Click nút “add”, “edit”, “delete” để thực hiện các tác vụ đó",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Tiền điều kiện",
+              "1": "Đăng nhập thành công vào hệ thống",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Luồng sự kiện\nchính (Thành\ncông)",
+              "1": "Thêm :\nSửa (U - Update):\nXoá (D - Delete):",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "Luồng sự kiện\nchính",
+              "3": "STT",
+              "4": "Thực hiện bởi",
+              "5": "Hành động",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "1",
+              "4": "Người dùng",
+              "5": "Nhấn vào nút “add”",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "2",
+              "4": "Hệ thống",
+              "5": "Hiển thị các yêu cầu\nnhập",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "3",
+              "4": "Người dùng",
+              "5": "Nhập các yêu cầu mà hệ\nthống đưa ra về công\nviệc",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "4",
+              "4": "Hệ thống",
+              "5": "Hiển thị chi tiết thông tin\nvừa nhập trên màn hình\nchính",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "Luồng sự kiện\nthay thế",
+              "3": "2a",
+              "4": "Hệ thống",
+              "5": "Thông báo nếu không có",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "Luồng sự kiện\nchính",
+              "3": "STT",
+              "4": "Thực hiện bởi",
+              "5": "Hành động",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "1",
+              "4": "Người dùng",
+              "5": "Chọn “edit” tại các công\nviệc muốn chỉnh sửa",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "2",
+              "4": "Hệ thống",
+              "5": "Hiển thị các thông tin\ncủa công việc Người\ndùng vừa chọn.",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "3",
+              "4": "Người dùng",
+              "5": "Chỉnh sửa các thông tin\ncông việc và yêu cầu sửa",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "4",
+              "4": "Hệ thống",
+              "5": "Hiển thị công việc bạn\nvừa chỉnh sửa lên màn\nhình chính.",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "Luồng sự kiện\nthay thế",
+              "3": "4a",
+              "4": "Hệ thống",
+              "5": "Thông báo lỗi nếu các\ntrường nhập liệu không\nđúng định dạng.",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "5a",
+              "4": "Hệ thống",
+              "5": "Thông báo lỗi nếu cập\nnhật không thành công",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "Luồng sự kiện\nchính",
+              "3": "STT",
+              "4": "Thực hiện bởi",
+              "5": "Hành động",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "1",
+              "4": "Người dùng",
+              "5": "Chọn “delete” ngay dưới\ncông việc muốn xóa.",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "2",
+              "4": "Hệ thống",
+              "5": "Xóa công việc vừa chọn",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "3",
+              "4": "Hệ thống",
+              "5": "Xoá và hiển thị thứ tự\ncông việc sau khi xóa",
+              "6": ""
+            }
+          ]
+        }
+      }
+    ],
+    "18": [
+      {
+        "kind": "TEXT",
+        "text_content": "Mô tả Thực hiện tác vụnhắc nhởcông việc cho Người dùng Sựkiện kích hoạt Click chọn thời gian xem theo lịch Tiền điều kiện Đăng nhập thành công vào hệthống Luồng sựkiện chính (Thành công) Luồng sựkiện chính STT Thực hiện bởi Hành động 1 Người dùng Chọn thời gian theo lịch 2 Hệthống Hiển thịcác công việc của Người dùng trên mục nhắc nhở Luồng sựkiện thay thế 2a Hệthống Thông báo nếu không có Hậu điều kiện Hiển thịcác công việc của Người dùng theo thời gian lịch mà Người dùng muốn đểnhắc nhở.",
+        "word_count": 96
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          379.84781989170705,
+          542.7159548751007,
+          532.4588201766885
+        ],
+        "text_content": "bắt đầu thời gian 8h10 AM 3 Thời gian kết thúc Ngày, giờ Có Định dạng thời gian 9/11/2025, 8h10 AM 4 Kiểu nhắc nhở Có Chọn trên phần mềm Daily Bảng 7: Dữliệu đầu vào chức năng “thêm công việc” Mã Use case UC004 Tên use case Quản lý nhắc nhởcông việc Tác nhân Người dùng",
+        "word_count": 57,
+        "meta": {
+          "rows": 5,
+          "cols": 6,
+          "text_content": "bắt đầu thời gian 8h10 AM 3 Thời gian kết thúc Ngày, giờ Có Định dạng thời gian 9/11/2025, 8h10 AM 4 Kiểu nhắc nhở Có Chọn trên phần mềm Daily Bảng 7: Dữliệu đầu vào chức năng “thêm công việc” Mã Use case UC004 Tên use case Quản lý nhắc nhởcông việc Tác nhân Người dùng",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "STT",
+              "1": "Trường\ndữ liệu",
+              "2": "Mô tả",
+              "3": "Tính bắt\nbuộc",
+              "4": "Điều kiện hợp lệ",
+              "5": "Ví dụ"
+            },
+            {
+              "0": "1",
+              "1": "Tên công\nviệc",
+              "2": "Văn bản",
+              "3": "Không",
+              "4": "",
+              "5": "Thi thử"
+            },
+            {
+              "0": "2",
+              "1": "Thời gian\nbắt đầu",
+              "2": "Ngày, giờ",
+              "3": "Có",
+              "4": "Đúng định dạng\nthời gian",
+              "5": "8/11/2025,\n8h10 AM"
+            },
+            {
+              "0": "3",
+              "1": "Thời gian\nkết thúc",
+              "2": "Ngày, giờ",
+              "3": "Có",
+              "4": "Định dạng thời\ngian",
+              "5": "9/11/2025,\n8h10 AM"
+            },
+            {
+              "0": "4",
+              "1": "Kiểu nhắc\nnhở",
+              "2": "",
+              "3": "Có",
+              "4": "Chọn trên phần\nmềm",
+              "5": "Daily"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "việc 2 Thời gian Ngày, giờ Có Đúng định dạng 8/11/2025,",
+        "word_count": 11
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          74.38586491878029,
+          561.6702256244963,
+          350.09347392419494
+        ],
+        "text_content": "Luồng sựkiện thay thế 4a Hệthống Thông báo lỗi nếu xóa không thành công Hậu điều kiện Hiển thịdanh sách tương ứng với thông tin cần tìm kiếm; Cập nhật thành công, thông tin mới sẽđược lưu trữvào hệthống; Xóa thành công công việc Bảng 6: Đặc tảchức năng “Thêm, sửa, xóa công việc” Dữliệu đầu vào khi thêm: STT Trường dữliệu Mô tả Tính bắt buộc Điều kiện hợp lệ Ví dụ 1 Tên công Văn bản Không Thi thử",
+        "word_count": 81,
+        "meta": {
+          "rows": 12,
+          "cols": 7,
+          "text_content": "Luồng sựkiện thay thế 4a Hệthống Thông báo lỗi nếu xóa không thành công Hậu điều kiện Hiển thịdanh sách tương ứng với thông tin cần tìm kiếm; Cập nhật thành công, thông tin mới sẽđược lưu trữvào hệthống; Xóa thành công công việc Bảng 6: Đặc tảchức năng “Thêm, sửa, xóa công việc” Dữliệu đầu vào khi thêm: STT Trường dữliệu Mô tả Tính bắt buộc Điều kiện hợp lệ Ví dụ 1 Tên công Văn bản Không Thi thử",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "Mã Use case",
+              "1": "UC004\nQuản lý nhắc nhở công\nTên use case\nviệc",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Tác nhân",
+              "1": "Người dùng",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Mô tả",
+              "1": "Thực hiện tác vụ nhắc nhở công việc cho Người dùng",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Sự kiện kích hoạt",
+              "1": "Click chọn thời gian xem theo lịch",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Tiền điều kiện",
+              "1": "Đăng nhập thành công vào hệ thống",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Luồng sự kiện\nchính (Thành\ncông)",
+              "1": "",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "Luồng sự kiện\nchính",
+              "3": "STT",
+              "4": "Thực hiện bởi",
+              "5": "Hành động",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "1",
+              "4": "Người dùng",
+              "5": "Chọn thời gian theo lịch",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "2",
+              "4": "Hệ thống",
+              "5": "Hiển thị các công việc\ncủa Người dùng trên\nmục nhắc nhở",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "Luồng sự kiện\nthay thế",
+              "3": "2a",
+              "4": "Hệ thống",
+              "5": "Thông báo nếu không có",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Hậu điều kiện",
+              "1": "Hiển thị các công việc của Người dùng theo thời gian lịch mà Người\ndùng muốn để nhắc nhở .",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            }
+          ]
+        }
+      }
+    ],
+    "19": [
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          639.7184383015104,
+          542.7159548751007,
+          716.263892846965
+        ],
+        "text_content": "Mô tả Tác nhân đăng nhập vào hệthống đểsửdụng các chức năng hệthống Sựkiện kích hoạt Khung chứa đồng hồPomodoro Tiền điều kiện Tác nhân đã có tài khoản trên hệthống",
+        "word_count": 31,
+        "meta": {
+          "rows": 2,
+          "cols": 6,
+          "text_content": "Mô tả Tác nhân đăng nhập vào hệthống đểsửdụng các chức năng hệthống Sựkiện kích hoạt Khung chứa đồng hồPomodoro Tiền điều kiện Tác nhân đã có tài khoản trên hệthống",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "STT",
+              "1": "Trường\ndữ liệu",
+              "2": "Mô tả",
+              "3": "Tính bắt\nbuộc",
+              "4": "Điều kiện hợp lệ",
+              "5": "Ví dụ"
+            },
+            {
+              "0": "1",
+              "1": "Chọn thời\ngian nhắc\nnhỏ",
+              "2": "Click",
+              "3": "Có",
+              "4": "Thời gian theo\nlịch",
+              "5": "8/11/2025"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Mã Use case UC006 Tên use case Chức năng đồng hồ Pomodoro Tác nhân Người dùng",
+        "word_count": 16
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          273.06811057281277,
+          561.6702256244963,
+          595.0869193502423
+        ],
+        "text_content": "Mô tả Thực hiện tác vụtrao đổi với Chatbot Sựkiện kích hoạt Click vào đoạn chat với Chatbot Tiền điều kiện Đăng nhập thành công vào hệthống Luồng sựkiện chính (Thành công) Luồng sựkiện chính STT Thực hiện bởi Hành động 1 Người dùng Đưa ra câu hỏi, yêu cầu với Chatbot 2 Hệthống Đọc dữliệu văn bản của người dùng 3 Hệthống Đưa vào mô hình của Chatbot 4 Hệthống Đưa ra gợi ý phù hợp với yêu cầu 5 Hệthống Hiển thịgợi ý đó lên màn hình đoạn chat Luồng sựkiện thay thế 5a Hệthống Thông báo nếu không có Hậu điều kiện Hiển thịnhững gợi ý phù hợp cho các yêu cầu của Người dùng nhằm mục đích phù hợp hóa công việc của Người dùng Bảng 10: Đặc tảchức năng “ Chatbot ”",
+        "word_count": 137,
+        "meta": {
+          "rows": 14,
+          "cols": 7,
+          "text_content": "Mô tả Thực hiện tác vụtrao đổi với Chatbot Sựkiện kích hoạt Click vào đoạn chat với Chatbot Tiền điều kiện Đăng nhập thành công vào hệthống Luồng sựkiện chính (Thành công) Luồng sựkiện chính STT Thực hiện bởi Hành động 1 Người dùng Đưa ra câu hỏi, yêu cầu với Chatbot 2 Hệthống Đọc dữliệu văn bản của người dùng 3 Hệthống Đưa vào mô hình của Chatbot 4 Hệthống Đưa ra gợi ý phù hợp với yêu cầu 5 Hệthống Hiển thịgợi ý đó lên màn hình đoạn chat Luồng sựkiện thay thế 5a Hệthống Thông báo nếu không có Hậu điều kiện Hiển thịnhững gợi ý phù hợp cho các yêu cầu của Người dùng nhằm mục đích phù hợp hóa công việc của Người dùng Bảng 10: Đặc tảchức năng “ Chatbot ”",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "Mã Use case",
+              "1": "UC005\nChatbot\nTên use case",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Tác nhân",
+              "1": "Người dùng",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Mô tả",
+              "1": "Thực hiện tác vụ trao đổi với Chatbot",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Sự kiện kích hoạt",
+              "1": "Click vào đoạn chat với Chatbot",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Tiền điều kiện",
+              "1": "Đăng nhập thành công vào hệ thống",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "Luồng sự kiện\nchính (Thành\ncông)",
+              "1": "",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "Luồng sự kiện\nchính",
+              "3": "STT",
+              "4": "Thực hiện bởi",
+              "5": "Hành động",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "1",
+              "4": "Người dùng",
+              "5": "Đưa ra câu hỏi, yêu cầu\nvới Chatbot",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "2",
+              "4": "Hệ thống",
+              "5": "Đọc dữ liệu văn bản của\nngười dùng",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "3",
+              "4": "Hệ thống",
+              "5": "Đưa vào mô hình của\nChatbot",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "4",
+              "4": "Hệ thống",
+              "5": "Đưa ra gợi ý phù hợp với\nyêu cầu",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "5",
+              "4": "Hệ thống",
+              "5": "Hiển thị gợi ý đó lên\nmàn hình đoạn chat",
+              "6": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "Luồng sự kiện\nthay thế",
+              "3": "5a",
+              "4": "Hệ thống",
+              "5": "Thông báo nếu không có",
+              "6": ""
+            },
+            {
+              "0": "Hậu điều kiện",
+              "1": "Hiển thị những gợi ý phù hợp cho các yêu cầu của Người dùng nhằm\nmục đích phù hợp hóa công việc của Người dùng",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": ""
+            }
+          ]
+        }
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Mã Use case UC005 Tên use case Chatbot Tác nhân Người dùng",
+        "word_count": 12
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          135.57423767455114,
+          561.6702256244963,
+          243.31376460530066
+        ],
+        "text_content": "dữliệu buộc 1 Chọn thời gian nhắc nhỏ Click Có Thời gian theo lịch 8/11/2025 Bảng 9: Đặc tảchức năng ”Nhắc nhởcông việc”",
+        "word_count": 23,
+        "meta": {
+          "rows": 5,
+          "cols": 2,
+          "text_content": "dữliệu buộc 1 Chọn thời gian nhắc nhỏ Click Có Thời gian theo lịch 8/11/2025 Bảng 9: Đặc tảchức năng ”Nhắc nhởcông việc”",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "Mã Use case",
+              "1": "UC006\nChức năng đồng hồ\nTên use case\nPomodoro"
+            },
+            {
+              "0": "Tác nhân",
+              "1": "Người dùng"
+            },
+            {
+              "0": "Mô tả",
+              "1": "Tác nhân đăng nhập vào hệ thống để sử dụng các chức năng hệ thống"
+            },
+            {
+              "0": "Sự kiện kích\nhoạt",
+              "1": "Khung chứa đồng hồ Pomodoro"
+            },
+            {
+              "0": "Tiền điều kiện",
+              "1": "Tác nhân đã có tài khoản trên hệ thống"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Bảng 8: Đặc tảchức năng “Nhắc nhởcông việc” Dữliệu đầu vào : STT Trường Mô tả Tính bắt Điều kiện hợp lệ Ví dụ",
+        "word_count": 24
+      }
+    ],
+    "20": [
+      {
+        "kind": "TEXT",
+        "text_content": "Biểu đồhoạt động tổng quát:",
+        "word_count": 5
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 6Biểuđồhoạtđộng",
+        "title_raw": "3.6 Biểu đồhoạt động",
+        "bbox": [
+          84.95899963378906,
+          464.70672607421875,
+          205.19500732421875,
+          482.6036376953125
+        ],
+        "toc_ref": {
+          "page_hint": 20,
+          "toc_text": "    3.6Biểuđồhoạtđộng ... 20"
+        },
+        "match_score": 1.0324
+      },
+      {
+        "kind": "TABLE",
+        "bbox": [
+          72.21817082997582,
+          403.60330578512395,
+          561.6702256244963,
+          746.0182388144771
+        ],
+        "text_content": "Hậu điều kiện Một phiên Pomodoro hoàn thành, có thểđược ghi nhận vào báo cáo hiệu suất làm việc. Bảng 11: Đặc tảchức năng đồng hồPomodoro 3.6 Biểu đồhoạt động Biểu đồhoạt động tổng quát:",
+        "word_count": 35,
+        "meta": {
+          "rows": 12,
+          "cols": 9,
+          "text_content": "Hậu điều kiện Một phiên Pomodoro hoàn thành, có thểđược ghi nhận vào báo cáo hiệu suất làm việc. Bảng 11: Đặc tảchức năng đồng hồPomodoro 3.6 Biểu đồhoạt động Biểu đồhoạt động tổng quát:",
+          "overlap": {
+            "table_on_image_max": 0.0
+          },
+          "dataframe": [
+            {
+              "0": "Luồng sự kiện\nchính (Thành\ncông)",
+              "1": "",
+              "2": "STT",
+              "3": "Thực hiện bởi",
+              "4": "",
+              "5": "Hành động",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "1",
+              "3": "Người dùng",
+              "4": "",
+              "5": "Truy cập vào giao diện Pomodoro",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "2",
+              "3": "Người dùng",
+              "4": "",
+              "5": "Nhấn nút \"Bắt đầu phiên Pomodoro\"",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "3",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Hệ thống đếm ngược 25 phút và hiển\nthị thời gian còn lại",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "4",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Khi hết 25 phút, hệ thống phát âm thanh\nvà hiển thị thông báo \"Đến giờ nghỉ\"",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "5",
+              "3": "Người dùng",
+              "4": "",
+              "5": "Người dùng chọn \"Bắt đầu nghỉ\" hoặc\n\"Bỏ qua nghỉ\"",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "6",
+              "3": "Hệ thống",
+              "4": "",
+              "5": "Sau 5 phút nghỉ, hệ thống tự động hoặc\ntheo thao tác người dùng khởi động\nphiên mới",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "Luồng sự kiện\nthay thế",
+              "1": "",
+              "2": "STT",
+              "3": "",
+              "4": "Thực hiện bởi",
+              "5": "",
+              "6": "Hành động",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "3a",
+              "3": "",
+              "4": "Người dùng",
+              "5": "",
+              "6": "Người dùng tạm dừng phiên → Hệ\nthống dừng đồng hồ",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "3b",
+              "3": "",
+              "4": "Người dùng",
+              "5": "",
+              "6": "Người dùng hủy phiên → Hệ thống reset\nđồng hồ",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "",
+              "1": "",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": "",
+              "7": "",
+              "8": ""
+            },
+            {
+              "0": "Hậu điều kiện",
+              "1": "Một phiên Pomodoro hoàn thành, có thể được ghi nhận vào báo cáo\nhiệu suất làm việc.",
+              "2": "",
+              "3": "",
+              "4": "",
+              "5": "",
+              "6": "",
+              "7": "",
+              "8": ""
+            }
+          ]
+        }
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Luồng sựkiện chính (Thành công) STT Thực hiện bởi Hành động 1 Người dùng Truy cập vào giao diện Pomodoro 2 Người dùng Nhấn nút \"Bắt đầu phiên Pomodoro\" 3 Hệthống Hệthống đếm ngược 25 phút và hiển thịthời gian còn lại 4 Hệthống Khi hết 25 phút, hệthống phát âm thanh và hiển thịthông báo \"Đến giờnghỉ\" 5 Người dùng Người dùng chọn \"Bắt đầu nghỉ\" hoặc \"Bỏqua nghỉ\" 6 Hệthống Sau 5 phút nghỉ, hệthống tựđộng hoặc theo thao tác người dùng khởi động phiên mới Luồng sựkiện thay thế STT Thực hiện bởi Hành động 3a Người dùng Người dùng tạm dừng phiên →Hệ thống dừng đồng hồ 3b Người dùng Người dùng hủy phiên →Hệthống reset đồng hồ",
+        "word_count": 122
+      }
+    ],
+    "21": [
+      {
+        "kind": "TEXT",
+        "text_content": "Chương 3 đã hoàn thành việc phân tích chi tiết các yêu cầu hệthống, bao gồm: 1. Thu thập yêu cầu từngười dùng mẫu (sinh viên UET). 2. Đặc tảyêu cầu chức năng (Đăng ký/đăng nhập, Quản lý công việc, AI hỗtrợ...) và phi chức năng (hiệu năng, bảo mật). 3. Mô hình hóa hệthống thông qua biểu đồUse Case tổng quát, biểu đồhoạt động và mô tả5 Use Case chính (Đăng nhập, Đăng ký, Quản lý công việc, Nhắc nhở, Chatbot AI). 4. Xác định ràng buộc dữliệu đầu vào cho từng chức năng. →Kết quả: Thiết lập nền tảng vững chắc cho giai đoạn thiết kếhệthống ở Chương 4.",
+        "word_count": 111
+      },
+      {
+        "kind": "HEADING",
+        "title": "3. 7Tổngkếtchương",
+        "title_raw": "3.7 Tổng kết chương",
+        "bbox": [
+          84.95899963378906,
+          575.8277587890625,
+          198.83399963378906,
+          593.724609375
+        ],
+        "toc_ref": {
+          "page_hint": 21,
+          "toc_text": "    3.7Tổngkếtchương ... 21"
+        },
+        "match_score": 1.025
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Hình 2: Biểu đồhoạt động tổng quát",
+        "word_count": 7
+      }
+    ],
+    "22": [
+      {
+        "kind": "TEXT",
+        "text_content": "Hình 3: Kiến trúc tổng thể",
+        "word_count": 6
+      },
+      {
+        "kind": "HEADING",
+        "title": "4. 1Kiếntrúctổngthể",
+        "title_raw": "4.1 Kiến trúc tổng thể",
+        "bbox": [
+          84.95899963378906,
+          169.2677459716797,
+          205.89584350585938,
+          187.16464233398438
+        ],
+        "toc_ref": {
+          "page_hint": 22,
+          "toc_text": "    4.1Kiếntrúctổngthể ... 22"
+        },
+        "match_score": 1.0149
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾ HỆ THỐNG",
+        "title_raw": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾHỆTHỐNG",
+        "bbox": [
+          84.95899963378906,
+          137.8277587890625,
+          378.340576171875,
+          155.7246551513672
+        ],
+        "toc_ref": {
+          "page_hint": 22,
+          "toc_text": "CHƯƠNG 4 - PHÂN TÍCH THIẾT KẾ HỆ THỐNG ... 22"
+        },
+        "match_score": 1.023
+      }
+    ],
+    "23": [
+      {
+        "kind": "TEXT",
+        "text_content": "4.2.1 Biểu đồtuần tựusecase quản lý công việc Hình 5: Biểu đồtuần tựuse case “ Quản lý công việc ” 4.2.2 Biểu đồtuần tựChatbot AI",
+        "word_count": 25
+      },
+      {
+        "kind": "HEADING",
+        "title": "4. 2Biểuđồtuầntự(tốithiểu4Usecase)",
+        "title_raw": "4.2 Biểu đồtuần tự(tối thiểu 4 Use case)",
+        "bbox": [
+          84.95899963378906,
+          327.7877502441406,
+          307.9096984863281,
+          345.6846618652344
+        ],
+        "toc_ref": {
+          "page_hint": 23,
+          "toc_text": "    4.2Biểuđồtuầntự(tốithiểu4Usecase) ... 23"
+        },
+        "match_score": 1.0288
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Hình 4: Kiến trúc tổng thể",
+        "word_count": 6
+      }
+    ],
+    "24": [
+      {
+        "kind": "TEXT",
+        "text_content": "Hình 6: Biểu đồtuần tự“ Chatbot” 4.2.3 Biểu đồtuần tựQuản lý sắp xếp công việc Hình 7: Biểu đồtuần tự“ Quản lý sắp xếp công việc “",
+        "word_count": 27
+      }
+    ],
+    "25": [
+      {
+        "kind": "TEXT",
+        "text_content": "4.2.4 Biểu đồtuần tựtính năng nhắc nhởcông việc Hình 8: Biểu đồtuần tự“ Quản lý nhắc nhởcông việc ” 4.2.5 Biểu đồtuần tựtính năng đồng hồPomodoro",
+        "word_count": 26
+      }
+    ],
+    "26": [
+      {
+        "kind": "HEADING",
+        "title": "4. 3Thiếtkếcơsởdữliệu",
+        "title_raw": "4.3 Thiết kếcơ sởdữliệu",
+        "bbox": [
+          84.95899963378906,
+          428.34674072265625,
+          223.80020141601562,
+          446.24365234375
+        ],
+        "toc_ref": {
+          "page_hint": 26,
+          "toc_text": "    4.3Thiếtkếcơsởdữliệu ... 26"
+        },
+        "match_score": 1.05
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Hình 9: Biểu đồtuần tự“ Đồng hồPomodoro ”",
+        "word_count": 8
+      }
+    ],
+    "27": [
+      {
+        "kind": "TEXT",
+        "text_content": "Chương 4 tập trung vào thiết kếkiến trúc hệthống với các kết quảchính: 1. Kiến trúc tổng thểứng dụng theo mô hình MVC, sửdụng Angular (Frontend) + Spring Boot (Backend) + PostgreSQL. 2. Thiết kếluồng xửlý thông qua 4 biểu đồtuần tự: o Quản lý công việc o Chatbot AI o Sắp xếp công việc o Nhắc nhởcông việc 3. Thiết kếCSDL quan hệvới 6 thực thểchính (User, Task, Reminder, AI_Log, Report, Pomodoro). 4. Ràng buộc dữliệu và quan hệgiữa các thành phần. →Kết quả: Xác định cấu trúc hệthống đầy đủđểtriển khai ởChương 5.",
+        "word_count": 95
+      },
+      {
+        "kind": "HEADING",
+        "title": "4. 4Tổngkếtchương",
+        "title_raw": "4.4 Tổng kết chương",
+        "bbox": [
+          84.95899963378906,
+          122.34675598144531,
+          198.83399963378906,
+          140.24365234375
+        ],
+        "toc_ref": {
+          "page_hint": 27,
+          "toc_text": "    4.4Tổngkếtchương ... 27"
+        },
+        "match_score": 1.025
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Hình 10: Kiến trúc cơ sởdữliệu",
+        "word_count": 6
+      }
+    ],
+    "28": [
+      {
+        "kind": "TEXT",
+        "text_content": "5.2.1. Kiến trúc sửdụng Ứng dụng được thiết kếvới kiến trúc đơn giản, gồm hai thành phần chính: Giao diện người dùng (UI) Backend giao tiếp với API của OpenAI Mỗi truy vấn từngười dùng sẽđược backend gửi trực tiếp tới mô hình o3-mini mà không có các bước trung gian như truy xuất cơ sởdữliệu, phân loại ý định hay nhúng văn bản. 5.2.2. Dữliệu sửdụng Ứng dụng không sửdụng bất kỳcơ sởdữliệu ngữnghĩa hay tập dữliệu kiến thức riêng nào cho mô hình AI. Mọi câu trảlời đều được sinh trực tiếp từnội dung câu hỏi, không có phần truy vấn bổsung hay hỗtrợbởi tài liệu nền. 5.2.3. Kết nối giữa các phần Luồng xửlý như sau: - Người dùng nhập nội dung. - Backend nhận yêu cầu và gửi tới API OpenAI.",
+        "word_count": 135
+      },
+      {
+        "kind": "HEADING",
+        "title": "5. 2Đặctảquátrìnhxâydựngvàkiếntrúcsửdụng",
+        "title_raw": "5.2 Đặc tảquá trình xây dựng và kiến trúc sửdụng",
+        "bbox": [
+          84.95899963378906,
+          541.0277709960938,
+          367.7950134277344,
+          558.9246826171875
+        ],
+        "toc_ref": {
+          "page_hint": 28,
+          "toc_text": "    5.2Đặctảquátrìnhxâydựngvàkiếntrúcsửdụng ... 28"
+        },
+        "match_score": 1.031
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "5.1.1. Yêu cầu chức năng 5.1.1.1. Xửlý đầu vào ngôn ngữtựnhiên Hệthống tiếp nhận đầu vào là các câu lệnh hoặc câu hỏi bằng ngôn ngữtựnhiên từngười dùng. Các yêu cầu này được gửi trực tiếp đến mô hình thông qua API, không trải qua bất kỳbước xửlý đặc biệt nào trước đó như phân tích ngữnghĩa, tách từhay phân loại. Công nghệsửdụng: API của OpenAI (model o3-mini) 5.1.1.2. Trảlời truy vấn người dùng Tất cảtruy vấn từngười dùng đều được chuyển thẳng tới API của OpenAI. Phản hồi từ mô hình sẽđược gửi lại giao diện đểhiển thịcho người dùng mà không chỉnh sửa hoặc xửlý thêm. Công nghệsửdụng: Chat Completion API của OpenAI Công nghệsửdụng: Sửdụng mô hình phân loại văn bản Zero-shot (Zero-Shot Classification) “facebook//bart- large-mnli” của SentenceTransformer 5.1.1.3. Gợi ý và hỗtrợngười dùng Mô hình có khảnăng tựđộng sinh ra phản hồi phù hợp dựa trên nội dung đầu vào. Hệ thống không cần thiết lập prompt định hướng hành vi cụthể. Chatbot vẫn có thểđưa ra gợi ý công việc, trảlời các câu hỏi cơ bản hoặc hỗtrợquản lý thời gian một cách tựnhiên nhờkhảnăng sinh ngôn ngữcủa mô hình. Công nghệsửdụng: Model o3-mini hoạt động hoàn toàn dựa trên đầu vào từngười dùng 5.1.2. Yêu cầu phi chức năng - Hiệu năng: Thời gian phản hồi trung bình từ2–4 giây cho mỗi truy vấn. - Khảnăng chịu tải: Trong giai đoạn thửnghiệm, hệthống đảm bảo xửlý truy vấn nối tiếp từnhiều người dùng một cách ổn định. - Bảo mật: Giao tiếp với OpenAI API được mã hóa hoàn toàn qua HTTPS. - Tính khảdụng: Giao diện người dùng được tối ưu đơn giản, dễthao tác.",
+        "word_count": 282
+      },
+      {
+        "kind": "HEADING",
+        "title": "5. 1Yêucầuvàphươngphápxâydựng",
+        "title_raw": "5.1 Yêu cầu và phương pháp xây dựng",
+        "bbox": [
+          84.95899963378906,
+          154.2677459716797,
+          298.43402099609375,
+          172.16464233398438
+        ],
+        "toc_ref": {
+          "page_hint": 28,
+          "toc_text": "    5.1Yêucầuvàphươngphápxâydựng ... 28"
+        },
+        "match_score": 1.0167
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI",
+        "title_raw": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI",
+        "bbox": [
+          84.95899963378906,
+          122.8277587890625,
+          344.2769470214844,
+          140.7246551513672
+        ],
+        "toc_ref": {
+          "page_hint": 28,
+          "toc_text": "CHƯƠNG 5 - XÂY DỰNG THÀNH PHẦN AI ... 28"
+        },
+        "match_score": 1.05
+      }
+    ],
+    "29": [
+      {
+        "kind": "TEXT",
+        "text_content": "Chương 5 trình bày quá trình xây dựng thành phần AI của ứng dụng quản lý công việc thông minh, với chatbot đơn giản chỉsửdụng API OpenAI (model o3-mini). Việc loại bỏ các bước xửlý phức tạp giúp hệthống dễtriển khai, linh hoạt và phù hợp với nhu cầu gọn nhẹ. Dù còn một sốgiới hạn nhất định, phương pháp này phù hợp với sản phẩm ở giai đoạn thửnghiệm hoặc MVP.",
+        "word_count": 72
+      },
+      {
+        "kind": "HEADING",
+        "title": "5. 5Tổngkếtchương5",
+        "title_raw": "5.5 Tổng kết chương 5",
+        "bbox": [
+          84.95899963378906,
+          478.62774658203125,
+          208.6750030517578,
+          496.524658203125
+        ],
+        "toc_ref": {
+          "page_hint": 29,
+          "toc_text": "    5.5Tổngkếtchương5 ... 29"
+        },
+        "match_score": 1.0071
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Một sốgiới hạn hiện tại gồm: - Phụthuộc hoàn toàn vào API OpenAI: Không thểhoạt động nếu mất kết nối hoặc vượt giới hạn sửdụng API. - Không có khảnăng truy xuất dữliệu tùy chỉnh: Không phù hợp nếu cần tích hợp dữliệu riêng theo người dùng. - Không định hướng cụthểhành vi chatbot: Mô hình phản hồi theo cách tổng quát, không nhất quán trong một sốtình huống. - Giải pháp tiềm năng: Lưu lại bối cảnh trò chuyện ởphía ứng dụng đểhỗtrợthêm ngữ cảnh cho mô hình. - Tích hợp thêm các điều kiện logic đơn giản ởbackend đểkiểm soát một sốhành vi của chatbot mà không cần huấn luyện lại mô hình.",
+        "word_count": 115
+      },
+      {
+        "kind": "HEADING",
+        "title": "5. 4Mộtsốgiớihạncủahệthốngvàgiảipháp",
+        "title_raw": "5.4 Một sốgiới hạn của hệthống và giải pháp",
+        "bbox": [
+          84.95899963378906,
+          284.8277282714844,
+          336.00018310546875,
+          302.7246398925781
+        ],
+        "toc_ref": {
+          "page_hint": 29,
+          "toc_text": "    5.4Mộtsốgiớihạncủahệthốngvàgiảipháp ... 29"
+        },
+        "match_score": 1.03
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Phương pháp sửdụng API của OpenAI một cách trực tiếp và tối giản được lựa chọn vì: - - Tính đơn giản: Không cần triển khai mô hình, không có pipeline phức tạp. - Tiết kiệm thời gian: Có thểtriển khai nhanh chóng trong thời gian ngắn. - Tối ưu chi phí: Chỉtrảchi phí theo lượt sửdụng API, không cần tài nguyên máy chủ mạnh. - Khảnăng mởrộng: Khi cần mởrộng, có thểchuyển sang mô hình lớn hơn hoặc tích hợp prompt chuyên sâu sau.",
+        "word_count": 85
+      },
+      {
+        "kind": "HEADING",
+        "title": "5. 3Lýdolựachọnphươngpháp",
+        "title_raw": "5.3 Lý do lựa chọn phương pháp",
+        "bbox": [
+          84.95899963378906,
+          152.22775268554688,
+          265.5592041015625,
+          170.12464904785156
+        ],
+        "toc_ref": {
+          "page_hint": 29,
+          "toc_text": "    5.3Lýdolựachọnphươngpháp ... 29"
+        },
+        "match_score": 1.0127
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "- API phản hồi kết quả. Kết quảhiển thịcho người dùng. - Việc xửlý hoàn toàn phụthuộc vào mô hình AI và không qua các lớp logic xửlý phức tạp.",
+        "word_count": 30
+      }
+    ],
+    "30": [
+      {
+        "kind": "TEXT",
+        "text_content": "Chứ c năng Dữliệu kiểm thử Kết quả mong đợi Người kiểm thử Ngày kiểm thử Kết quả 1 Đăng ký tài khoản Email hợp lệ, mật khẩu ≥6 ký tự (vd: user@uet .vn, pass: 123456) Tạo tài khoản thành công, hiển thịthông báo xác nhận Nguyễ n Thị Thanh Hiền 15/05/202 5 Pas s 2 Đăng ký tài khoản Email không hợp lệ(vd: Hiển thịlỗi: \"Email không Nguyễ n Thị 15/05/202 5 Pas s",
+        "word_count": 75
+      },
+      {
+        "kind": "HEADING",
+        "title": "6. 3Kiểmthửchứcnăng(40cakiểmthử)",
+        "title_raw": "6.3 Kiểm thửchức năng (40 ca kiểm thử)",
+        "bbox": [
+          84.95899963378906,
+          522.0677490234375,
+          311.6323547363281,
+          539.964599609375
+        ],
+        "toc_ref": {
+          "page_hint": 30,
+          "toc_text": "    6.3Kiểmthửchứcnăng(40cakiểmthử) ... 30"
+        },
+        "match_score": 1.021
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Phương pháp: Kiểm thửtích hợp toàn bộhệthống (Frontend + Backend + Database) Kết quả: API hoạt động ổn định với thời gian phản hồi <1s (đạt yêu cầu phi chức năng) Luồng nghiệp vụchính được xác minh: Đăng ký →Xác thực email →Đăng nhập →Quản lý công việc Tạo nhắc nhở→Hiển thịthông báo đúng thời điểm Tương tác chatbot AI →Nhận phản hồi trong 2-4s Lỗi hệthống (DB disconnect, API failure) được xửlý bằng cơ chếfallback",
+        "word_count": 76
+      },
+      {
+        "kind": "HEADING",
+        "title": "6. 2Kiểmthửhệthống",
+        "title_raw": "6.2 Kiểm thửhệthống",
+        "bbox": [
+          84.95899963378906,
+          346.62774658203125,
+          208.6750030517578,
+          364.524658203125
+        ],
+        "toc_ref": {
+          "page_hint": 30,
+          "toc_text": "    6.2Kiểmthửhệthống ... 30"
+        },
+        "match_score": 1.0591
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Phương pháp: Sửdụng Jest kết hợp với @testing-library/react-native Mục tiêu: Đảm bảo hiển thịchính xác các thành phần UI Kiểm tra luồng tương tác người dùng Xửlý lỗi hợp lý Kết quả: Các giao diện chính (đăng nhập, quản lý công việc, chatbot) hiển thịđúng thiết kế Xửlý lỗi đầu vào (ví dụ: mật khẩu sai, định dạng email không hợp lệ) Luồng nghiệp vụcơ bản (thêm/sửa/xóa công việc) hoạt động trơn tru Hạn chế: Chưa triển khai kiểm thửend-to-end (E2E) với Detox/Appium do phức tạp tích hợp React Native + Expo",
+        "word_count": 92
+      },
+      {
+        "kind": "HEADING",
+        "title": "6. 1Kiểmthửgiaodiện",
+        "title_raw": "6.1 Kiểm thửgiao diện",
+        "bbox": [
+          84.95899963378906,
+          154.2677459716797,
+          210.84019470214844,
+          172.16464233398438
+        ],
+        "toc_ref": {
+          "page_hint": 30,
+          "toc_text": "    6.1Kiểmthửgiaodiện ... 30"
+        },
+        "match_score": 1.0389
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 6 - KIỂM THỬ HỆ THỐNG",
+        "title_raw": "CHƯƠNG 6 - KIỂM THỬHỆTHỐNG",
+        "bbox": [
+          84.95899963378906,
+          122.8277587890625,
+          307.06158447265625,
+          140.7246551513672
+        ],
+        "toc_ref": {
+          "page_hint": 30,
+          "toc_text": "CHƯƠNG 6 - KIỂM THỬ HỆ THỐNG ... 30"
+        },
+        "match_score": 1.013
+      }
+    ],
+    "31": [
+      {
+        "kind": "TEXT",
+        "text_content": "Chứ c năng Dữliệu kiểm thử Kết quả mong đợi Người kiểm thử Ngày kiểm thử Kết quả usergmail.co m) hợp lệ\" Thanh Hiền 3 Đăng ký tài khoản Mật khẩu < 6 ký tự(vd: 123) Hiển thịlỗi: \"Mật khẩu phải ≥ 6 ký tự\" Nguyễ n Thị Thanh Hiền 15/05/202 5 Pas s 4 Đăng nhập Email/mật khẩu đúng (vd: admin@u et.vn, 123456) Đăng nhập thành công, chuyển hướng trang Dashboard Kiều Đức Thắng 15/05/202 5 Pas s 5 Đăng nhập Sai mật khẩu (vd: admin@u et.vn, sai_pass) Hiển thịlỗi: \"Sai thông tin đăng nhập\" Kiều Đức Thắng 15/05/202 5 Pas s 6 Tạo công việc Nhập đủ thông tin (Tên, thời hạn, độưu tiên) Hiển thịcông việc mới trong danh sách Nguyễ n Việt Sơn 16/05/202 5 Pas s 7 Tạo công việc Bỏtrống trường bắt buộc (vd: không nhập tên) Hiển thịlỗi: \"Vui lòng nhập tên công việc\" Nguyễ n Việt Sơn 16/05/202 5 Pas s 8 Sửa công việc Cập nhật thời hạn công việc hợp lệ Dữliệu công việc được cập nhật ngay lập tức Nguyễ n Duy Trườn g Giang 16/05/202 5 Pas s 9 Xóa công việc Chọn công việc →Nhấn \"Xóa\" →Xác nhận Công việc biến mất khỏi danh sách Nguyễ n Duy Trườn g 16/05/202 5 Pas s",
+        "word_count": 217
+      }
+    ],
+    "32": [
+      {
+        "kind": "TEXT",
+        "text_content": "Chứ c năng Dữliệu kiểm thử Kết quả mong đợi Người kiểm thử Ngày kiểm thử Kết quả Giang 10 Đánh dấu hoàn thành Nhấn nút \"Hoàn thành\" trên công việc Công việc chuyển sang trạng thái \"Done\", cập nhật tiến độ Kiều Đức Thắng 17/05/202 5 Pas s 11 Nhắc nhở công việc Chọn \"Hôm nay\" Chỉhiển thịcông việc có deadline trong ngày Nguyễ n Thị Thanh Hiền 17/05/202 5 Pas s 12 Tìm kiếm công việc Nhập từkhóa khớp tên công việc Hiển thịkết quả chứa từkhóa Nguyễ n Việt Sơn 17/05/202 5 Pas s 13 Sắp xếp công việc Chọn tiêu chí \"Ưu tiên cao nhất\" Công việc được sắp xếp theo độ ưu tiên giảm dần Nguyễ n Duy Trườn g Giang 18/05/202 5 Pas s 14 Thiết lập nhắc nhở Đặt nhắc nhở 15 phút trước deadline Nhận thông báo đúng thời điểm khi đến hạn Kiều Đức Thắng 18/05/202 5 Pas s 15 Lặp lại công việc Thiết lập lặp lại \"Hàng tuần\" Công việc tự động tạo lại sau 7 ngày Nguyễ n Thị Thanh Hiền 18/05/202 5 Pas s 16 Xem báo cáo Truy cập trang \"Thống kê\" sau khi hoàn thành 3 công việc Hiển thịbiểu đồ tiến độchính xác Nguyễ n Việt Sơn 19/05/202 5 Pas s 17 Pomodoro Khởi động phiên làm Đồng hồđếm ngược chính xác, Nguyễ n Duy 19/05/202 5 Pas s",
+        "word_count": 235
+      }
+    ],
+    "33": [
+      {
+        "kind": "TEXT",
+        "text_content": "Chứ c năng Dữliệu kiểm thử Kết quả mong đợi Người kiểm thử Ngày kiểm thử Kết quả việc 25 phút hiệu ứng âm thanh khi kết thúc Trườn g Giang 18 Pomodoro Tùy chỉnh thời lượng phiên làm việc (vd: 40 phút) Đồng hồcập nhật theo giá trị mới Kiều Đức Thắng 19/05/202 5 Pas s 19 Chatbot AI Hỏi: \"Sắp xếp công việc theo độưu tiên thếnào?\" Trảlời hướng dẫn chi tiết về phương pháp Eisenhower Nguyễ n Thị Thanh Hiền 20/05/202 5 Pas s 20 Chatbot AI Yêu cầu: \"Gợi ý công việc cho sáng thứ 2\" Đềxuất danh sách công việc mẫu Nguyễ n Việt Sơn 20/05/202 5 Pas s 21 Chatbot AI Nhập câu không liên quan (vd: \"Hôm nay trời đẹp\") Phản hồi lịch sự: \"Tôi có thểgiúp gì vềquản lý công việc?\" Nguyễ n Duy Trườn g Giang 20/05/202 5 Pas s 22 Đồng bộđa thiết bị Tạo công việc trên web → Kiểm tra trên mobile app Công việc xuất hiện trên cả2 nền tảng trong vòng 3 giây Kiều Đức Thắng 21/05/202 5 Pas s 23 Xuất dữ liệu Nhấn \"Xuất Excel\" ởtrang quản lý Tải xuống file .xlsx chứa toàn bộcông việc Nguyễ n Thị Thanh Hiền 21/05/202 5 Pas s 24 Phân quyền User thường thửtruy cập trang \"/admin\" Hiển thịlỗi 403 \"Từchối truy cập\" Nguyễ n Việt Sơn 21/05/202 5 Pas s",
+        "word_count": 234
+      }
+    ],
+    "34": [
+      {
+        "kind": "TEXT",
+        "text_content": "Chứ c năng Dữliệu kiểm thử Kết quả mong đợi Người kiểm thử Ngày kiểm thử Kết quả 25 Quên mật khẩu Nhập email đã đăng ký → Nhấn \"Gửi link reset\" Nhận email hướng dẫn đặt lại mật khẩu trong vòng 2 phút Nguyễ n Duy Trườn g Giang 22/05/202 5 Pas s 26 Đổi mật khẩu Đổi mật khẩu mới ≥6 ký tự Đăng nhập lại thành công với mật khẩu mới Kiều Đức Thắng 22/05/202 5 Pas s 27 Xóa công việc Mất công việc muốn xóa Công việc bịxóa khỏi danh sách công việc Nguyễ n Thị Thanh Hiền 22/05/202 5 Pas s 28 Thêm công việc Thêm công việc “ Lịch đá bóng “ Công việc mới sẽ hiện thịởdanh sách công việc Nguyễ n Việt Sơn 23/05/202 5 Pas s 29 Bình luận công việc Thêm bình luận \"Cần tài liệu tham khảo\" Bình luận hiển thịngay dưới công việc Nguyễ n Duy Trườn g Giang 23/05/202 5 Pas s 30 Tạo nhóm Tạo nhóm \"Dựán AI\" →Thêm 3 thành viên Tất cảthành viên nhận thông báo và truy cập được nhóm Kiều Đức Thắng 23/05/202 5 Pas s 31 Thêm công việc nhóm Tạo công việc trong nhóm \"Dựán AI\" Công việc hiển thịvới biểu tượng nhóm trong danh sách cá nhân Nguyễ n Thị Thanh Hiền 24/05/202 5 Pas s 32 Thông báo nhắc nhở Đểcông việc đến hạn → Chờ5 phút sau thời hạn Nhận notification desktop + email \"Công việc [Tên] đã quá hạn!\" Nguyễ n Việt Sơn 24/05/202 5 Pas s",
+        "word_count": 262
+      }
+    ],
+    "35": [
+      {
+        "kind": "TEXT",
+        "text_content": "Chứ c năng Dữliệu kiểm thử Kết quả mong đợi Người kiểm thử Ngày kiểm thử Kết quả 33 Lọc theo trạng thái Chọn bộlọc \"Đang tiến hành\" Chỉhiển thịcông việc có trạng thái \"In Progress\" Nguyễ n Duy Trườn g Giang 24/05/202 5 Pas s 34 Chatbot AI - Tiếng Việt Hỏi: \"Cách quản lý công việc hiệu quả?\" bằng tiếng Việt Trảlời bằng tiếng Việt với phương pháp Pomodoro/Kanb an Kiều Đức Thắng 25/05/202 5 Pas s 35 Đồng hồ Pomodoro Chỉnh về phiên 10 phút Đồng hồsẽđếm ngược từ10 phút Nguyễ n Thị Thanh Hiền 25/05/202 5 Pas s 36 Xem tiến độ Nhấn vào “ Graph” Hiển thịbiểu đồ tròn biểu diễn tiến độ Nguyễ n Việt Sơn 25/05/202 5 Pas s 37 Xem lịch sử hoạt động Truy cập mục \"Lịch sử\" sau khi sửa công việc Hiển thịlog: \"[User] đã cập nhật công việc [Tên] lúc [Thời gian]\" Nguyễ n Duy Trườn g Giang 26/05/202 5 Pas s 38 Sửa công việc Nhấn “ edit “ tại công việc cần sửa Hiển thịcác yêu cầu có thểsửa Kiều Đức Thắng 26/05/202 5 Pas s 39 Performanc e test Tạo 100 công việc cùng lúc Hệthống xửlý trong < 2 giây, không crash Nguyễ n Việt Sơn 27/05/202 5 Pas s 40 Bảo mật Thửtruy cập API \"/api/tasks\" không gửi token Trảvềlỗi 401 \"Unauthorized\" Nguyễ n Duy Trườn g Giang 27/05/202 5 Pas s",
+        "word_count": 239
+      }
+    ],
+    "36": [
+      {
+        "kind": "TEXT",
+        "text_content": " Thành công: o 100% test case chức năng đạt yêu cầu o Hiệu năng đạt mục tiêu (<1s cho hầu hết tác vụ) o Bảo mật đảm bảo theo tiêu chuẩn OWASP  Hạn chế: o Chưa kiểm thửE2E trên đa nền tảng (iOS/Android) o Chưa tối ưu hoá tải cho >15 user đồng thời  Khuyến nghị: o Bổsung kiểm thửhiệu năng với JMeter o Triển khai cơ chếauto-scaling cho backend",
+        "word_count": 73
+      },
+      {
+        "kind": "HEADING",
+        "title": "6. 5Tổngkếtchương",
+        "title_raw": "6.5 Tổng kết chương",
+        "bbox": [
+          84.95899963378906,
+          390.187744140625,
+          198.83399963378906,
+          408.08465576171875
+        ],
+        "toc_ref": {
+          "page_hint": 36,
+          "toc_text": "    6.5Tổngkếtchương ... 36"
+        },
+        "match_score": 1.025
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "1. Khảnăng chịu tải (Load Testing): Sốngười Thời gian phản hồi Tỷlệthành công Ngày 1 <0.5s 100% 22/05/2025 5 <2s 99.62% 22/05/2025 10 <3s 98.7% 27/05/2025 2. Bảo mật: o Kiểm thửpenetration test: Không phát hiện lỗhổng SQL Injection/XSS o Dữliệu nhạy cảm (mật khẩu) được mã hóa SHA-256 3. Độtin cậy: o Hệthống hoạt động liên tục 24h không gặp sựcố o Tỷlệuptime: 99.95% (qua 7 ngày kiểm thử)",
+        "word_count": 70
+      },
+      {
+        "kind": "HEADING",
+        "title": "6. 4Kiểmthửphichứcnăng",
+        "title_raw": "6.4 Kiểm thửphi chức năng",
+        "bbox": [
+          84.95899963378906,
+          122.34675598144531,
+          239.27500915527344,
+          140.24365234375
+        ],
+        "toc_ref": {
+          "page_hint": 36,
+          "toc_text": "    6.4Kiểmthửphichứcnăng ... 36"
+        },
+        "match_score": 1.0337
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Bảng 12: Kiểm thức chức năng",
+        "word_count": 6
+      }
+    ],
+    "37": [
+      {
+        "kind": "TEXT",
+        "text_content": "- Chếđộlọc, sắp xếp đa dạng hơn.",
+        "word_count": 7
+      },
+      {
+        "kind": "HEADING",
+        "title": "7. 2Hướngpháttriển",
+        "title_raw": "7.2 Hướng phát triển",
+        "bbox": [
+          84.95899963378906,
+          735.3067626953125,
+          201.84019470214844,
+          753.20361328125
+        ],
+        "toc_ref": {
+          "page_hint": 37,
+          "toc_text": "    7.2Hướngpháttriển ... 37"
+        },
+        "match_score": 1.0324
+      },
+      {
+        "kind": "TEXT",
+        "text_content": "Báo cáo đã trình bày toàn diện quá trình nghiên cứu, thiết kếvà phát triển Website Quản lý Công việc Thông minh – giải pháp tối ưu hóa năng suất cá nhân và nhóm trong bối cảnh làm việc hiện đại. Các kết quảnổi bật bao gồm: 1. Giải quyết vấn đềcấp thiết: o Hệthống khắc phục hạn chếcủa công cụquản lý truyền thống (email, Excel) bằng cách tích hợp AI hỗtrợsắp xếp công việc, tựđộng hóa nhắc nhở, và phân tích hiệu suất qua báo cáo trực quan. o Đáp ứng nhu cầu làm việc linh hoạt (remote/hybrid) sau đại dịch, giảm 20- 30% thời gian thao tác thủcông (theo McKinsey, 2022). 2. Kiến trúc hệthống tối ưu: o Ứng dụng kiến trúc MVC kết hợp Angular (Frontend) + Spring Boot (Backend) + PostgreSQL, đảm bảo hiệu năng cao, bảo mật dữliệu (JWT), và khảnăng mởrộng. o Thành phần AI sửdụng OpenAI API (model o3-mini) cho chatbot hỗtrợ người dùng, cân bằng giữa hiệu quảvà chi phí triển khai. 3. Đáp ứng yêu cầu nghiêm ngặt: o Chức năng: Đầy đủnghiệp vụtừđăng ký, quản lý công việc, nhắc nhở, Pomodoro đến AI tư vấn. Phi chức năng:  Hiệu năng: Độtrễ<1s cho tác vụchính, thời gian phản hồi chatbot 2-4s.  Bảo mật: Mã hóa dữliệu, ngăn chặn rò rỉthông tin.  Độtin cậy: Uptime 99.95%, hoạt động 24/7. 4. Kết quảkiểm thử: o 100% 40 ca kiểm thửchức năng đạt yêu cầu. o Hệthống vượt qua kiểm thửtải (10 người dùng đồng thời), đảm bảo tính ổn định và bảo mật (theo OWASP). 5. Giá trịthực tiễn: o Hệthống không chỉquản lý công việc mà còn dựbáo rủi ro, gợi ý tối ưu lịch trình nhờAI, biến năng suất thành \"xương sống\" của doanh nghiệp hiện đại. o Cam kết minh bạch dữliệu và trải nghiệm người dùng thân thiện (giao diện trực quan, hỗtrợđa nền tảng). →Website Quản lý Công việc Thông minh khẳng định là giải pháp toàn diện, kết hợp thành công công nghệAI với nhu cầu quản lý công việc thực tế, mởra hướng tiếp cận mới cho năng suất lao động trong kỷnguyên số.",
+        "word_count": 361
+      },
+      {
+        "kind": "HEADING",
+        "title": "7. 1Kếtluận",
+        "title_raw": "7.1 Kết luận",
+        "bbox": [
+          84.95899963378906,
+          154.2677459716797,
+          152.52020263671875,
+          172.16464233398438
+        ],
+        "toc_ref": {
+          "page_hint": 37,
+          "toc_text": "    7.1Kếtluận ... 37"
+        },
+        "match_score": 0.9921
+      },
+      {
+        "kind": "HEADING",
+        "title": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+        "title_raw": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+        "bbox": [
+          84.95899963378906,
+          122.8277587890625,
+          391.669921875,
+          140.7246551513672
+        ],
+        "toc_ref": {
+          "page_hint": 37,
+          "toc_text": "CHƯƠNG 7 - KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN ... 37"
+        },
+        "match_score": 1.05
+      }
+    ],
+    "38": [
+      {
+        "kind": "TEXT",
+        "text_content": "- Có thểxuất dữliệu ra như Excel, Word, … - Chuyển đổi vềmô hình App mobile đểcó thểthuận tiện hơn. TÀI LIỆU THAM KHẢO  IEEE Recommended Practice for Software Requirements Specifications,\" in IEEE  Std 830-1998, vol., no., pp.1-40, 20 Oct. 1998.  IEEE Guide for Developing System Requirements Specifications,\" in IEEE Std  1233-1996, vol., no., pp.1-30, 22 Dec. 1996.  Custom Software Requirements Specification Document Example (International",
+        "word_count": 70
+      }
+    ],
+    "39": [],
+    "40": []
+  },
+  "options": {
+    "detect_tables": true,
+    "detect_images": true,
+    "prefer_table_over_image": true,
+    "between_y_pad": 2.0,
+    "min_word_len": 2,
+    "min_words_per_text_block": 5,
+    "table_on_image_overlap_threshold": 0.5,
+    "image_inside_table_overlap_threshold": 0.35,
+    "require_image_center_inside_table": false,
+    "min_image_size": 20,
+    "table_page_cover_frac": 0.8,
+    "table_edge_margin_pt": 12.0
+  }
+}

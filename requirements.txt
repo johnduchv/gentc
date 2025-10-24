@@ -1,0 +1,8 @@
+pdfplumber
+PyMuPDF
+rapidfuzz
+camelot-py[cv]
+pandas
+python-dotenv
+openai
+mysql-connector-python

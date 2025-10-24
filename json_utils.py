@@ -1,0 +1,574 @@
+#!/usr/bin/env python3
+"""
+Fixed version: Match TOC headings to real PDF headings and produce section boundaries.
+Fixes issue with Chapter 5 being missed due to numbering extraction bug.
+"""
+from __future__ import annotations
+import json
+import re
+import unicodedata as ud
+import math
+import statistics as stats
+from dataclasses import dataclass, asdict
+from typing import List, Optional, Dict, Any, Tuple
+
+try:
+    from rapidfuzz import fuzz
+
+    def fuzzy_ratio(a: str, b: str) -> float:
+        return fuzz.token_set_ratio(a, b) / 100.0
+
+    def fuzzy_ratio_raw(a: str, b: str) -> float:
+        return fuzz.QRatio(a, b) / 100.0
+
+except Exception:
+    import difflib
+
+    def fuzzy_ratio(a: str, b: str) -> float:
+        return difflib.SequenceMatcher(None, a, b).ratio()
+
+    fuzzy_ratio_raw = fuzzy_ratio
+
+import fitz  # PyMuPDF
+
+# --------------------- Normalization helpers ---------------------
+
+NBSP = "\u00a0"
+INVISIBLES = ["\u200b", "\u200c", "\u200d", "\ufeff"]
+DOTLIKE = r"[\.·•∙‧・⸱·]"
+
+_ws_re = re.compile(r"\s+")
+_hyphen_linebreak_re = re.compile(r"-\s*\n")
+_num_sep_re = re.compile(r"\s*(?:" + DOTLIKE + r"|\-|\s)\s*")
+
+# FIXED: More robust numbering extraction patterns
+# Pattern 1: Standard chapter/section numbering (e.g., "Chương 5.", "5.1", "5.1.1")
+_num_prefix_re = re.compile(
+    r"^\s*(?:ch[uư]ơng|m[uư]c|section|§)?\s*(\d+(?:\s*(?:"
+    + DOTLIKE
+    + r"|\-|\s)\s*\d+)*)\s*\.?\s*",
+    re.IGNORECASE,
+)
+
+# Pattern 2: Special case for "Chương X." format without subsequent numbering
+_chapter_only_re = re.compile(
+    r"^\s*(ch[uư]ơng|chapter)\s+(\d+)\s*\.?\s*",
+    re.IGNORECASE,
+)
+
+
+@dataclass
+class Anchor:
+    numbering: Optional[str]
+    title_core: str
+    page_hint: int  # 0-based
+    level: Optional[int]
+    raw: str  # original TOC line
+
+
+@dataclass
+class Candidate:
+    page: int  # 0-based
+    text_raw: str
+    text_token: str
+    text_squash: str
+    text_nodiac_squash: str
+    numbering: Optional[str]
+    title_core: str
+    bbox: Tuple[float, float, float, float]
+    y_top: float
+    y_bottom: float
+    font_size: float
+    is_bold: bool
+
+
+@dataclass
+class MatchResult:
+    level: int
+    numbering: Optional[str]
+    title: str
+    title_raw: str
+    page_start: int  # 0-based
+    bbox: Tuple[float, float, float, float]
+    y_boundary_start: float
+    page_end: Optional[int]  # 0-based
+    y_boundary_end: Optional[float]
+    toc_ref: Dict[str, Any]
+    match_score: float
+    match_method: str
+    style_features: Dict[str, Any]
+    section_id: str
+
+
+# --------------------- Text normalization ---------------------
+
+
+def normalize_unicode(s: str) -> str:
+    if not s:
+        return s
+    s = s.replace(NBSP, " ")
+    for ch in INVISIBLES:
+        s = s.replace(ch, "")
+    s = ud.normalize("NFKC", s)
+    return s
+
+
+_def_dot_sub_re = re.compile(DOTLIKE)
+
+
+def normalize_dots(s: str) -> str:
+    return _def_dot_sub_re.sub(".", s)
+
+
+def normalize_whitespace_keep_one(s: str) -> str:
+    s = _hyphen_linebreak_re.sub("", s)
+    s = s.replace("\n", " ")
+    s = _ws_re.sub(" ", s).strip()
+    return s
+
+
+def strip_diacritics(s: str) -> str:
+    nfkd = ud.normalize("NFKD", s)
+    return "".join(c for c in nfkd if not ud.combining(c))
+
+
+def squash_spaces(s: str) -> str:
+    return s.replace(" ", "")
+
+
+def canonical_numbering_from_text(s: str) -> Tuple[Optional[str], str]:
+    """
+    FIXED: Better extraction of numbering from text.
+    Handles cases like "Chương 5.Xây dựng AI" where period immediately follows number.
+    """
+    s0 = normalize_unicode(s)
+    s1 = normalize_dots(s0)
+    s1 = normalize_whitespace_keep_one(s1)
+
+    # Check for chapter-only format first
+    chapter_match = _chapter_only_re.search(s1)
+    if chapter_match:
+        num = chapter_match.group(2)
+        title_core = s1[chapter_match.end() :].strip()
+        # Handle case where title immediately follows dot (no space)
+        if title_core.startswith("."):
+            title_core = title_core[1:].strip()
+        return num, title_core
+
+    # Standard numbering extraction
+    m = _num_prefix_re.search(s1)
+    if m:
+        raw_num = m.group(1)
+        parts = [p for p in _num_sep_re.split(raw_num) if p]
+        if parts:
+            num = ".".join(parts)
+            if num.endswith("."):
+                num = num[:-1]
+            title_core = s1[m.end() :].strip()
+            # Handle case where title immediately follows dot
+            if title_core.startswith("."):
+                title_core = title_core[1:].strip()
+            return num, title_core
+
+    return None, s1
+
+
+def to_token_and_variants(s: str) -> Tuple[str, str, str]:
+    s = normalize_unicode(s)
+    s = normalize_dots(s)
+    token = normalize_whitespace_keep_one(s).lower()
+    squash = squash_spaces(token)
+    nodiac_squash = squash_spaces(strip_diacritics(token))
+    return token, squash, nodiac_squash
+
+
+# --------------------- TOC parsing ---------------------
+
+_page_at_end_re = re.compile(r"^(.*?)(\.{2,}|\s+)?(\d+)\s*$")
+
+
+def parse_toc_line(line: str) -> Optional[Anchor]:
+    """
+    FIXED: Better handling of TOC lines, especially those with periods immediately after numbers.
+    """
+    line = line.strip()
+    if not line:
+        return None
+
+    m = _page_at_end_re.match(line)
+    if not m:
+        return None
+
+    left, _, page_s = m.groups()
+    try:
+        page_hint_1based = int(page_s)
+    except ValueError:
+        return None
+
+    text = left.strip(" .\t")
+
+    # Special handling for lines like "Chương 5.Xây dựng AI"
+    # where the period is attached to the number
+    if re.match(r"^ch[uư]ơng\s+\d+\.[^0-9]", text, re.IGNORECASE):
+        # Split at the first period after the chapter number
+        parts = re.split(r"(ch[uư]ơng\s+\d+)\.", text, maxsplit=1, flags=re.IGNORECASE)
+        if len(parts) >= 3:
+            text = parts[1] + " " + parts[2]
+
+    numbering, title_core = canonical_numbering_from_text(text)
+    level = None
+    if numbering:
+        level = len(numbering.split("."))
+
+    return Anchor(
+        numbering=numbering,
+        title_core=title_core,
+        page_hint=max(page_hint_1based - 1, 0),
+        level=level,
+        raw=line,
+    )
+
+
+def parse_toc_file(path: str) -> List[Anchor]:
+    anchors: List[Anchor] = []
+    with open(path, "r", encoding="utf-8") as f:
+        for line in f:
+            a = parse_toc_line(line)
+            if a:
+                anchors.append(a)
+    return anchors
+
+
+# --------------------- PDF candidate extraction ---------------------
+
+_bold_name_re = re.compile(r"bold", re.IGNORECASE)
+
+
+def page_candidates(doc: fitz.Document, page: fitz.Page) -> List[Candidate]:
+    d = page.get_text("dict")
+    spans_all = []
+    for b in d.get("blocks", []):
+        for l in b.get("lines", []):
+            for s in l.get("spans", []):
+                spans_all.append(s)
+
+    if spans_all:
+        sizes = [s.get("size", 0.0) for s in spans_all]
+        med = stats.median(sizes)
+        p80 = stats.quantiles(sizes, n=5)[-1] if len(sizes) >= 5 else med
+    else:
+        med = 10.0
+        p80 = 12.0
+
+    cand: List[Candidate] = []
+    for b in d.get("blocks", []):
+        if "lines" not in b:
+            continue
+        for l in b.get("lines", []):
+            spans = l.get("spans", [])
+            if not spans:
+                continue
+
+            texts = [s.get("text", "") for s in spans]
+            line_text_raw = "".join(texts).strip()
+            if not line_text_raw:
+                continue
+
+            max_size = max(s.get("size", 0.0) for s in spans)
+            any_bold = any(_bold_name_re.search(s.get("font", "")) for s in spans)
+
+            xs = []
+            ys = []
+            for s in spans:
+                bb = s.get("bbox", None)
+                if bb:
+                    l_, t_, r_, b_ = bb
+                    xs += [l_, r_]
+                    ys += [t_, b_]
+            if not xs or not ys:
+                continue
+            bbox = (min(xs), min(ys), max(xs), max(ys))
+            y_top, y_bottom = bbox[1], bbox[3]
+
+            token, squash, nodiac_squash = to_token_and_variants(line_text_raw)
+            num, title_core = canonical_numbering_from_text(line_text_raw)
+
+            # More relaxed criteria for candidates
+            style_prominent = (max_size >= p80) or (max_size >= med + 1.0) or any_bold
+            has_numbering = num is not None
+
+            # FIXED: Also consider lines that start with "Chương" even without clear numbering
+            is_chapter_line = re.match(r"^ch[uư]ơng\s+", line_text_raw.lower())
+
+            if not (has_numbering or style_prominent or is_chapter_line):
+                continue
+
+            cand.append(
+                Candidate(
+                    page=page.number,
+                    text_raw=line_text_raw,
+                    text_token=token,
+                    text_squash=squash,
+                    text_nodiac_squash=nodiac_squash,
+                    numbering=num,
+                    title_core=title_core,
+                    bbox=bbox,
+                    y_top=y_top,
+                    y_bottom=y_bottom,
+                    font_size=max_size,
+                    is_bold=any_bold,
+                )
+            )
+    return cand
+
+
+def build_candidates(doc: fitz.Document) -> Dict[int, List[Candidate]]:
+    out: Dict[int, List[Candidate]] = {}
+    for i in range(len(doc)):
+        out[i] = page_candidates(doc, doc[i])
+    return out
+
+
+# --------------------- Matching logic ---------------------
+
+
+@dataclass
+class Scored:
+    cand: Candidate
+    score: float
+    method: str
+
+
+def score_match(anchor: Anchor, cand: Candidate) -> Scored:
+    """
+    FIXED: More flexible matching, especially for chapter headings.
+    """
+    score = 0.0
+    method_tier = ""
+
+    # Numbering score
+    num_score = 0.0
+    if anchor.numbering and cand.numbering:
+        if cand.numbering == anchor.numbering:
+            num_score = 0.6
+        elif cand.numbering.startswith(anchor.numbering + "."):
+            num_score = 0.5
+        else:
+            # Check if they're both single numbers (like "5" matching "5")
+            if "." not in anchor.numbering and "." not in cand.numbering:
+                if anchor.numbering == cand.numbering:
+                    num_score = 0.6
+            else:
+                num_score = 0.0
+    elif anchor.numbering and not cand.numbering:
+        num_score = 0.0
+    elif not anchor.numbering:
+        num_score = 0.0
+
+    # Title comparisons
+    a_tok, a_sq, a_ndsq = to_token_and_variants(anchor.title_core)
+
+    # Calculate fuzzy ratios
+    rA = fuzzy_ratio(a_tok, cand.text_token)
+    rB = fuzzy_ratio(a_sq, cand.text_squash)
+    rC = fuzzy_ratio_raw(a_ndsq, cand.text_nodiac_squash)
+
+    # Style bonus
+    style_bonus = 0.0
+    if cand.is_bold:
+        style_bonus += 0.03
+    style_bonus += min(0.07, max(0.0, (cand.font_size - 10.0) * 0.01))
+
+    # FIXED: More lenient thresholds for matching
+    if (anchor.numbering and num_score >= 0.5 and rA >= 0.85) or (
+        not anchor.numbering and rA >= 0.90
+    ):
+        method_tier = "A_strict"
+        score = num_score + 0.3 * rA + style_bonus
+    elif (anchor.numbering and num_score >= 0.5 and rB >= 0.80) or (
+        not anchor.numbering and rB >= 0.85
+    ):
+        method_tier = "B_relaxed"
+        score = num_score + 0.3 * rB + style_bonus
+    elif (anchor.numbering and num_score >= 0.5 and rC >= 0.75) or (
+        not anchor.numbering and rC >= 0.80
+    ):
+        method_tier = "C_fallback"
+        score = num_score + 0.3 * rC + style_bonus
+    else:
+        method_tier = "Z_weak"
+        score = num_score * 0.8 + 0.2 * max(rA, rB, rC) + style_bonus * 0.5
+
+    return Scored(cand=cand, score=score, method=method_tier)
+
+
+def find_best_for_anchor(
+    anchor: Anchor, cand_by_page: Dict[int, List[Candidate]], page_count: int
+) -> Optional[Scored]:
+    # Search N-1, N, N+1 pages
+    pages_to_search: List[int] = []
+    N = anchor.page_hint
+    for off in (-1, 0, 1):
+        p = N + off
+        if 0 <= p < page_count:
+            pages_to_search.append(p)
+
+    scored: List[Scored] = []
+    for p in pages_to_search:
+        for c in cand_by_page.get(p, []):
+            s = score_match(anchor, c)
+            scored.append(s)
+
+    if not scored:
+        return None
+
+    best = max(scored, key=lambda x: x.score)
+    # FIXED: Lower threshold for acceptance
+    if best.score >= 0.65:  # Lowered from 0.70
+        method = f"p{best.cand.page - N:+d}_{best.method}"
+        return Scored(cand=best.cand, score=best.score, method=method)
+    return None
+
+
+# --------------------- Section boundary computation ---------------------
+
+
+def infer_level(numbering: Optional[str]) -> int:
+    if numbering:
+        return len(numbering.split("."))
+    return 1
+
+
+def compute_sections(matches: List[MatchResult], doc: fitz.Document) -> None:
+    matches.sort(key=lambda m: (m.page_start, m.y_boundary_start))
+    for i, m in enumerate(matches):
+        j = i + 1
+        while j < len(matches) and matches[j].level > m.level:
+            j += 1
+        if j < len(matches):
+            m.page_end = matches[j].page_start
+            m.y_boundary_end = matches[j].y_boundary_start
+        else:
+            last_ix = len(doc) - 1
+            m.page_end = last_ix
+            m.y_boundary_end = doc[last_ix].rect.br.y
+
+
+# --------------------- Debug mode ---------------------
+
+
+def run_with_debug(
+    pdf_path: str, toc_path: str, debug: bool = False
+) -> List[Dict[str, Any]]:
+    """Enhanced version with optional debug output"""
+    anchors = parse_toc_file(toc_path)
+    if not anchors:
+        raise RuntimeError("No TOC anchors parsed. Check your TOC file format.")
+
+    if debug:
+        print(f"Parsed {len(anchors)} TOC anchors:")
+        for a in anchors:
+            print(
+                f"  - Numbering: {a.numbering}, Title: {a.title_core}, Page: {a.page_hint + 1}"
+            )
+
+    doc = fitz.open(pdf_path)
+    cand_by_page = build_candidates(doc)
+
+    if debug:
+        total_candidates = sum(len(cs) for cs in cand_by_page.values())
+        print(f"\nFound {total_candidates} heading candidates across {len(doc)} pages")
+
+    matches: List[MatchResult] = []
+    unmatched: List[Anchor] = []
+
+    for idx, a in enumerate(anchors):
+        best = find_best_for_anchor(a, cand_by_page, len(doc))
+        if not best:
+            unmatched.append(a)
+            if debug:
+                print(f"  Unmatched: {a.raw}")
+            continue
+
+        c = best.cand
+        lvl = a.level if a.level is not None else infer_level(a.numbering)
+        mr = MatchResult(
+            level=lvl,
+            numbering=a.numbering if a.numbering else c.numbering,
+            title=a.title_core,
+            title_raw=c.text_raw,
+            page_start=c.page,
+            bbox=(
+                float(c.bbox[0]),
+                float(c.bbox[1]),
+                float(c.bbox[2]),
+                float(c.bbox[3]),
+            ),
+            y_boundary_start=float(c.y_bottom),
+            page_end=None,
+            y_boundary_end=None,
+            toc_ref={"page_hint": a.page_hint + 1, "toc_text": a.raw},
+            match_score=float(round(best.score, 4)),
+            match_method=best.method,
+            style_features={
+                "font_size": float(round(c.font_size, 2)),
+                "is_bold": bool(c.is_bold),
+            },
+            section_id=f"sec-{(a.numbering or a.title_core)[:32].replace(' ', '_')}-{idx}",
+        )
+        matches.append(mr)
+
+        if debug:
+            print(f"✓ Matched: {a.raw} -> Page {c.page + 1}, Score: {best.score:.3f}")
+
+    compute_sections(matches, doc)
+
+    # Convert to output format
+    out = []
+    for m in matches:
+        d = asdict(m)
+        d["page_start"] = m.page_start + 1
+        if m.page_end is not None:
+            d["page_end"] = m.page_end + 1
+        out.append(d)
+
+    if debug and unmatched:
+        print(f"\n  Warning: {len(unmatched)} TOC entries were not matched:")
+        for a in unmatched:
+            print(f"   - {a.raw}")
+
+    return out
+
+
+# --------------------- Main ---------------------
+
+
+def run(pdf_path: str, toc_path: str) -> List[Dict[str, Any]]:
+    return run_with_debug(pdf_path, toc_path, debug=False)
+
+
+if __name__ == "__main__":
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--pdf", required=True, help="Path to input PDF")
+    ap.add_argument(
+        "--toc", required=True, help="Path to TOC text file (one line per heading)"
+    )
+    ap.add_argument(
+        "--out",
+        required=False,
+        default=None,
+        help="Path to output JSON (default: print)",
+    )
+    ap.add_argument("--debug", action="store_true", help="Enable debug output")
+    args = ap.parse_args()
+
+    results = run_with_debug(args.pdf, args.toc, debug=args.debug)
+
+    if args.out:
+        with open(args.out, "w", encoding="utf-8") as f:
+            json.dump(results, f, ensure_ascii=False, indent=2)
+        print(f"Wrote {len(results)} headings -> {args.out}")
+    else:
+        print(json.dumps(results, ensure_ascii=False, indent=2))

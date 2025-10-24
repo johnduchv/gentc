@@ -1,0 +1,43 @@
+-- 1. Bảng SRS
+CREATE TABLE srs_document (
+  id           BIGINT PRIMARY KEY AUTO_INCREMENT,
+  name         VARCHAR(255) NOT NULL,
+  file_path    VARCHAR(500),
+  content_json JSON,
+  created_at   DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at   DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+
+-- 2. Bảng Scenario
+CREATE TABLE scenario (
+  id            BIGINT PRIMARY KEY AUTO_INCREMENT,
+  srs_id        BIGINT NOT NULL,
+  use_case_key  VARCHAR(100) NULL,
+  code          VARCHAR(50),
+  goal          VARCHAR(255) NOT NULL,
+  precondition  TEXT,
+  steps_json    JSON NOT NULL,
+  expected      TEXT,
+  status        ENUM('draft','approved') DEFAULT 'draft',
+  created_at    DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at    DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  deleted_at    DATETIME NULL,
+  CONSTRAINT fk_scenario_srs
+    FOREIGN KEY (srs_id) REFERENCES srs_document(id)
+    ON DELETE CASCADE ON UPDATE CASCADE,
+  INDEX (srs_id),
+  FULLTEXT INDEX ft_scn_goal (goal)
+) ENGINE=InnoDB;
+
+-- 3. Bảng Test Case
+CREATE TABLE test_case (
+  id            BIGINT PRIMARY KEY AUTO_INCREMENT,
+  scenario_id   BIGINT NOT NULL,
+  data_json     JSON NOT NULL,
+  created_at    DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at    DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  CONSTRAINT fk_tc_scenario
+    FOREIGN KEY (scenario_id) REFERENCES scenario(id)
+    ON DELETE CASCADE ON UPDATE CASCADE,
+  INDEX (scenario_id)
+) ENGINE=InnoDB;
