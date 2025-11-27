@@ -341,9 +341,14 @@ if __name__ == "__main__":
     # pdf_path = "/home/user/documents/test.pdf"
 
     # Relative path (works everywhere):
-    pdf_path = "your_document.pdf"
+    # pdf_path = "your_document.pdf"
 
     # For your case, use:
-    pdf_path = r"D:\extractv3\selected_pdf\thangkieuduc.pdf"
+    # pdf_path = r"D:\extractv3\selected_pdf\thangkieuduc.pdf"
+    # pdf_path = r"D:\extractv3\selected_pdf\thangkieuduc.pdf"
 
+    # pdf_path = r"D:\extractv3\benchmark\selected_pdf\001-3.5 - MôtảcácUsecase.pdf"
+    pdf_path = r"D:\extractv3\benchmark\selected_pdf\4-022-3.4 - Đặc tả các usecase.pdf"
+    # pdf_path = r"D:\extractv3\benchmark\selected_pdf\013-3.3 - . Ca sử dụng.pdf"
+    # pdf_path = r"D:\extractv3\benchmark\selected_pdf\2-022-3.3.2 - Môtảcasửdụng.pdf"
     simple_process(pdf_path)

@@ -1,0 +1,17 @@
+Tổng số entries trong Act: 48
+Tổng số entries trong Benchmark: 48
+Số entries khớp: 48
+Phần trăm khớp: 100.0% 
+Phần trăm khớp chính xác: 0.0% (do format khác nhau)
+Điểm tương đồng trung bình: 1.0
+
+"total_act_entries": 48,
+"total_benchmark_entries": 48,
+"matched_entries": 48,
+"unmatched_act_entries": 0,
+"match_percentage": 100.0,
+"exact_matches": 0,
+"fuzzy_matches": 48,
+"partial_matches": 0,
+"exact_percentage": 0.0,
+"average_similarity": 1.0,

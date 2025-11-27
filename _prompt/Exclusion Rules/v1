@@ -1,0 +1,8 @@
+What should not be tested - features, scenarios, areas
+
+- Do not write test cases for shared UI parts such as headers, footers, menus, or sidebars (E.g., Skip checking if the logo appears in the header.)
+- Do not include test cases for non-functional aspects such as performance or security unless explicitly requested (E.g., Skip page load speed or security vulnerability checks.)
+- Do not cover the internal logic or processes of third-party services such as Google Maps interactions, social login flow, payment gateway steps, unless customized or business-critical. Only check basic display if needed (E.g., Skip testing Google Maps pin movement or full social login authentication.)
+- Do not include test cases that are already covered or duplicated (E.g., Skip repeat form validation already tested elsewhere.)
+- Do not write cases for obvious actions unless they are critical (E.g., Skip "user can click button" or "page loads," unless it is a key business flow.)
+- Do not include minor cosmetic issues that do not affect functionality (E.g., Skip small spacing or text alignment checks.)

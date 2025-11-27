@@ -1,0 +1,1680 @@
+{
+  "table_10_page8.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Trò chuyện với trợ lý ảo"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Trò chuyện với trợ lý ảo"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng truy cập vào giao diện chatbot của hệ thống"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng truy cập vào giao diện chatbot của hệ thống"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là quản lý."
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là quản lý."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng ấn nút có biểu tượng ”+” để tạo 1 cuộc trò chuyện mới\n2. Người dùng nhập vào yêu cầu muốn chatbot thực hiện\n3. Người dùng nhấn nút ”Gửi”.\n4. Chatbot phản hồi lại yêu cầu người dùng"
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng ấn nút có biểu tượng ”+” để tạo 1 cuộc trò chuyện mới\n2. Người dùng nhập vào yêu cầu muốn chatbot thực hiện\n3. Người dùng nhấn nút ”Gửi”.\n4. Chatbot phản hồi lại yêu cầu người dùng"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "1. Người dùng có thể chọn 1 cuộc trò chuyện đã tồn tại\ntừ trước thay vì\ntạo cuộc\ntrò chuyện mới, sau đó tiếp tục bước 2 của luồng cơ bản\n2. Người dùng có thể gửi tài liệu dưới định dang pdf cho chatbot trước khi hỏi\n3. Nếu tại bước 4 của luồng cơ bản, chatbot phản hồi không vừa ý người dùng hoặc\nyêu cầu cung cấp thêm thông tin, quay lại bước 2 và tiếp tục luồng cơ bản"
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "1. Người dùng có thể chọn 1 cuộc trò chuyện đã tồn tại\ntừ trước thay vì\ntạo cuộc\ntrò chuyện mới, sau đó tiếp tục bước 2 của luồng cơ bản\n2. Người dùng có thể gửi tài liệu dưới định dang pdf cho chatbot trước khi hỏi\n3. Nếu tại bước 4 của luồng cơ bản, chatbot phản hồi không vừa ý người dùng hoặc\nyêu cầu cung cấp thêm thông tin, quay lại bước 2 và tiếp tục luồng cơ bản"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "1. Chatbot thực hiện thành công yêu cầu của người dùng và phản hồi lại cho người\ndùng 1 cách ngắn gọn, dễ hiểu\n2. Lịch sử hội thoại sẽ được lưu vào DB ngay sau khi chatbot đưa ra phản hồi"
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "1. Chatbot thực hiện thành công yêu cầu của người dùng và phản hồi lại cho người\ndùng 1 cách ngắn gọn, dễ hiểu\n2. Lịch sử hội thoại sẽ được lưu vào DB ngay sau khi chatbot đưa ra phản hồi"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "1. Khi chatbot trả lời sai quá 3 lần sẽ ngừng trả lời và đề xuất người\ndùng tìm sự tư vấn của chuyên gia\n2. Xảy ra lỗi khi gửi file tài liệu cho chatbot: Hiện thông báo chi\ntiết lỗi lên giao diện chatbot cho người dùng xem"
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "1. Khi chatbot trả lời sai quá 3 lần sẽ ngừng trả lời và đề xuất người\ndùng tìm sự tư vấn của chuyên gia\n2. Xảy ra lỗi khi gửi file tài liệu cho chatbot: Hiện thông báo chi\ntiết lỗi lên giao diện chatbot cho người dùng xem"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_11_page9.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Admin thêm người dùng mới vào hệ thống"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Admin thêm người dùng mới vào hệ thống"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Admin chọn ”thêm người dùng” trong trang quản lý người dùng."
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Admin chọn ”thêm người dùng” trong trang quản lý người dùng."
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là admin.\n3. Người dùng đã ở giao diện quản lý thông tin nhân viên của toàn hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là admin.\n3. Người dùng đã ở giao diện quản lý thông tin nhân viên của toàn hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Admin chọn ”Thêm người dùng” trong trang quản lý thông tin người dùng của\nhệ thống.\n2. Admin nhập đầy đủ các trường email và mật khẩu để đăng ký cho người dùng\nmới.\n3. Admin chọn ”Tạo”.\n4. Hệ thống ghi nhận thông tin admin vừa tạo và hiển thị thông báo tạo người dùng\nthành công.\n5. Admin vào phần hiển thị danh sách các email vừa được sử dụng để tạo người\ndùng mới.\n6. Admin chọn email trong danh sách đó.\n7. Admin điền đầy đủ các thông tin trong hồ sơ của người dùng mới vào công ty\nnhư: email, ngày sinh,\ntên đầy đủ, giới\ntính, mã nhân viên, vai\ntrò của người\ndùng mới trong công ty.\n8. Admin chọn ”Save”.\n9. Hệ thống ghi nhận thông tin chi tiết của người dùng mới và hiển thị thông báo\nlưu thông tin chi tiết của người dùng mới thành công."
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Admin chọn ”Thêm người dùng” trong trang quản lý thông tin người dùng của\nhệ thống.\n2. Admin nhập đầy đủ các trường email và mật khẩu để đăng ký cho người dùng\nmới.\n3. Admin chọn ”Tạo”.\n4. Hệ thống ghi nhận thông tin admin vừa tạo và hiển thị thông báo tạo người dùng\nthành công.\n5. Admin vào phần hiển thị danh sách các email vừa được sử dụng để tạo người\ndùng mới.\n6. Admin chọn email trong danh sách đó.\n7. Admin điền đầy đủ các thông tin trong hồ sơ của người dùng mới vào công ty\nnhư: email, ngày sinh,\ntên đầy đủ, giới\ntính, mã nhân viên, vai\ntrò của người\ndùng mới trong công ty.\n8. Admin chọn ”Save”.\n9. Hệ thống ghi nhận thông tin chi tiết của người dùng mới và hiển thị thông báo\nlưu thông tin chi tiết của người dùng mới thành công."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "Người dùng mới được tạo và lưu thông tin chi tiết thành công."
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "Người dùng mới được tạo và lưu thông tin chi tiết thành công."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "1. Admin không điền đầy đủ các trường thông tin khi tạo người dùng\nmới.\n2. Admin điền sai định dạng mail được yêu cầu.\n3. Admin không điền đủ các trường khi\ntạo thông tin chi\ntiết của\nngười dùng."
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "1. Admin không điền đầy đủ các trường thông tin khi tạo người dùng\nmới.\n2. Admin điền sai định dạng mail được yêu cầu.\n3. Admin không điền đủ các trường khi\ntạo thông tin chi\ntiết của\nngười dùng."
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_12_page10.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Chat trong nhóm"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Chat trong nhóm"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng chọn nhóm chat muốn chat"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng chọn nhóm chat muốn chat"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng đã ở giao diện chat."
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng đã ở giao diện chat."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng chọn nhóm chat muốn chat.\n2. Người dùng nhập tin nhắn.\n3. Người dùng nhấn gửi.\n4. Tin nhắn được gửi và hiển thị trên giao diện chat của các người dùng trong nhóm\nchat."
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng chọn nhóm chat muốn chat.\n2. Người dùng nhập tin nhắn.\n3. Người dùng nhấn gửi.\n4. Tin nhắn được gửi và hiển thị trên giao diện chat của các người dùng trong nhóm\nchat."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "Tin nhắn gửi thành công và hiển thị trên giao diện chat của các người dùng trong nhóm."
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "Tin nhắn gửi thành công và hiển thị trên giao diện chat của các người dùng trong nhóm."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "Người dùng không nhập gì trước khi gửi."
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "Người dùng không nhập gì trước khi gửi."
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_1_page1.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Đăng nhập vào ứng dụng."
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Đăng nhập vào ứng dụng."
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng mở ứng dụng, giao diện hiển thị form đăng nhập cho người dùng."
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng mở ứng dụng, giao diện hiển thị form đăng nhập cho người dùng."
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng phải có tài khoản trên hệ thống.\n2. Người dùng đang ở giao diện đăng nhập."
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng phải có tài khoản trên hệ thống.\n2. Người dùng đang ở giao diện đăng nhập."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "Người dùng nhập Email và Password rồi ấn ‘Log in’ để đăng nhập."
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "Người dùng nhập Email và Password rồi ấn ‘Log in’ để đăng nhập."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Không."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "Nếu thông tin người dùng cung cấp là chính xác và đúng vai\ntrò, hệ thống chuyển\nhướng người dùng đến trang ‘Home’. Nếu không, hiển thị\nthông báo với\nlỗi\ntương\nứng."
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "Nếu thông tin người dùng cung cấp là chính xác và đúng vai\ntrò, hệ thống chuyển\nhướng người dùng đến trang ‘Home’. Nếu không, hiển thị\nthông báo với\nlỗi\ntương\nứng."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "1. Người dùng nhập sai mật khẩu hoặc email.\n2. Người dùng quên mật khẩu, ấn chọn ”Forgot password”."
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "1. Người dùng nhập sai mật khẩu hoặc email.\n2. Người dùng quên mật khẩu, ấn chọn ”Forgot password”."
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_2_page1.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Quên mật khẩu"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Quên mật khẩu"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng mở ứng dụng, chọn ‘Forgot Password?’"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng mở ứng dụng, chọn ‘Forgot Password?’"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã có tài khoản trong hệ thống.\n2. Người dùng chưa đăng nhập vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã có tài khoản trong hệ thống.\n2. Người dùng chưa đăng nhập vào hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhập Email rồi ấn ‘Send email’.\n2. Hệ thống gửi đến mail mà người dùng nhập vào 1 form để người dùng đổi mật\nkhẩu.\n3. Người dùng nhập mật khẩu mới vào trong form và gửi đi.\n4. Hệ thống cập nhật mật khẩu mới của nguồi dùng và hướng người dùng đến trang\nđăng nhập."
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhập Email rồi ấn ‘Send email’.\n2. Hệ thống gửi đến mail mà người dùng nhập vào 1 form để người dùng đổi mật\nkhẩu.\n3. Người dùng nhập mật khẩu mới vào trong form và gửi đi.\n4. Hệ thống cập nhật mật khẩu mới của nguồi dùng và hướng người dùng đến trang\nđăng nhập."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "Mật khẩu mới được cập nhật và được sử dụng để nhập vào trường ”mật khẩu” cho\nnhững lần đăng nhập sau."
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "Mật khẩu mới được cập nhật và được sử dụng để nhập vào trường ”mật khẩu” cho\nnhững lần đăng nhập sau."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "Người dùng nhập sai email của mình."
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "Người dùng nhập sai email của mình."
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_3_page2.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Tạo task"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Tạo task"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng nhấn “Create Task”"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng nhấn “Create Task”"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã nhấn vào trang chính của một dự án\n2. Người dùng đã đăng nhập vào hệ thống bằng tài khoản của quản lý"
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã nhấn vào trang chính của một dự án\n2. Người dùng đã đăng nhập vào hệ thống bằng tài khoản của quản lý"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấn “Add Task” để vào giao diện tạo task.\n2. Người dùng điền đầy đủ các thông tin yêu cầu gồm: Tên dự án, Người đảm nhận,\nThời gian hết hạn, Mô tả task.\n3. Người dùng nhấn “Create” để xác nhận tạo task.\n4. Hệ thống ghi nhận task mới được tạo và hiển thị trong danh sách task."
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấn “Add Task” để vào giao diện tạo task.\n2. Người dùng điền đầy đủ các thông tin yêu cầu gồm: Tên dự án, Người đảm nhận,\nThời gian hết hạn, Mô tả task.\n3. Người dùng nhấn “Create” để xác nhận tạo task.\n4. Hệ thống ghi nhận task mới được tạo và hiển thị trong danh sách task."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "Một task được tạo thành công"
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "Một task được tạo thành công"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "Người dùng nhấn nút hủy trong quá trình tạo task"
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "Người dùng nhấn nút hủy trong quá trình tạo task"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không"
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không"
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_4_page3.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Chỉnh sửa task"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Chỉnh sửa task"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng chọn biểu tượng cây bút tại vị trí task cần chỉnh sửa."
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng chọn biểu tượng cây bút tại vị trí task cần chỉnh sửa."
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là quản lý.\n3. Người dùng đã nhấn vào trang chính của một dự án."
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là quản lý.\n3. Người dùng đã nhấn vào trang chính của một dự án."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấp vào biểu tượng cây bút.\n2. Người dùng chỉnh sửa các trường cần chỉnh sửa\n3. Người dùng nhấn nút ”Save Changes”\n4. Hệ thống ghi nhận những thay đổi và thông báo thay đổi thành công."
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấp vào biểu tượng cây bút.\n2. Người dùng chỉnh sửa các trường cần chỉnh sửa\n3. Người dùng nhấn nút ”Save Changes”\n4. Hệ thống ghi nhận những thay đổi và thông báo thay đổi thành công."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Không."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "Hệ thống ghi nhận những thay đổi của người dùng và thông báo thay đổi thành công."
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "Hệ thống ghi nhận những thay đổi của người dùng và thông báo thay đổi thành công."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "1. Người dùng quên không điền đầy đủ các trường yêu cầu.\n2. Người dùng thay đổi deadline của task sớm hơn thời gian bắt đầu\ncủa task."
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "1. Người dùng quên không điền đầy đủ các trường yêu cầu.\n2. Người dùng thay đổi deadline của task sớm hơn thời gian bắt đầu\ncủa task."
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_5_page4.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Xoá task"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Xoá task"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng chọn biểu tượng cây bút tại vị trí task cần xoá."
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng chọn biểu tượng cây bút tại vị trí task cần xoá."
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là quản lý.\n3. Người dùng đã nhấn vào trang chính của một dự án"
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là quản lý.\n3. Người dùng đã nhấn vào trang chính của một dự án"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấp vào biểu tượng cây bút.\n2. Người dùng nhấn nút ”Delete”.\n3. Hệ thống xác nhận người dùng có muốn xoá task hay không.\n4. Người dùng nhấn ”OK”.\n5. Hệ thống thông báo xoá task thành công."
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấp vào biểu tượng cây bút.\n2. Người dùng nhấn nút ”Delete”.\n3. Hệ thống xác nhận người dùng có muốn xoá task hay không.\n4. Người dùng nhấn ”OK”.\n5. Hệ thống thông báo xoá task thành công."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Không."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "Hệ thống xoá task khỏi danh sách task."
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "Hệ thống xoá task khỏi danh sách task."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "Người dùng bấm nút Cancel khi hệ thống xác nhận có muốn xoá task\nhay không."
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "Người dùng bấm nút Cancel khi hệ thống xác nhận có muốn xoá task\nhay không."
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_6_page5.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Chỉnh sửa thông tin tài khoản"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Chỉnh sửa thông tin tài khoản"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "1. Người dùng đã ở trang giao diện chỉnh sửa hồ sơ người dùng\n2. Người dùng nhấn vào biểu tượng cây bút trên ứng dụng."
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "1. Người dùng đã ở trang giao diện chỉnh sửa hồ sơ người dùng\n2. Người dùng nhấn vào biểu tượng cây bút trên ứng dụng."
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấn vào biểu tượng cây bút.\n2. Thực hiện các thao tác chỉnh sửa: tên hiển thị, giới tính, v.v..., sau đó nhấn “Lưu”.\n3. Hệ thống kiểm tra tính hợp lệ và lưu trữ dữ liệu."
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấn vào biểu tượng cây bút.\n2. Thực hiện các thao tác chỉnh sửa: tên hiển thị, giới tính, v.v..., sau đó nhấn “Lưu”.\n3. Hệ thống kiểm tra tính hợp lệ và lưu trữ dữ liệu."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Không."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "Thông tin tài khoản được cập nhật thành công."
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "Thông tin tài khoản được cập nhật thành công."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "1. Dữ liệu nhập sai định dạng."
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "1. Dữ liệu nhập sai định dạng."
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không."
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_7_page6.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Tạo dự án"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Tạo dự án"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng nhấn nút “Create Project”"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng nhấn nút “Create Project”"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống bằng tài khoản của quản lý\n2. Người dùng đã ở trang quản lý tất cả dự án"
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "1. Người dùng đã đăng nhập vào hệ thống bằng tài khoản của quản lý\n2. Người dùng đã ở trang quản lý tất cả dự án"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấn nút “Create Project” để mở giao diện tạo dự án\n2. Người dùng điền đầy đủ các thông tin cần thiết bao gồm: Tên dự án, Leader,\nClient, Due date của dự án.\n3. Người dùng nhấn nút Create để xác nhận tạo dự án mới"
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấn nút “Create Project” để mở giao diện tạo dự án\n2. Người dùng điền đầy đủ các thông tin cần thiết bao gồm: Tên dự án, Leader,\nClient, Due date của dự án.\n3. Người dùng nhấn nút Create để xác nhận tạo dự án mới"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "Người dùng tạo thông báo thành công"
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "Người dùng tạo thông báo thành công"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "1. Người dùng nhấn hủy không tạo nữa\n2. Người dùng nhập thông tin không hợp lệ hoặc không nhập đủ thông tin yêu cầu"
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "1. Người dùng nhấn hủy không tạo nữa\n2. Người dùng nhập thông tin không hợp lệ hoặc không nhập đủ thông tin yêu cầu"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không"
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không"
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_8_page6.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Thêm nhân viên vào dự án"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Thêm nhân viên vào dự án"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng nhấn vào trang employee của một dự án"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng nhấn vào trang employee của một dự án"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "Người dùng đã đăng nhập vào hệ thống bằng tài khoản của quản lý"
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "Người dùng đã đăng nhập vào hệ thống bằng tài khoản của quản lý"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhập mã nhân viên vào trường nhập “Add employee”\n2. Người dùng nhấn “Add” để thêm nhân viên vào dự án"
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhập mã nhân viên vào trường nhập “Add employee”\n2. Người dùng nhấn “Add” để thêm nhân viên vào dự án"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Người dùng có thể chọn tên nhân viên gợi ý ở dưới trường nhập tên nhân viên"
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Người dùng có thể chọn tên nhân viên gợi ý ở dưới trường nhập tên nhân viên"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "1. Nhân viên được add thành công có trong danh sách nhân viên\n2. Nhân viên được thêm vào group chat tương ứng với ID của dự án"
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "1. Nhân viên được add thành công có trong danh sách nhân viên\n2. Nhân viên được thêm vào group chat tương ứng với ID của dự án"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "1. Người dùng nhập mã nhân viên không tồn tại trong hệ thống.\n2. Người dùng nhập mã có role không phải là nhân viên."
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "1. Người dùng nhập mã nhân viên không tồn tại trong hệ thống.\n2. Người dùng nhập mã có role không phải là nhân viên."
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không"
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không"
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_9_page7.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Use Case Name",
+              "1": "Báo cáo"
+            },
+            "benchmark_row": {
+              "0": "Use Case Name",
+              "1": "Báo cáo"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng nhấn vào biểu tượng máy ảnh"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng nhấn vào biểu tượng máy ảnh"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Precondition",
+              "1": "Người dùng đã đăng nhập vào ứng dụng trên thiết bị di động bằng tài khoản nhân viên"
+            },
+            "benchmark_row": {
+              "0": "Precondition",
+              "1": "Người dùng đã đăng nhập vào ứng dụng trên thiết bị di động bằng tài khoản nhân viên"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấn vào biểu tượng chụp ảnh để mở giao diện quét Barcode.\n2. Người dùng đưa Barcode vào khung hình và chụp ảnh.\n3. Hệ thống hiện thị thông tin chi tiết của task.\n4. Người dùng nhấn vào nút ”Nhập báo cáo” để sang trang viết báo cáo.\n5. Người dùng điền nội dung báo cáo và nhấn nút gửi."
+            },
+            "benchmark_row": {
+              "0": "Basic Path",
+              "1": "1. Người dùng nhấn vào biểu tượng chụp ảnh để mở giao diện quét Barcode.\n2. Người dùng đưa Barcode vào khung hình và chụp ảnh.\n3. Hệ thống hiện thị thông tin chi tiết của task.\n4. Người dùng nhấn vào nút ”Nhập báo cáo” để sang trang viết báo cáo.\n5. Người dùng điền nội dung báo cáo và nhấn nút gửi."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            },
+            "benchmark_row": {
+              "0": "Alternative Paths",
+              "1": "Không"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Postcondition",
+              "1": "Báo cáo được gửi thành công"
+            },
+            "benchmark_row": {
+              "0": "Postcondition",
+              "1": "Báo cáo được gửi thành công"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Paths",
+              "1": "1. Người dùng thoát sang trang khác không gửi báo cáo nữa.\n2. Không quét được mã barcode\n3. Mã barcode không có trong database."
+            },
+            "benchmark_row": {
+              "0": "Exception Paths",
+              "1": "1. Người dùng thoát sang trang khác không gửi báo cáo nữa.\n2. Không quét được mã barcode\n3. Mã barcode không có trong database."
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Other",
+              "1": "Không"
+            },
+            "benchmark_row": {
+              "0": "Other",
+              "1": "Không"
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "summary": {
+    "total_files_evaluated": 12,
+    "exact_matches": 12,
+    "fuzzy_matches": 0,
+    "partial_matches": 0,
+    "no_matches": 0,
+    "match_percentage": 100.0,
+    "exact_match_percentage": 100.0,
+    "average_similarity": 1.0
+  }
+}

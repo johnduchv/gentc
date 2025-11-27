@@ -1,0 +1,38 @@
+UI Testing
+
+User interface elements, layout consistency, visual aspects, and interface design validation
+
+
+Functional Testing
+
+Core business logic, feature functionality, user workflows, and application behavior validation
+
+
+Data Validation Testing
+
+Input field validation, boundary testing, data integrity, format validation, required fields and length limits
+
+
+Security Testing
+
+Authentication, authorization, input validation, SQL injection, XSS, CSRF protection, session management, data encryption, and other security concerns
+
+
+Performance Testing
+
+Response times under 3 seconds, loading behavior, page load speed under 3 seconds, system performance under various conditions
+
+
+Accessibility Testing
+
+Keyboard navigation, screen readers, color contrast, WCAG compliance, Focus Management, ARIA labels, Alt Text, Semantic HTML, and disability accessibility
+
+
+API/Integration Testing
+
+API endpoints, request/response validation, status codes, API authentication, rate limiting, error handling, third-party integrations, data synchronization, and service contracts
+
+
+Responsive Testing
+
+Cross-device compatibility and responsive design validation, mobile (375px), tablet (768px, 1024px), desktop (1440px), large (1920px), and ultra-wide screen sizes (2560px)

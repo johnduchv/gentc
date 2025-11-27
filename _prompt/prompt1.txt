@@ -1,0 +1,244 @@
+BƯỚC 1: PHÂN TÍCH TỔNG QUAN (Overview Analysis)
+Suy nghĩ:
+"Trước khi đi vào chi tiết, tôi cần hiểu bức tranh toàn cảnh"
+Hành động cụ thể:
+
+Đọc toàn bộ tài liệu một lượt để nắm context
+Xác định: "Tài liệu này nói về chức năng/module gì?"
+Trích xuất: Mục đích nghiệp vụ chính (business purpose)
+Liệt kê: Các yêu cầu chức năng chính (functional requirements)
+
+Output mong đợi:
+Feature: [Tên chức năng]
+Business Goal: [Mục đích nghiệp vụ]
+Main Requirements:
+  - Requirement 1
+  - Requirement 2
+  - Requirement 3
+
+BƯỚC 2: XÁC ĐỊNH SCOPE & CONTEXT (Scope Definition)
+Suy nghĩ:
+"Tôi cần xác định ranh giới và bối cảnh của test case"
+Hành động cụ thể:
+2.1 Phân tích Bối cảnh (Context)
+
+Hỏi: "Chức năng này được sử dụng khi nào?"
+Hỏi: "Điều kiện môi trường là gì?" (device, browser, network...)
+Hỏi: "Có phụ thuộc vào module/service nào khác không?"
+
+2.2 Xác định Vai trò Tác nhân (Actor/Role)
+
+Hỏi: "Ai có thể sử dụng chức năng này?"
+Liệt kê tất cả roles: Admin, Manager, User, Guest...
+Với mỗi role, xác định:
+
+Quyền hạn (permissions)
+Giới hạn (limitations)
+Khác biệt với role khác là gì?
+
+
+
+2.3 Điều kiện tiên quyết (Preconditions)
+
+Hỏi: "Trước khi test, hệ thống cần ở trạng thái nào?"
+Hỏi: "Cần chuẩn bị dữ liệu gì trước?"
+Hỏi: "User cần đã thực hiện những bước nào?"
+
+Output mong đợi:
+SCOPE ANALYSIS:
+
+Context:
+  - Usage Scenario: [Khi nào dùng]
+  - Dependencies: [Phụ thuộc gì]
+  - Environment: [Môi trường]
+
+Actors:
+  Role 1: [Tên role]
+    - Permissions: [Quyền hạn]
+    - Limitations: [Giới hạn]
+  Role 2: [Tên role]
+    - Permissions: [Quyền hạn]
+    - Limitations: [Giới hạn]
+
+Preconditions:
+  - Condition 1
+  - Condition 2
+
+BƯỚC 3: PHÂN TÍCH TƯƠNG TÁC (Interaction Analysis)
+Suy nghĩ:
+"Tôi cần hiểu rõ cách user và system trao đổi với nhau"
+Hành động cụ thể:
+3.1 Vẽ Luồng Chính (Happy Path)
+
+Bắt đầu từ: "User muốn làm gì?"
+Với mỗi hành động user:
+
+User thực hiện: [Action]
+System phản hồi: [Response]
+Kết quả: [Outcome]
+
+
+Tiếp tục cho đến khi đạt mục tiêu cuối
+
+3.2 Xác định Luồng Thay thế (Alternative Flows)
+
+Hỏi: "Ở mỗi bước, user có thể làm khác đi không?"
+Hỏi: "Có những lựa chọn nào khác?"
+Ví dụ:
+
+"Nếu user chọn option B thay vì A?"
+"Nếu user bỏ qua bước này?"
+
+
+
+3.3 Xác định Luồng Ngoại lệ (Exception Flows)
+
+Hỏi: "Điều gì có thể xảy ra sai?"
+Hỏi: "System xử lý lỗi như thế nào?"
+Ví dụ:
+
+Mất kết nối
+Timeout
+Invalid input
+Permission denied
+
+
+
+Output mong đợi:
+INTERACTION FLOWS:
+
+Happy Path:
+  1. User: [Action] → System: [Response] → Result: [Outcome]
+  2. User: [Action] → System: [Response] → Result: [Outcome]
+  ...
+
+Alternative Flows:
+  Alt-1: [Mô tả]
+    Steps: ...
+  Alt-2: [Mô tả]
+    Steps: ...
+
+Exception Flows:
+  Exc-1: [Lỗi gì]
+    Steps: ...
+    Expected: [System xử lý thế nào]
+
+BƯỚC 4: CHI TIẾT HÓA STEPS (Step Breakdown)
+Suy nghĩ:
+"Tôi cần phân tích kỹ từng bước một"
+Hành động cụ thể:
+4.1 Với mỗi step trong luồng:
+Step [N]: [Tên bước]
+
+Phân tích:
+  Q1: "Bước này làm gì?" 
+  → A: [Mô tả hành động]
+  
+  Q2: "Có dữ liệu input không?"
+  → A: Có/Không
+  → Nếu CÓ: Liệt kê các trường input
+  
+  Q3: "Cần validation gì?"
+  → A: [Liệt kê điều kiện validate]
+  
+  Q4: "Expected result là gì?"
+  → A: [Kết quả mong đợi cụ thể]
+  
+  Q5: "System phản hồi thế nào?"
+  → A: [UI change, message, status...]
+4.2 Đánh dấu Critical Steps
+
+Xác định: "Bước nào quan trọng nhất?"
+Xác định: "Bước nào dễ lỗi nhất?"
+→ Đánh dấu [CRITICAL] để focus test kỹ hơn
+
+Output mong đợi:
+DETAILED STEPS:
+
+Step 1: [Action name]
+  - Action: [Chi tiết]
+  - Input: [Có/Không] → [Danh sách fields nếu có]
+  - Validation: [Các điều kiện]
+  - Expected: [Kết quả]
+  - System Response: [Phản hồi]
+  - Priority: [Normal/Critical]
+
+Step 2: [Action name] [CRITICAL]
+  - Action: [Chi tiết]
+  ...
+
+BƯỚC 5: PHÂN TÍCH DỮ LIỆU (Data Analysis)
+Suy nghĩ:
+"Với mỗi trường dữ liệu, tôi cần hiểu rõ đặc tính của nó"
+Hành động cụ thể:
+5.1 Với mỗi trường input đã xác định:
+Field: [Tên trường]
+
+Bước 1: Xác định Kiểu dữ liệu cơ bản
+  Q: "Đây là kiểu gì?"
+  → String / Number / Date / Boolean / File / Array / Object
+  
+Bước 2: Xác định Định dạng cụ thể
+  Q: "Có định dạng đặc biệt không?"
+  → Email / Phone / URL / JSON / XML / Currency / Postal Code
+  → Pattern/Regex nếu có
+  
+Bước 3: Xác định Giới hạn
+  Q: "Có giới hạn gì?"
+  → Min length: [?]
+  → Max length: [?]
+  → Min value: [?]
+  → Max value: [?]
+  → Allowed values: [?]
+  → Forbidden values: [?]
+  
+Bước 4: Xác định Tính bắt buộc
+  Q: "Field này bắt buộc không?"
+  → Required / Optional
+  → Default value: [?]
+  
+Bước 5: Xác định Quy tắc nghiệp vụ
+  Q: "Có logic nghiệp vụ đặc biệt không?"
+  → Ví dụ: "Start date phải trước End date"
+  → Ví dụ: "Discount không được vượt quá Price"
+  → Ví dụ: "Email phải unique trong hệ thống"
+  
+Bước 6: Xác định Phụ thuộc
+  Q: "Field này phụ thuộc field khác không?"
+  → Ví dụ: "City phụ thuộc vào Country đã chọn"
+  → Ví dụ: "End Date chỉ hiện khi chọn Date Range"
+Output mong đợi:
+DATA SPECIFICATION:
+
+Field: username
+  - Type: String
+  - Format: Alphanumeric + underscore
+  - Min Length: 3
+  - Max Length: 20
+  - Required: Yes
+  - Business Rules:
+    • Must be unique
+    • Cannot start with number
+    • Case-insensitive
+  - Dependencies: None
+
+Field: email
+  - Type: String
+  - Format: Valid email (RFC 5322)
+  - Max Length: 255
+  - Required: Yes
+  - Business Rules:
+    • Must be unique
+    • Must be verified before activation
+  - Dependencies: None
+
+Field: start_date
+  - Type: Date
+  - Format: YYYY-MM-DD
+  - Required: Yes
+  - Business Rules:
+    • Cannot be in the past
+    • Must be before end_date
+  - Dependencies: 
+    • Affects end_date (must be after)
+

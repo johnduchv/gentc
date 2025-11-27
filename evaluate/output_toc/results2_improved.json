@@ -1,0 +1,366 @@
+{
+  "file_id": "2",
+  "total_act_entries": 59,
+  "total_benchmark_entries": 60,
+  "matched_entries": 58,
+  "unmatched_act_entries": 1,
+  "match_percentage": 98.31,
+  "exact_matches": 0,
+  "fuzzy_matches": 55,
+  "partial_matches": 3,
+  "exact_percentage": 0.0,
+  "average_similarity": 0.987,
+  "matches": [
+    {
+      "act": " Lờicamđoan ... 1",
+      "benchmark": " Lời cam đoan . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 1",
+      "similarity": 0.75,
+      "type": "partial"
+    },
+    {
+      "act": " Danhmụchìnhvẽ ... 5",
+      "benchmark": " Danh mục hình vẽ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 5",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": " Danhmụcbảngbiểu ... 7",
+      "benchmark": " Danh mục bảng biểu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 7",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": " Danhmụcthuậtngữ,viếttắt ... 8",
+      "benchmark": " Danh mục thuật ngữ, viết tắt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 8",
+      "similarity": 0.852,
+      "type": "partial"
+    },
+    {
+      "act": "1 Đặtvấnđề ... 11",
+      "benchmark": "1 Đặt vấn đề ... 11",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "1.1 Môtảbốicảnh ... 11",
+      "benchmark": "1.1 Mô tả bối cảnh . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 11",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "1.2 Nhữngsảnphẩmtươngtự ... 11",
+      "benchmark": "1.2 Những sản phẩm tương tự . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 11",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "1.3 Xácđịnhbàitoán,độngcơthựchiệnbàitoán ... 13",
+      "benchmark": "1.3 Xác định bài toán, động cơ thực hiện bài toán . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 13",
+      "similarity": 0.962,
+      "type": "fuzzy"
+    },
+    {
+      "act": "1.4 Môtảhệthống ... 14",
+      "benchmark": "1.4 Mô tả hệ thống . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 14",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "2 Kiếnthứcnềntảng ... 16",
+      "benchmark": "2 Kiến thức nền tảng ... 16",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "2.1 Côngnghệsửdụng ... 16",
+      "benchmark": "2.1 Công nghệ sử dụng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 16",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "2.1.1 CôngnghệxâydựnghệthốngBackend ... 16",
+      "benchmark": "2.1.1 Công nghệ xây dựng hệ thống Backend . . . . . . . . . . . . . . . . . . . . . . . . . . ... 16",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "2.1.2 CôngnghệxâydựnghệthốngFrontend ... 17",
+      "benchmark": "2.1.2 Công nghệ xây dựng hệ thống Frontend . . . . . . . . . . . . . . . . . . . . . . . . . . ... 17",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "2.1.3 CôngnghệxâydựngAI ... 17",
+      "benchmark": "2.1.3 Công nghệ xây dựng AI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 17",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3 Thuthậpphântíchđặctảyêucầu ... 18",
+      "benchmark": "3 Thu thập phân tích đặc tả yêu cầu ... 18",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3.1 Đốitượngsửdụng ... 18",
+      "benchmark": "3.1 Đối tượng sử dụng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 18",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3.2 Thuthậpyêucầu ... 18",
+      "benchmark": "3.2 Thu thập yêu cầu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 18",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3.2.1 Yêucầuchứcnăng ... 18",
+      "benchmark": "3.2.1 Yêu cầu chức năng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 18",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3.2.2 Yêucầuphichứcnăng ... 19",
+      "benchmark": "3.2.2 Yêu cầu phi chức năng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 19",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3.3 Phântíchvàđặctảcáccasửdụng ... 20",
+      "benchmark": "3.3 Phân tích và đặc tả các ca sử dụng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 20",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3.3.1 Biểuđồcasửdụng ... 20",
+      "benchmark": "3.3.1 Biểu đồ ca sử dụng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 20",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3.3.2 Môtảcasửdụng ... 21",
+      "benchmark": "3.3.2 Mô tả ca sử dụng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 21",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3.3.3 Biểuđồhoạtđộng ... 31",
+      "benchmark": "3.3.3 Biểu đồ hoạt động . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 31",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3.4 Tổngkếtchương3 ... 39",
+      "benchmark": "3.4 Tổng kết chương 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 39",
+      "similarity": 0.94,
+      "type": "fuzzy"
+    },
+    {
+      "act": "4 Phântíchthiếtkếhệthống ... 40",
+      "benchmark": "4 Phân tích thiết kế hệ thống ... 40",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "4.1 Kiếntrúchệthống ... 40",
+      "benchmark": "4.1 Kiến trúc hệ thống . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 40",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "4.2 Biểuđồtuầntự ... 41",
+      "benchmark": "4.2 Biểu đồ tuần tự . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 41",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "4.3 Cơsởdữliệu ... 47",
+      "benchmark": "4.3 Cơ sở dữ liệu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 47",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "4.3.1 Lượcđồcơsởdữliệu ... 47",
+      "benchmark": "4.3.1 Lược đồ cơ sở dữ liệu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 47",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "4.3.2 Môtảcáccollectionvàbảngcủacơsởdữliệu ... 50",
+      "benchmark": "4.3.2 Mô tả các collection và bảng của cơ sở dữ liệu . . . . . . . . . . . . . . . . . . . . . . ... 50",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "4.4 Tổngkếtchương4 ... 54",
+      "benchmark": "4.4 Tổng kết chương 4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 54",
+      "similarity": 0.94,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5 XâydựngchứcnăngAI ... 56",
+      "benchmark": "5 Xây dựng chức năng AI ... 56",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.1 Cơsởlýthuyết ... 56",
+      "benchmark": "5.1 Cơ sở lý thuyết . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 56",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.1.1 ThuậttoánBM42 ... 56",
+      "benchmark": "5.1.1 Thuật toán BM42 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 56",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.1.2 TổngquanvềRAG ... 57",
+      "benchmark": "5.1.2 Tổng quan về RAG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 57",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.1.3 KiếntrúcRAGvớiHybridSearch,RerankervàContextualCompressor ... 58",
+      "benchmark": "5.1.3 Kiến trúc RAG với Hybrid Search, Reranker và Contextual Compressor . . . . . . . . . ... 58",
+      "similarity": 0.869,
+      "type": "partial"
+    },
+    {
+      "act": "5.2 GiớithiệutổngquanvềhệthốngAI ... 60",
+      "benchmark": "5.2 Giới thiệu tổng quan về hệ thống AI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 60",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.3 MôtảthànhphầnvàchứcnăngcủahệthốngAI ... 60",
+      "benchmark": "5.3 Mô tả thành phần và chức năng của hệ thống AI . . . . . . . . . . . . . . . . . . . . . . . . . . ... 60",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.4 KỹthuậtvềAIvàmôhìnhđượcsửdụng ... 61",
+      "benchmark": "5.4 Kỹ thuật về AI và mô hình được sử dụng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 61",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.4.1 Kỹthuậtsửdụng ... 61",
+      "benchmark": "5.4.1 Kỹ thuật sử dụng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 61",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.4.2 Môhìnhsửdụng ... 63",
+      "benchmark": "5.4.2 Mô hình sử dụng: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 63",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.5 TinhchỉnhmôhìnhReranker ... 63",
+      "benchmark": "5.5 Tinh chỉnh mô hình Reranker . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 63",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.6 Dữliệuđượcsửdụng ... 64",
+      "benchmark": "5.6 Dữ liệu được sử dụng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 64",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.7 Prompt ... 65",
+      "benchmark": "5.7 Prompt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 65",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.8 Càiđặtthamsố ... 66",
+      "benchmark": "5.8 Cài đặt tham số . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 66",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.8.1 ThamsốLLM ... 66",
+      "benchmark": "5.8.1 Tham số LLM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 66",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.8.2 ThamsốRAG ... 67",
+      "benchmark": "5.8.2 Tham số RAG: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 67",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "5.8.3 Thamsốpipelinethuthậpdữliệu ... 67",
+      "benchmark": "5.8.3 Tham số pipeline thu thập dữ liệu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 67",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "6 Càiđặtvàkiểmthử ... 69",
+      "benchmark": "6 Cài đặt và kiểm thử ... 69",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "6.1 Giaodiệnhệthống,môtảgiaodiện ... 69",
+      "benchmark": "6.1 Giao diện hệ thống, mô tả giao diện . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 69",
+      "similarity": 0.926,
+      "type": "fuzzy"
+    },
+    {
+      "act": "6.1.1 Giaodiệnmobile ... 69",
+      "benchmark": "6.1.1 Giao diện mobile . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 69",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "6.1.2 Giaodiệnweb ... 78",
+      "benchmark": "6.1.2 Giao diện web . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 78",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "6.2 Kiểmthửhệthống ... 93",
+      "benchmark": "6.2 Kiểm thử hệ thống . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 93",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "6.2.1 Kiểmthửyêucầuphichứcnăng ... 93",
+      "benchmark": "6.2.1 Kiểm thử yêu cầu phi chức năng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 93",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "6.2.2 Kiểmthửyêucầuchứcnăng ... 95",
+      "benchmark": "6.2.2 Kiểm thử yêu cầu chức năng . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 95",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "6.2.3 KiểmthửmôhìnhReranker ... 105",
+      "benchmark": "6.2.3 Kiểm thử mô hình Reranker . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 105",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "6.2.4 Kiểmthửchatbot ... 106",
+      "benchmark": "6.2.4 Kiểm thử chatbot . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... 106",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "7 Kếtluận ... 112",
+      "benchmark": "7 Kết luận ... 112",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    }
+  ],
+  "unmatched": [
+    " Đónggópthànhviêntrongnhóm ... 2"
+  ]
+}

@@ -1,0 +1,62 @@
+Positive
+
+Mật khẩu hợp lệ (theo policy): ví dụ Abc123!@# — expect: accept.
+Negative — độ dài
+
+Rỗng — expect: lỗi "yêu cầu nhập".
+
+Quá ngắn (dưới min, e.g. 5 ký tự nếu min=8) — expect: lỗi "quá ngắn".
+
+Quá dài (vượt maxlength) — expect: trim hoặc lỗi tùy policy.
+
+Đúng boundary min (đúng 8 ký tự) — expect: accept.
+
+Đúng boundary max (đúng maxlength) — expect: accept / trim theo spec.
+
+Negative — ký tự / policy
+
+Thiếu chữ hoa (toàn chữ thường) — expect: lỗi nếu yêu cầu chữ hoa.
+
+Thiếu chữ thường (toàn chữ hoa) — expect: lỗi nếu yêu cầu chữ thường.
+
+Thiếu số — expect: lỗi nếu yêu cầu số.
+
+Thiếu ký tự đặc biệt — expect: lỗi nếu yêu cầu ký tự đặc biệt.
+
+Chỉ toàn khoảng trắng — expect: lỗi.
+
+Chứa ký tự unicode/emoji — expect: xử lý theo spec (allow/reject).
+
+Usability / UI
+
+Paste chuỗi dài từ clipboard — expect: chấp nhận hoặc giới hạn theo maxlength.
+
+Hiện/ẩn mật khẩu (toggle) — expect: thay đổi hiển thị mà vẫn giữ giá trị.
+
+Autofill / browser password manager — expect: form nhận giá trị đúng.
+
+Copy-paste trailing/leading spaces — expect: trim hoặc báo lỗi (theo spec).
+
+Security
+
+Mật khẩu là common password (123456, password) — expect: cảnh báo / reject nếu check danh sách đen.
+
+SQL/HTML injection trong mật khẩu — expect: chấp nhận giá trị nhưng backend phải xử lý an toàn (escape/sanitize).
+
+Lặp lại cố gắng đăng nhập (brute-force) — expect: khóa tạm thời sau N lần sai.
+
+Kiểm thử replay / reuse (password history) — expect: reject nếu tái sử dụng (nếu có policy).
+
+Edge / Integration
+
+Confirm password không khớp — expect: lỗi "không khớp".
+
+Submit form với enter từ trường mật khẩu — expect: form submit (hoặc theo UI).
+
+Unicode normalization: chữ giống nhau bằng mã khác (NFC vs NFD) — expect: xử lý nhất quán (normalize).
+
+Thử input bằng IME (tiếng Trung, Nhật) trước khi commit — expect: nhận đúng sau khi commit.
+
+Performance
+
+Mật khẩu cực dài (stress test, ví dụ 1M ký tự) — expect: xử lý/fail an toàn (không crash).

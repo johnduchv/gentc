@@ -408,7 +408,7 @@ def find_best_for_anchor(
     # Search N-1, N, N+1 pages
     pages_to_search: List[int] = []
     N = anchor.page_hint
-    for off in (-3,-2,-1, 0,1,2, 3):
+    for off in (-3,-2,-1,0,1,2,3):
         p = N + off
         if 0 <= p < page_count:
             pages_to_search.append(p)

@@ -1,0 +1,497 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+heading_json_compat_v2.py — outputs JSON in the SAME field order/schema as your original script.
+
+Key points:
+- Field order and names match the original `MatchResult` dataclass you used.
+- No rounding: keep raw float values from the PDF for bbox, font_size, y coordinates, and match_score.
+- Robust matching: merge split numbering/title, Vietnamese normalization, windowed + whole-doc fallback, optional global page delta.
+
+Usage
+-----
+python heading_json_compat_v2.py \
+  --pdf "D:/path/file.pdf" \
+  --toc "D:/path/toc.txt" \
+  --out "D:/path/out.json" \
+  [--window 3] [--thr 0.86] [--strong-thr 0.93] [--debug]
+
+Depends: PyMuPDF (fitz)
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import statistics as stats
+import sys
+import unicodedata as ud
+from dataclasses import dataclass, asdict, replace
+from difflib import SequenceMatcher
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+
+try:
+    import fitz  # PyMuPDF
+except Exception:
+    print("[fatal] PyMuPDF (fitz) is required. pip install pymupdf", file=sys.stderr)
+    raise
+
+# ==========================
+# Normalization helpers
+# ==========================
+NBSP = "\u00a0"
+INVISIBLES = ["\u200b", "\u200c", "\u200d", "\ufeff"]
+
+
+def normalize_unicode(s: str) -> str:
+    if not s:
+        return s
+    s = s.replace(NBSP, " ")
+    for ch in INVISIBLES:
+        s = s.replace(ch, "")
+    return ud.normalize("NFKC", s)
+
+
+def vn_key(s: str) -> str:
+    if not s:
+        return ""
+    s = normalize_unicode(s)
+    s = ud.normalize("NFD", s)
+    s = "".join(ch for ch in s if ud.category(ch) != "Mn")
+    s = re.sub(r"\s+", "", s)
+    return s.lower()
+
+
+def sim(a: str, b: str) -> float:
+    return SequenceMatcher(None, vn_key(a), vn_key(b)).ratio()
+
+
+# ==========================
+# TOC parsing (compatible with your original)
+# ==========================
+@dataclass
+class Anchor:
+    numbering: Optional[str]
+    title_core: str
+    page_hint: int  # 0-based
+    level: Optional[int]
+    raw: str
+
+
+TOC_TAIL = re.compile(r"^(?P<body>.*?)(?:[ .·•–\-]{3,}|…)?\s*(?P<page>\d+)\s*$")
+TOC_HEAD = re.compile(
+    r"^(?P<num>(?:CHƯƠNG\s+\d+|Chương\s+\d+|\d+(?:\.\d+)*))\s*[-–:]?\s*(?P<title>.+?)\s*$"
+)
+
+
+def infer_level_from_numbering(num: Optional[str]) -> Optional[int]:
+    if not num:
+        return None
+    if num.upper().startswith("CHƯƠNG") or num.capitalize().startswith("Chương"):
+        return 1
+    return len(num.split("."))
+
+
+def parse_toc_file(path: Path) -> List[Anchor]:
+    anchors: List[Anchor] = []
+    for raw in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        s = raw.strip()
+        if not s:
+            continue
+        m = TOC_TAIL.match(s)
+        if not m:
+            continue
+        body = m.group("body").strip()
+        page1 = int(m.group("page"))
+        m2 = TOC_HEAD.match(body)
+        if m2:
+            num = m2.group("num").strip()
+            title = m2.group("title").strip()
+        else:
+            num = None
+            title = body
+        title = re.sub(r"\s+", " ", title).strip()
+        level = infer_level_from_numbering(num)
+        anchors.append(Anchor(num, title, max(0, page1 - 1), level, raw))
+    return anchors
+
+
+# ==========================
+# PDF → candidates
+# ==========================
+@dataclass
+class Candidate:
+    page: int
+    text_raw: str
+    numbering: Optional[str]
+    font_size: float
+    y_center: float
+    y_bottom: float
+    bbox: Tuple[float, float, float, float]
+    is_bold: bool
+
+
+def _detect_numbering(text: str) -> Tuple[Optional[str], str]:
+    s = text.strip()
+    m = re.match(
+        r"^(?P<num>(?:CHƯƠNG\s+\d+|Chương\s+\d+|\d+(?:\.\d+)*))\s*[-–:]?\s*(?P<rest>.*)$",
+        s,
+    )
+    if m:
+        return m.group("num").strip(), m.group("rest").strip()
+    return None, s
+
+
+def _spans_text_bbox(
+    spans,
+) -> Tuple[str, float, float, float, Tuple[float, float, float, float], bool]:
+    texts = [s.get("text", "").strip() for s in spans if s.get("text")]
+    raw = " ".join(t for t in texts if t).strip()  # preserve spaces
+    sizes = [float(s.get("size", 0.0)) for s in spans if s.get("size")]
+    font = float(sum(sizes) / len(sizes)) if sizes else 0.0
+    ycs = [(s["bbox"][1] + s["bbox"][3]) / 2.0 for s in spans if s.get("bbox")]
+    y_center = float(sum(ycs) / len(ycs)) if ycs else 0.0
+    xs0 = [s["bbox"][0] for s in spans if s.get("bbox")]
+    ys0 = [s["bbox"][1] for s in spans if s.get("bbox")]
+    xs1 = [s["bbox"][2] for s in spans if s.get("bbox")]
+    ys1 = [s["bbox"][3] for s in spans if s.get("bbox")]
+    bbox = (min(xs0), min(ys0), max(xs1), max(ys1)) if xs0 else (0.0, 0.0, 0.0, 0.0)
+    y_bottom = bbox[3]
+    # Bold heuristic: any span flagged bold or font name contains 'bold'
+    is_bold = False
+    for s in spans:
+        try:
+            if (s.get("flags", 0) & 2) or ("bold" in str(s.get("font", "")).lower()):
+                is_bold = True
+                break
+        except Exception:
+            pass
+    return raw, font, y_center, y_bottom, bbox, is_bold
+
+
+def page_candidates(doc, i: int) -> List[Candidate]:
+    page = doc[i]
+    data = page.get_text("dict")
+    cands: List[Candidate] = []
+
+    for block in data.get("blocks", []):
+        if block.get("type") != 0:
+            continue
+        for line in block.get("lines", []):
+            spans = line.get("spans", [])
+            if not spans:
+                continue
+            raw, fsize, ymid, ybot, bbox, is_bold = _spans_text_bbox(spans)
+            if not raw:
+                continue
+            num, _ = _detect_numbering(raw)
+            cands.append(Candidate(i, raw, num, fsize, ymid, ybot, bbox, is_bold))
+
+    return _merge_number_plus_title(cands)
+
+
+def _merge_number_plus_title(cands: List[Candidate]) -> List[Candidate]:
+    out: List[Candidate] = []
+    i = 0
+    only_num = re.compile(r"^\s*(?:CHƯƠNG\s+\d+|Chương\s+\d+|\d+(?:\.\d+)*)\s*$")
+    while i < len(cands):
+        cur = cands[i]
+        if only_num.match(cur.text_raw) and i + 1 < len(cands):
+            nxt = cands[i + 1]
+            if nxt.page == cur.page:
+                merged = f"{cur.text_raw.strip()} {nxt.text_raw.strip()}".strip()
+                num, _ = _detect_numbering(merged)
+                x0 = min(cur.bbox[0], nxt.bbox[0])
+                y0 = min(cur.bbox[1], nxt.bbox[1])
+                x1 = max(cur.bbox[2], nxt.bbox[2])
+                y1 = max(cur.bbox[3], nxt.bbox[3])
+                out.append(
+                    replace(
+                        nxt,
+                        text_raw=merged,
+                        numbering=num,
+                        bbox=(x0, y0, x1, y1),
+                        y_bottom=y1,
+                    )
+                )
+                i += 2
+                continue
+        out.append(cur)
+        i += 1
+    return out
+
+
+# ==========================
+# Matching (keep order/fields like original)
+# ==========================
+@dataclass
+class MatchResult:
+    level: int
+    numbering: Optional[str]
+    title: str
+    title_raw: str
+    page_start: int  # 0-based
+    bbox: Tuple[float, float, float, float]
+    y_boundary_start: float
+    page_end: Optional[int]  # 0-based
+    y_boundary_end: Optional[float]
+    toc_ref: Dict[str, Any]
+    match_score: float
+    match_method: str
+    style_features: Dict[str, Any]
+    section_id: str
+
+
+@dataclass
+class Scored:
+    cand: Candidate
+    score: float
+    method: str
+
+
+def _num_pattern(numbering: Optional[str]) -> Optional[re.Pattern]:
+    if not numbering:
+        return None
+    pat = re.escape(numbering)
+    pat = pat.replace(r"\.", r"[\.|\-–·•]\s*")
+    try:
+        return re.compile(r"\b" + pat + r"\b")
+    except re.error:
+        return None
+
+
+def score_match(a: Anchor, c: Candidate) -> Scored:
+    title_sim = sim(a.title_core, c.text_raw)
+    score = float(title_sim)  # no rounding
+    method = "T"
+    num_re = _num_pattern(a.numbering)
+    if num_re and num_re.search(c.text_raw):
+        score += 0.05
+        method = "T+N"
+    return Scored(c, score, method)
+
+
+def find_best_for_anchor(
+    a: Anchor,
+    cand_by_page: Dict[int, List[Candidate]],
+    page_count: int,
+    window: int,
+    thr: float,
+    strong_thr: float,
+    debug: bool,
+) -> Optional[Scored]:
+    N = max(0, min(page_count - 1, a.page_hint))
+    pages = [
+        p for off in range(-window, window + 1) if 0 <= (p := N + off) < page_count
+    ]
+
+    scored: List[Scored] = []
+    for p in pages:
+        for c in cand_by_page.get(p, []):
+            scored.append(score_match(a, c))
+    best = max(scored, key=lambda x: x.score) if scored else None
+
+    if not best or best.score < thr:
+        scored2: List[Scored] = []
+        for p, lst in cand_by_page.items():
+            for c in lst:
+                scored2.append(score_match(a, c))
+        if scored2:
+            b2 = max(scored2, key=lambda x: x.score)
+            if (not best) or (b2.score > best.score):
+                best = b2
+
+    if not best:
+        if debug:
+            print(f"[nohit] '{a.title_core}' hint={N+1}")
+        return None
+
+    if best.score >= thr or best.score >= strong_thr:
+        if debug:
+            print(
+                f"[match] '{a.title_core[:60]}' hint={N+1} -> p{best.cand.page+1} score={best.score}"
+            )
+        return best
+
+    if debug:
+        print(f"[nohit] '{a.title_core[:60]}' hint={N+1} best={best.score}")
+    return None
+
+
+def estimate_delta(
+    anchors: List[Anchor],
+    cand_by_page: Dict[int, List[Candidate]],
+    page_count: int,
+    debug: bool,
+) -> int:
+    probes = [a for a in anchors if a.numbering and a.numbering.count(".") <= 1][:5]
+    deltas: List[int] = []
+    for a in probes:
+        s = find_best_for_anchor(
+            a, cand_by_page, page_count, window=10, thr=0.0, strong_thr=0.0, debug=False
+        )
+        if s:
+            deltas.append(s.cand.page - a.page_hint)
+    if deltas:
+        d = int(round(stats.median(deltas)))
+        if debug:
+            print(f"[delta] estimated global page shift = {d}")
+        return d
+    if anchors and min(a.page_hint for a in anchors) >= page_count:
+        d = -min(a.page_hint for a in anchors)
+        if debug:
+            print(f"[delta] rebase to doc start = {d}")
+        return d
+    return 0
+
+
+# ==========================
+# Section boundary computation (same logic / ordering)
+# ==========================
+
+
+def infer_level(numbering: Optional[str]) -> int:
+    if numbering:
+        if numbering.upper().startswith("CHƯƠNG") or numbering.capitalize().startswith(
+            "Chương"
+        ):
+            return 1
+        return len(numbering.split("."))
+    return 1
+
+
+def compute_sections(matches: List[MatchResult], doc: fitz.Document) -> None:
+    # Sort like original: by start page then by y position
+    matches.sort(key=lambda m: (m.page_start, m.y_boundary_start))
+    for i, m in enumerate(matches):
+        j = i + 1
+        while j < len(matches) and matches[j].level > m.level:
+            j += 1
+        if j < len(matches):
+            m.page_end = matches[j].page_start
+            m.y_boundary_end = matches[j].y_boundary_start
+        else:
+            last_ix = len(doc) - 1
+            m.page_end = last_ix
+            m.y_boundary_end = doc[last_ix].rect.br.y
+
+
+# ==========================
+# Orchestration
+# ==========================
+
+
+def run(
+    pdf: Path,
+    toc: Path,
+    out: Path,
+    window: int,
+    thr: float,
+    strong_thr: float,
+    debug: bool,
+) -> None:
+    anchors = parse_toc_file(toc)
+    if debug:
+        print(f"Parsed {len(anchors)} TOC anchors")
+        for a in anchors:
+            print(
+                f"  - Numbering: {a.numbering}, Title: {a.title_core}, Page: {a.page_hint + 1}"
+            )
+
+    doc = fitz.open(str(pdf))
+    page_count = doc.page_count
+    cand_by_page: Dict[int, List[Candidate]] = {
+        p: page_candidates(doc, p) for p in range(page_count)
+    }
+
+    delta = estimate_delta(anchors, cand_by_page, page_count, debug)
+    if delta:
+        for a in anchors:
+            a.page_hint = min(max(0, a.page_hint + delta), page_count - 1)
+
+    matches: List[MatchResult] = []
+    unmatched: List[Anchor] = []
+
+    for idx, a in enumerate(anchors):
+        s = find_best_for_anchor(
+            a, cand_by_page, page_count, window, thr, strong_thr, debug
+        )
+        if not s:
+            unmatched.append(a)
+            if debug:
+                print(f"  Unmatched: {a.raw}")
+            continue
+        c = s.cand
+        lvl = a.level if a.level is not None else infer_level(a.numbering)
+        mr = MatchResult(
+            level=lvl,
+            numbering=a.numbering if a.numbering else c.numbering,
+            title=a.title_core,
+            title_raw=c.text_raw,
+            page_start=c.page,
+            bbox=(
+                float(c.bbox[0]),
+                float(c.bbox[1]),
+                float(c.bbox[2]),
+                float(c.bbox[3]),
+            ),
+            y_boundary_start=float(c.y_bottom),
+            page_end=None,
+            y_boundary_end=None,
+            toc_ref={"page_hint": a.page_hint + 1, "toc_text": a.raw},
+            match_score=float(s.score),  # NO rounding
+            match_method=s.method,
+            style_features={
+                "font_size": float(c.font_size),
+                "is_bold": bool(c.is_bold),
+            },
+            section_id=f"sec-{(a.numbering or a.title_core)[:32].replace(' ', '_')}-{idx}",
+        )
+        matches.append(mr)
+        if debug:
+            print(f"✓ Matched: {a.raw} -> Page {c.page + 1}, Score: {s.score}")
+
+    compute_sections(matches, doc)
+
+    # Produce list in exact field order via asdict(MatchResult)
+    out_list: List[Dict[str, Any]] = []
+    for m in matches:
+        d = asdict(m)
+        # convert pages to 1-based like original
+        d["page_start"] = m.page_start + 1
+        if m.page_end is not None:
+            d["page_end"] = m.page_end + 1
+        out_list.append(d)
+
+    if debug and unmatched:
+        print(f"\n  Warning: {len(unmatched)} TOC entries were not matched:")
+        for a in unmatched:
+            print(f"   - {a.raw}")
+
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(out_list, ensure_ascii=False, indent=2), encoding="utf-8")
+    if debug:
+        print(f"[done] matched={len(out_list)} → {out}")
+
+
+def main():
+    ap = argparse.ArgumentParser(
+        description="TOC→PDF heading matcher (compat JSON, no rounding)"
+    )
+    ap.add_argument("--pdf", required=True, type=Path)
+    ap.add_argument("--toc", required=True, type=Path)
+    ap.add_argument("--out", required=True, type=Path)
+    ap.add_argument("--window", type=int, default=3)
+    ap.add_argument("--thr", type=float, default=0.86)
+    ap.add_argument("--strong-thr", type=float, default=0.93)
+    ap.add_argument("--debug", action="store_true")
+    args = ap.parse_args()
+
+    run(
+        args.pdf, args.toc, args.out, args.window, args.thr, args.strong_thr, args.debug
+    )
+
+
+if __name__ == "__main__":
+    main()

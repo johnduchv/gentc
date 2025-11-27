@@ -1,0 +1,417 @@
+BƯỚC 1: PHÂN TÍCH TỔNG QUAN (Overview Analysis)
+Suy nghĩ:
+"Trước khi đi vào chi tiết, tôi cần hiểu bức tranh toàn cảnh"
+Hành động cụ thể:
+
+Đọc toàn bộ tài liệu một lượt để nắm context
+Xác định: "Tài liệu này nói về chức năng/module gì?"
+Trích xuất: Mục đích nghiệp vụ chính (business purpose)
+Liệt kê: Các yêu cầu chức năng chính (functional requirements)
+
+Output mong đợi:
+Feature: [Tên chức năng]
+Business Goal: [Mục đích nghiệp vụ]
+Main Requirements:
+  - Requirement 1
+  - Requirement 2
+  - Requirement 3
+
+BƯỚC 2: XÁC ĐỊNH SCOPE & CONTEXT (Scope Definition)
+Suy nghĩ:
+"Tôi cần xác định ranh giới và bối cảnh của test case"
+Hành động cụ thể:
+2.1 Phân tích Bối cảnh (Context)
+
+Hỏi: "Chức năng này được sử dụng khi nào?"
+Hỏi: "Điều kiện môi trường là gì?" (device, browser, network...)
+Hỏi: "Có phụ thuộc vào module/service nào khác không?"
+
+2.2 Xác định Vai trò Tác nhân (Actor/Role)
+
+Hỏi: "Ai có thể sử dụng chức năng này?"
+Liệt kê tất cả roles: Admin, Manager, User, Guest...
+Với mỗi role, xác định:
+
+Quyền hạn (permissions)
+Giới hạn (limitations)
+Khác biệt với role khác là gì?
+
+
+
+2.3 Điều kiện tiên quyết (Preconditions)
+
+Hỏi: "Trước khi test, hệ thống cần ở trạng thái nào?"
+Hỏi: "Cần chuẩn bị dữ liệu gì trước?"
+Hỏi: "User cần đã thực hiện những bước nào?"
+
+Output mong đợi:
+SCOPE ANALYSIS:
+
+Context:
+  - Usage Scenario: [Khi nào dùng]
+  - Dependencies: [Phụ thuộc gì]
+  - Environment: [Môi trường]
+
+Actors:
+  Role 1: [Tên role]
+    - Permissions: [Quyền hạn]
+    - Limitations: [Giới hạn]
+  Role 2: [Tên role]
+    - Permissions: [Quyền hạn]
+    - Limitations: [Giới hạn]
+
+Preconditions:
+  - Condition 1
+  - Condition 2
+
+BƯỚC 3: PHÂN TÍCH TƯƠNG TÁC (Interaction Analysis)
+Suy nghĩ:
+"Tôi cần hiểu rõ cách user và system trao đổi với nhau"
+Hành động cụ thể:
+3.1 Vẽ Luồng Chính (Happy Path)
+
+Bắt đầu từ: "User muốn làm gì?"
+Với mỗi hành động user:
+
+User thực hiện: [Action]
+System phản hồi: [Response]
+Kết quả: [Outcome]
+
+
+Tiếp tục cho đến khi đạt mục tiêu cuối
+
+3.2 Xác định Luồng Thay thế (Alternative Flows)
+
+Hỏi: "Ở mỗi bước, user có thể làm khác đi không?"
+Hỏi: "Có những lựa chọn nào khác?"
+Ví dụ:
+
+"Nếu user chọn option B thay vì A?"
+"Nếu user bỏ qua bước này?"
+
+
+
+3.3 Xác định Luồng Ngoại lệ (Exception Flows)
+
+Hỏi: "Điều gì có thể xảy ra sai?"
+Hỏi: "System xử lý lỗi như thế nào?"
+Ví dụ:
+
+Mất kết nối
+Timeout
+Invalid input
+Permission denied
+
+
+
+Output mong đợi:
+INTERACTION FLOWS:
+
+Happy Path:
+  1. User: [Action] → System: [Response] → Result: [Outcome]
+  2. User: [Action] → System: [Response] → Result: [Outcome]
+  ...
+
+Alternative Flows:
+  Alt-1: [Mô tả]
+    Steps: ...
+  Alt-2: [Mô tả]
+    Steps: ...
+
+Exception Flows:
+  Exc-1: [Lỗi gì]
+    Steps: ...
+    Expected: [System xử lý thế nào]
+
+BƯỚC 4: CHI TIẾT HÓA STEPS (Step Breakdown)
+Suy nghĩ:
+"Tôi cần phân tích kỹ từng bước một"
+Hành động cụ thể:
+4.1 Với mỗi step trong luồng:
+Step [N]: [Tên bước]
+
+Phân tích:
+  Q1: "Bước này làm gì?" 
+  → A: [Mô tả hành động]
+  
+  Q2: "Có dữ liệu input không?"
+  → A: Có/Không
+  → Nếu CÓ: Liệt kê các trường input
+  
+  Q3: "Cần validation gì?"
+  → A: [Liệt kê điều kiện validate]
+  
+  Q4: "Expected result là gì?"
+  → A: [Kết quả mong đợi cụ thể]
+  
+  Q5: "System phản hồi thế nào?"
+  → A: [UI change, message, status...]
+4.2 Đánh dấu Critical Steps
+
+Xác định: "Bước nào quan trọng nhất?"
+Xác định: "Bước nào dễ lỗi nhất?"
+→ Đánh dấu [CRITICAL] để focus test kỹ hơn
+
+Output mong đợi:
+DETAILED STEPS:
+
+Step 1: [Action name]
+  - Action: [Chi tiết]
+  - Input: [Có/Không] → [Danh sách fields nếu có]
+  - Validation: [Các điều kiện]
+  - Expected: [Kết quả]
+  - System Response: [Phản hồi]
+  - Priority: [Normal/Critical]
+
+Step 2: [Action name] [CRITICAL]
+  - Action: [Chi tiết]
+  ...
+
+BƯỚC 5: PHÂN TÍCH DỮ LIỆU (Data Analysis)
+Suy nghĩ:
+"Với mỗi trường dữ liệu, tôi cần hiểu rõ đặc tính của nó"
+Hành động cụ thể:
+5.1 Với mỗi trường input đã xác định:
+Field: [Tên trường]
+
+Bước 1: Xác định Kiểu dữ liệu cơ bản
+  Q: "Đây là kiểu gì?"
+  → String / Number / Date / Boolean / File / Array / Object
+  
+Bước 2: Xác định Định dạng cụ thể
+  Q: "Có định dạng đặc biệt không?"
+  → Email / Phone / URL / JSON / XML / Currency / Postal Code
+  → Pattern/Regex nếu có
+  
+Bước 3: Xác định Giới hạn
+  Q: "Có giới hạn gì?"
+  → Min length: [?]
+  → Max length: [?]
+  → Min value: [?]
+  → Max value: [?]
+  → Allowed values: [?]
+  → Forbidden values: [?]
+  
+Bước 4: Xác định Tính bắt buộc
+  Q: "Field này bắt buộc không?"
+  → Required / Optional
+  → Default value: [?]
+  
+Bước 5: Xác định Quy tắc nghiệp vụ
+  Q: "Có logic nghiệp vụ đặc biệt không?"
+  → Ví dụ: "Start date phải trước End date"
+  → Ví dụ: "Discount không được vượt quá Price"
+  → Ví dụ: "Email phải unique trong hệ thống"
+  
+Bước 6: Xác định Phụ thuộc
+  Q: "Field này phụ thuộc field khác không?"
+  → Ví dụ: "City phụ thuộc vào Country đã chọn"
+  → Ví dụ: "End Date chỉ hiện khi chọn Date Range"
+Output mong đợi:
+DATA SPECIFICATION:
+
+Field: username
+  - Type: String
+  - Format: Alphanumeric + underscore
+  - Min Length: 3
+  - Max Length: 20
+  - Required: Yes
+  - Business Rules:
+    • Must be unique
+    • Cannot start with number
+    • Case-insensitive
+  - Dependencies: None
+
+Field: email
+  - Type: String
+  - Format: Valid email (RFC 5322)
+  - Max Length: 255
+  - Required: Yes
+  - Business Rules:
+    • Must be unique
+    • Must be verified before activation
+  - Dependencies: None
+
+Field: start_date
+  - Type: Date
+  - Format: YYYY-MM-DD
+  - Required: Yes
+  - Business Rules:
+    • Cannot be in the past
+    • Must be before end_date
+  - Dependencies: 
+    • Affects end_date (must be after)
+
+BƯỚC 6: ÁP DỤNG KỸ THUẬT TEST (Test Technique Application)
+Suy nghĩ:
+"Với đặc tính của từng field, tôi chọn kỹ thuật test phù hợp"
+Hành động cụ thể:
+6.1 Equivalence Partitioning (EP)
+Suy nghĩ:
+"Tôi cần chia dữ liệu thành các nhóm, mỗi nhóm đại diện cho một cách xử lý"
+
+Áp dụng khi:
+- Field có nhiều giá trị có thể
+- Các giá trị có thể nhóm thành classes
+
+Process:
+1. Xác định Valid partitions (nhóm hợp lệ)
+2. Xác định Invalid partitions (nhóm không hợp lệ)
+3. Chọn 1 đại diện từ mỗi partition để test
+
+Ví dụ: Age field (18-65)
+  Valid Partitions:
+    - EP1: 18 ≤ age ≤ 65 → Test với age = 30
+  Invalid Partitions:
+    - EP2: age < 18 → Test với age = 10
+    - EP3: age > 65 → Test với age = 70
+    - EP4: age không phải số → Test với age = "abc"
+    - EP5: age rỗng → Test với age = ""
+6.2 Boundary Value Analysis (BVA)
+Suy nghĩ:
+"Lỗi thường xảy ra ở biên, tôi cần test kỹ các giá trị biên"
+
+Áp dụng khi:
+- Field có range/limit rõ ràng
+- Field có min/max
+
+Process:
+1. Xác định boundaries (min, max)
+2. Test 5 giá trị: min-1, min, min+1, max-1, max, max+1
+
+Ví dụ: Username length (3-20 chars)
+  Boundaries:
+    - Min = 3, Max = 20
+  Test values:
+    - Length 2 (min-1): "ab" → Invalid
+    - Length 3 (min): "abc" → Valid
+    - Length 4 (min+1): "abcd" → Valid
+    - Length 19 (max-1): "a"*19 → Valid
+    - Length 20 (max): "a"*20 → Valid
+    - Length 21 (max+1): "a"*21 → Invalid
+6.3 Decision Table (DT)
+Suy nghĩ:
+"Có nhiều điều kiện kết hợp, tôi cần bảng quyết định để đảm bảo cover hết"
+
+Áp dụng khi:
+- Có nhiều conditions phối hợp
+- Output phụ thuộc vào tổ hợp conditions
+- Logic nghiệp vụ phức tạp
+
+Process:
+1. Liệt kê tất cả conditions
+2. Liệt kê tất cả possible actions
+3. Tạo bảng với mọi tổ hợp
+4. Loại bỏ impossible combinations
+5. Tạo test case cho mỗi combination
+
+Ví dụ: Discount calculation
+  Conditions:
+    C1: Member? (Yes/No)
+    C2: First Order? (Yes/No)
+    C3: Order > $100? (Yes/No)
+  
+  Decision Table:
+  | C1 | C2 | C3 | Discount |
+  |----|----|----|----------|
+  | Y  | Y  | Y  | 25%      |
+  | Y  | Y  | N  | 15%      |
+  | Y  | N  | Y  | 10%      |
+  | Y  | N  | N  | 5%       |
+  | N  | Y  | Y  | 10%      |
+  | N  | Y  | N  | 5%       |
+  | N  | N  | Y  | 0%       |
+  | N  | N  | N  | 0%       |
+  
+  → Tạo 8 test cases tương ứng
+6.4 State Transition (ST)
+Suy nghĩ:
+"Object có nhiều trạng thái, tôi cần test chuyển đổi giữa các state"
+
+Áp dụng khi:
+- Object có nhiều states
+- Có các transitions giữa states
+- Mỗi state có behaviors khác nhau
+
+Process:
+1. Xác định tất cả states
+2. Xác định valid transitions
+3. Xác định invalid transitions
+4. Test mỗi transition
+5. Test invalid transitions (negative)
+
+Ví dụ: Order status
+  States: Draft → Submitted → Approved → Shipped → Delivered
+  
+  Valid Transitions:
+    - Draft → Submitted
+    - Submitted → Approved
+    - Approved → Shipped
+    - Shipped → Delivered
+    - Draft → Cancelled (any time before Shipped)
+  
+  Invalid Transitions:
+    - Draft → Approved (skip Submitted)
+    - Shipped → Draft (backward)
+    - Delivered → Approved (backward)
+  
+  Test cases:
+    - TC1: Test Draft → Submitted → Valid
+    - TC2: Test Draft → Approved → Invalid (should block)
+    - TC3: Test each valid transition
+    - TC4: Test each invalid transition
+6.5 Error Guessing (EG)
+Suy nghĩ:
+"Dựa vào kinh nghiệm, những lỗi gì thường xảy ra?"
+
+Áp dụng khi:
+- Đã có kinh nghiệm với tính năng tương tự
+- Biết các lỗi thường gặp trong domain
+- Bổ sung cho các kỹ thuật khác
+
+Common Error Scenarios:
+1. Special characters: ', ", <, >, &, null byte
+2. SQL Injection: ' OR '1'='1
+3. XSS: <script>alert('xss')</script>
+4. Unicode/Emoji: 😀, 中文, العربية
+5. Very long input: 10000+ characters
+6. Empty/Null/Undefined
+7. Concurrent operations
+8. Session timeout
+9. Network interruption
+10. File too large
+
+Process:
+- Brainstorm potential errors
+- Tạo test cases cho những scenarios đó
+6.6 Positive vs Negative Testing
+Suy nghĩ:
+"Tôi cần cân bằng giữa test đúng và test sai"
+
+Positive Testing (Happy path):
+- Test với valid data
+- Verify system hoạt động đúng
+- Tỷ lệ: ~30-40% test cases
+
+Negative Testing:
+- Test với invalid data
+- Test các edge cases
+- Test error handling
+- Tỷ lệ: ~60-70% test cases
+
+Ví dụ cho Login:
+  Positive:
+    - TC1: Valid username + valid password → Success
+  
+  Negative:
+    - TC2: Invalid username → Error message
+    - TC3: Valid username + wrong password → Error
+    - TC4: Empty username → Error
+    - TC5: Empty password → Error
+    - TC6: SQL injection in username → Blocked
+    - TC7: Account locked → Cannot login
+    - TC8: Expired session → Redirect to login
+
+BƯỚC 7: TỔNG HỢP TEST CASES (Test Case Synthesis)
+Suy nghĩ:
+"Giờ tôi tổng hợp tất cả phân tích thành test cases cụ thể"

@@ -1,0 +1,364 @@
+{
+  "file_id": "4",
+  "total_act_entries": 58,
+  "total_benchmark_entries": 58,
+  "matched_entries": 58,
+  "unmatched_act_entries": 0,
+  "match_percentage": 100.0,
+  "exact_matches": 58,
+  "fuzzy_matches": 0,
+  "partial_matches": 0,
+  "exact_percentage": 100.0,
+  "average_similarity": 1.0,
+  "matches": [
+    {
+      "act": " Chương 1.Giới thiệu tổng quan về tài liệu ... 8",
+      "benchmark": " Chương 1.Giới thiệu tổng quan về tài liệu ... 8",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.1 Mục đích ... 8",
+      "benchmark": "1.1 Mục đích ... 8",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.2 Tổng quan hệ thống ... 8",
+      "benchmark": "1.2 Tổng quan hệ thống ... 8",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.3 Đối tượng sử dụng ... 8",
+      "benchmark": "1.3 Đối tượng sử dụng ... 8",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.4 Từ điển thuật ngữ ... 8",
+      "benchmark": "1.4 Từ điển thuật ngữ ... 8",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.5 Tài liệu tham khảo ... 9",
+      "benchmark": "1.5 Tài liệu tham khảo ... 9",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.6 Tổng quan ... 10",
+      "benchmark": "1.6 Tổng quan ... 10",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Chương 2. Kiến thức nền tảng, mô tả công nghệ ... 11",
+      "benchmark": " Chương 2. Kiến thức nền tảng, mô tả công nghệ ... 11",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 2.1. Quy trình phát triển phần mềm: Từ phân tích đến triển khai ... 11",
+      "benchmark": " 2.1. Quy trình phát triển phần mềm: Từ phân tích đến triển khai ... 11",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 2.2. Thiết kế kiến trúc: Linh hoạt, dễ mở rộng ... 12",
+      "benchmark": " 2.2. Thiết kế kiến trúc: Linh hoạt, dễ mở rộng ... 12",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 2.3. Công nghệ sử dụng: Tinh gọn nhưng hiệu quả ... 12",
+      "benchmark": " 2.3. Công nghệ sử dụng: Tinh gọn nhưng hiệu quả ... 12",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 2.4. Kiến thức nền tảng đã áp dụng ... 13",
+      "benchmark": " 2.4. Kiến thức nền tảng đã áp dụng ... 13",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Chương 3. Thu thập yêu cầu, mô tả yêu cầu chức năng và phi chức năng ... 14",
+      "benchmark": " Chương 3. Thu thập yêu cầu, mô tả yêu cầu chức năng và phi chức năng ... 14",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 3.1. Danh sách các tác nhân ... 14",
+      "benchmark": " 3.1. Danh sách các tác nhân ... 14",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 3.2. Biểu đồ các ca sử dụng ... 15",
+      "benchmark": " 3.2. Biểu đồ các ca sử dụng ... 15",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.2.1 Biểu đồ ca sử tổng quan ... 15",
+      "benchmark": "3.2.1 Biểu đồ ca sử tổng quan ... 15",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.2.2 Biểu đồ ca sử dụng người dùng ... 17",
+      "benchmark": "3.2.2 Biểu đồ ca sử dụng người dùng ... 17",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.2.3 Biểu đồ ca sử dụng quản trị viên ... 20",
+      "benchmark": "3.2.3 Biểu đồ ca sử dụng quản trị viên ... 20",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 3.3. Biểu đồ hoạt động ... 23",
+      "benchmark": " 3.3. Biểu đồ hoạt động ... 23",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 3.3.1. Quy trình sử dụng phần mềm ... 23",
+      "benchmark": " 3.3.1. Quy trình sử dụng phần mềm ... 23",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 3.3.2. Quy trình tạo, chỉnh sửa , xóa và phân loại công việc ... 24",
+      "benchmark": " 3.3.2. Quy trình tạo, chỉnh sửa , xóa và phân loại công việc ... 24",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.3.3 Quy trình đăng ký ... 25",
+      "benchmark": "3.3.3 Quy trình đăng ký ... 25",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 3.4.Đặc tả các usecase ... 26",
+      "benchmark": " 3.4.Đặc tả các usecase ... 26",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.4.1 Đăng nhập vào ứng dụn ... 27",
+      "benchmark": "3.4.1 Đăng nhập vào ứng dụn ... 27",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.4.2 Đăng ký ... 28",
+      "benchmark": "3.4.2 Đăng ký ... 28",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.4.3 Quên mật khẩu ... 29",
+      "benchmark": "3.4.3 Quên mật khẩu ... 29",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.4.4 Tạo, chỉnh sửa, xóa và phân loại công việc ... 30",
+      "benchmark": "3.4.4 Tạo, chỉnh sửa, xóa và phân loại công việc ... 30",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 3.4.5. Tự động thông báo và tạo nhắc hẹn ... 31",
+      "benchmark": " 3.4.5. Tự động thông báo và tạo nhắc hẹn ... 31",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.4.6 Chỉnh sửa thông tin tài khoản ... 32",
+      "benchmark": "3.4.6 Chỉnh sửa thông tin tài khoản ... 32",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.4.7 Speedtotext ... 33",
+      "benchmark": "3.4.7 Speedtotext ... 33",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Chương 4.Phân tích sản phẩm và thiết kế hệ thống ... 34",
+      "benchmark": " Chương 4.Phân tích sản phẩm và thiết kế hệ thống ... 34",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.1 Phân tích sản phẩm ... 34",
+      "benchmark": "4.1 Phân tích sản phẩm ... 34",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.1.1. Tổng quan sản phẩm ... 34",
+      "benchmark": " 4.1.1. Tổng quan sản phẩm ... 34",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.1.2. Chức năng của sản phẩm ... 34",
+      "benchmark": " 4.1.2. Chức năng của sản phẩm ... 34",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.2. Biểu đồ tuần tự ... 35",
+      "benchmark": " 4.2. Biểu đồ tuần tự ... 35",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.2.1 Biểu đồ tuần tự của phần mềm quản lý thời gian ... 36",
+      "benchmark": "4.2.1 Biểu đồ tuần tự của phần mềm quản lý thời gian ... 36",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.2.2 Biểu đồ tuần tự đăng ký tài khoản ... 37",
+      "benchmark": "4.2.2 Biểu đồ tuần tự đăng ký tài khoản ... 37",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.2.3. Biểu đồ tuần tự đăng nhập ... 38",
+      "benchmark": " 4.2.3. Biểu đồ tuần tự đăng nhập ... 38",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.2.5 Biểu đồ tuần tự Thay đổi thông tin tài khoản ... 40",
+      "benchmark": "4.2.5 Biểu đồ tuần tự Thay đổi thông tin tài khoản ... 40",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.2.6 Biểu đồ tuần tự xóa tài khoản ... 41",
+      "benchmark": "4.2.6 Biểu đồ tuần tự xóa tài khoản ... 41",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.3. Cơ sở dữ liệu ... 42",
+      "benchmark": " 4.3. Cơ sở dữ liệu ... 42",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.3.1 Đăng nhập, đăng ký ... 42",
+      "benchmark": "4.3.1 Đăng nhập, đăng ký ... 42",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.3.2. Cài đặt lại mật khẩu ... 43",
+      "benchmark": " 4.3.2. Cài đặt lại mật khẩu ... 43",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.3.3. Thông tin cá nhân và lịch của người dùng ... 44",
+      "benchmark": " 4.3.3. Thông tin cá nhân và lịch của người dùng ... 44",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.3.4. Hiển thị lịch và sự kiện ... 45",
+      "benchmark": " 4.3.4. Hiển thị lịch và sự kiện ... 45",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.3.5. Chức năng thông báo ... 46",
+      "benchmark": " 4.3.5. Chức năng thông báo ... 46",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.3.6. Truy vấn dữ liệu ... 47",
+      "benchmark": " 4.3.6. Truy vấn dữ liệu ... 47",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 4.3.7. Services ... 48",
+      "benchmark": " 4.3.7. Services ... 48",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.2.4 Biểu đồ tuần tự quên mật khẩu ... 49",
+      "benchmark": "4.2.4 Biểu đồ tuần tự quên mật khẩu ... 49",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Chương 5.Xây dựng AI ... 49",
+      "benchmark": " Chương 5.Xây dựng AI ... 49",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 5.1. Công nghệ sử dụng ... 49",
+      "benchmark": " 5.1. Công nghệ sử dụng ... 49",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 5.2. Phương pháp áp dụng ... 49",
+      "benchmark": " 5.2. Phương pháp áp dụng ... 49",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 5.3. Thành phần đại diện cho AI ... 50",
+      "benchmark": " 5.3. Thành phần đại diện cho AI ... 50",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 5.4. Ví dụ minh họa ... 52",
+      "benchmark": " 5.4. Ví dụ minh họa ... 52",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 5.5. Kết luận ... 52",
+      "benchmark": " 5.5. Kết luận ... 52",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Chương 6: Kiểm thử hệ thống ... 53",
+      "benchmark": " Chương 6: Kiểm thử hệ thống ... 53",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 6.1Mục tiêu kiểm thử ... 53",
+      "benchmark": " 6.1Mục tiêu kiểm thử ... 53",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " 6.1.1Phương pháp kiểm thử ... 53",
+      "benchmark": " 6.1.1Phương pháp kiểm thử ... 53",
+      "similarity": 1.0,
+      "type": "exact"
+    }
+  ],
+  "unmatched": []
+}

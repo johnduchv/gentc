@@ -373,6 +373,7 @@ class OptimizedTOCExtractor:
             r'DANH\s+SÁCH\s+BẢNG\s+BIỂU',
             r'TÀI\s+LIỆU\s+THAM\s+KHẢO',
             r'PHỤ\s+LỤC',
+            r'Lời\s+cam\s+đoan',
             r'DANH\s+MỤC\s+TỪ\s+VIẾT\s+TẮT'
         ]
 

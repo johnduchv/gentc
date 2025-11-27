@@ -1,0 +1,8 @@
+Low Detail
+Test steps should summarize only key actions and results, skipping routine steps; best for experienced testers.
+
+Medium Detail
+Test steps should be grouped where possible, but stay clear. Focus on main actions and outcomes, with key test data included.
+
+High Detail
+Test steps should be written for every user action and expected result, step-by-step, including all required test data.
