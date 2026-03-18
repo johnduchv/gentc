@@ -1,0 +1,24 @@
+TABLE OF CONTENTS
+==================================================
+
+  1. Giới thiệu ... 3
+  2. Hệ thống Quy chuẩn Thiết kế ... 3
+    2.1. Hệ thống Màu sắc ... 3
+  3. Đặc tả chi tiết các trang ... 5
+    3.1. Trang đăng nhập ... 5
+    3.2. Header và Menu Tài khoản ... 6
+    3.3. Trang chủ ... 7
+    3.4. Trang Bài Nộp ... 10
+    3.5. Trang Xếp Hạng ... 12
+    3.6. Điều hướng ... 16
+  4. Quy tắc Trải nghiệm và Trạng thái Tương tác ... 17
+    4.1. Hiển thị trạng thái hệ thống ... 17
+    4.2. Đặc tả trạng thái phần tử tương tác ... 17
+    4.3. Quy tắc Điều hướng và Phân cấp ... 18
+    4.4. Phòng tránh và xử lý lỗi (Error Prevention & Recovery) ... 18
+    4.5. Quy tắc hiển thị Danh sách và Bảng ... 18
+  5. Tính Đáp ứng và Khả năng Tiếp cận ... 18
+    5.1. Hệ thống Điểm ngắt và Lưới co giãn ... 18
+    5.2. Tỷ lệ quy mô và Bố cục Phản hồi ... 19
+    5.3. Khả năng tiếp cận ... 19
+    5.4. Hiệu ứng đồ họa và Khoảng cách đồng bộ ... 19

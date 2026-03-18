@@ -1,0 +1,57 @@
+{
+  "table_id": 5,
+  "description": "single",
+  "caption": "3.4.5. Tự động thông báo và tạo nhắc hẹn",
+  "caption_bbox": {
+    "page": 5,
+    "x0": 108.02,
+    "x1": 342.49,
+    "top": 112.85264000000006,
+    "bottom": 126.89264000000003
+  },
+  "pages": {
+    "first": 5,
+    "last": 5,
+    "range": "5"
+  },
+  "rows": 9,
+  "columns": 2,
+  "data": [
+    {
+      "0": "ctor",
+      "1": "Users hoặc admin"
+    },
+    {
+      "0": "Use Case Name",
+      "1": "Tạo nhắc hẹn"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng chọn tính năng notification trên giao diện"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng đã đăng nhập vào hệ thống."
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng chọn vào phần notification và chọn công việc \nmuốn nhắc hẹn  \n2.Người dùng nhấn nút save \n3. Hệ thống ghi nhận thông tin chi tiết"
+    },
+    {
+      "0": "Alternative \nPaths",
+      "1": "Không."
+    },
+    {
+      "0": "Postcondition",
+      "1": "Người dùng tạo nhắc hẹn thành công"
+    },
+    {
+      "0": "",
+      "1": "Exception Paths  Người dùng chọn mốc thời gian trùng với một sự kiện khác, hệ \nthống sẽ hiện ra thông báo."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

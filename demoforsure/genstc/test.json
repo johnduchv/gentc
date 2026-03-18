@@ -1,0 +1,12 @@
+{
+    "s_id": "S_001",
+    "Steps": [
+        "Người dùng mở ứng dụng và chọn 'Login'",
+        "Người dùng nhập email hợp lệ và mật khẩu chính xác",
+        "Người dùng ấn nút 'Log in'"
+    ],
+    "Title": "Happy Path - Successful login with email and password",
+    "UC_id": "UC_Login",
+    "Precondition": "Người dùng chưa đăng nhập vào hệ thống, có tài khoản hợp lệ, chức năng đăng nhập khả dụng",
+    "Expected Result": "Hệ thống xác thực thành công và chuyển hướng đến trang 'Home'"
+}

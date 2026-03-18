@@ -1,0 +1,53 @@
+{
+  "table_id": 8,
+  "description": "single",
+  "caption": "Bang 3.8: User Case: Thêm nhân viên vào dự án",
+  "caption_bbox": {
+    "page": 6,
+    "x0": 215.043,
+    "x1": 408.5832288,
+    "top": 721.4863216,
+    "bottom": 731.4489216000001
+  },
+  "pages": {
+    "first": 6,
+    "last": 6,
+    "range": "6"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Thêm nhân viên vào dự án"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng nhấn vào trang employee của một dự án"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng đã đăng nhập vào hệ thống bằng tài khoản của quản lý"
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhập mã nhân viên vào trường nhập “Add employee”\n2. Người dùng nhấn “Add” để thêm nhân viên vào dự án"
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Người dùng có thể chọn tên nhân viên gợi ý ở dưới trường nhập tên nhân viên"
+    },
+    {
+      "0": "Postcondition",
+      "1": "1. Nhân viên được add thành công có trong danh sách nhân viên\n2. Nhân viên được thêm vào group chat tương ứng với ID của dự án"
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1. Người dùng nhập mã nhân viên không tồn tại trong hệ thống.\n2. Người dùng nhập mã có role không phải là nhân viên."
+    },
+    {
+      "0": "Other",
+      "1": "Không"
+    }
+  ]
+}

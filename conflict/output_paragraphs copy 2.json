@@ -1,0 +1,694 @@
+{
+  "pages": [
+    {
+      "page_number": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "paragraphs": [
+        {
+          "text": "3 THU THẬP VÀ PHÂN TÍCH YÊU CẦU",
+          "bbox": {
+            "x0": 85.039,
+            "top": 77.4,
+            "x1": 431.0916054999999,
+            "bottom": 96.0524216
+          }
+        },
+        {
+          "text": "3.1 Xác định bài toán và đối tượng sử dụng",
+          "bbox": {
+            "x0": 85.039,
+            "top": 124.4,
+            "x1": 432.28521189999987,
+            "bottom": 143.05842159999997
+          }
+        },
+        {
+          "text": "Trong bối cảnh nhịp sống hiện đại, các cặp đôi thường mong muốn duy trì sự kết nối bền chặt và có những trải nghiệm gắn kết hơn trong quá trình yêu nhau. Tuy nhiên, việc quản lý các kỷ niệm chung, kế hoạch hẹn hò, theo dõi những mốc quan trọng hoặc đơn giảnchỉlàduytrìsựgiaotiếpthânmậtlạithườnggặpnhiềukhókhănkhithiếumộtnền tảngtổnghợpvàchuyênbiệt.Nhiềucặpđôihiệnđangsửdụngrờirạccácứngdụngnhư ghichú,albumảnh,lịchhẹnhoặcmạngxãhộiđểchiasẻkhoảnhkhắc,dẫnđếnphântán thông tin, khó lưu trữ lâu dài và thiếu tính riêng tư.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 162.0,
+            "x1": 538.6488336000003,
+            "bottom": 286.8595024
+          }
+        },
+        {
+          "text": "Chính vì vậy, bài toán đặt ra là xây dựng một ứng dụng di động hỗ trợ các cặp đôi yêu nhau, giúp tập trung hóa và số hóa toàn bộ các hoạt động gắn kết giữa hai người: từ theo dõi số ngày yêu, lưu trữ ảnh kỷ niệm, trò chuyện riêng tư, cùng lập kế hoạch, cho đến các tiện ích mở rộng như trò chơi hai người, chatbot hỗ trợ cảm xúc, gợi ý quà tặng và địa điểm đi chơi. Ứng dụng được kỳ vọng không chỉ mang lại sự thuận tiện, mà còn tăng cường tính kết nối cảm xúc, tạo ra trải nghiệm nhẹ nhàng, thân mật và an toàn cho các cặp đôi.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 298.5,
+            "x1": 538.6488336000001,
+            "bottom": 423.3865023999999
+          }
+        },
+        {
+          "text": "Hệ thống được xây dựng dành riêng cho các cặp đôi yêu nhau, là những người mong muốnlưugiữkỷniệm,duytrìsựkếtnốicảmxúcvàđồnghànhcùngnhautrongcáchoạt động hàng ngày. Đây là nhóm người dùng chính và duy nhất mà hệ thống hướng đến. Mỗi cá nhân trong cặp đôi sau khi cài đặt ứng dụng có thể tạo tài khoản và kết nối với đối phương thông qua mã ghép đôi mà hệ thống cung cấp.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 435.1,
+            "x1": 538.6358822000001,
+            "bottom": 522.6135023999998
+          }
+        },
+        {
+          "text": "3.2 Thu thập yêu cầu",
+          "bbox": {
+            "x0": 85.039,
+            "top": 538.0,
+            "x1": 257.0675224,
+            "bottom": 556.6784216
+          }
+        },
+        {
+          "text": "3.2.1 Thu thập yêu cầu từ khách hàng",
+          "bbox": {
+            "x0": 85.039,
+            "top": 577.3,
+            "x1": 339.62758769999994,
+            "bottom": 592.8680072
+          }
+        },
+        {
+          "text": "Quá trình thu thập",
+          "bbox": {
+            "x0": 85.039,
+            "top": 612.7,
+            "x1": 190.4763474,
+            "bottom": 625.6255024
+          }
+        },
+        {
+          "text": "Khách hàng: Các cặp đôi Hoàng Đình Duy - Nguyễn Thị Diệu Linh, Nguyễn Văn Đạo - Nguyễn Thị Thùy, là sinh viên đại học và đều cần một công cụ số để giúp cả hai gắn kết một cách dễ dàng hơn do trở ngại về khoảng cách địa lý.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 646.0,
+            "x1": 538.6229308000001,
+            "bottom": 696.2425023999999
+          }
+        },
+        {
+          "text": "Thời gian bắt đầu thu thập: 1/10/2025.",
+          "bbox": {
+            "x0": 102.047,
+            "top": 707.9,
+            "x1": 314.7067284,
+            "bottom": 720.8695023999999
+          }
+        },
+        {
+          "text": "Phương pháp thu thập: Phỏng vấn trực tiếp và trao đổi định kỳ.",
+          "bbox": {
+            "x0": 102.047,
+            "top": 732.5,
+            "x1": 440.9991627999999,
+            "bottom": 745.4975023999999
+          }
+        },
+        {
+          "text": "15",
+          "bbox": {
+            "x0": 305.33500000000004,
+            "top": 801.1,
+            "x1": 318.28640000000007,
+            "bottom": 814.0435024
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "width": 595.28,
+      "height": 841.89,
+      "paragraphs": [
+        {
+          "text": "Tổng hợp yêu cầu (client side)",
+          "bbox": {
+            "x0": 85.039,
+            "top": 73.7,
+            "x1": 250.88167699999997,
+            "bottom": 86.61550239999997
+          }
+        },
+        {
+          "text": "Khách hàng yêu cầu ứng dụng cần giúp họ lưu giữ các kỷ niệm và thông báo các mốc thời gian đáng nhớ, có những tiện ích giải trí giúp hai người kết nối với nhau hơn. Ngoài ra, khách hàng cần ứng dụng hỗ trợ xử lý khúc mắc khi có mâu thuẫn xảy ra và đồng thời quản lý các lịch hẹn hò của họ.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 107.0,
+            "x1": 538.6488336000003,
+            "bottom": 175.88150239999993
+          }
+        },
+        {
+          "text": "Sau quá trình trao đổi giữa các thành viên trong nhóm, chúng em đã thống nhất sẽ phát triển với các chức năng dưới đây nhằm đáp ứng tối đa các yêu cầu của khách hàng và cung cấp một công cụ tốt nhất để hỗ trợ cho mối quan hệ của họ.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 187.6,
+            "x1": 538.6488336,
+            "bottom": 237.80950240000004
+          }
+        },
+        {
+          "text": "3.2.2 Yêu cầu chức năng",
+          "bbox": {
+            "x0": 85.039,
+            "top": 270.0,
+            "x1": 250.21618759999996,
+            "bottom": 285.55200720000005
+          }
+        },
+        {
+          "text": "Từ quá trình khảo sát, phỏng vấn và phân tích yêu cầu từ phía khách hàng, nhóm đã xác định được các chức năng cốt lõi mà ứng dụng CoupleApp cần triển khai. Các yêu cầu chức năng dưới đây được mô tả chi tiết nhằm đảm bảo ứng dụng vận hành hiệu quả, đáp ứng đúng nhu cầu thực tế và mang lại trải nghiệm tốt nhất cho người dùng.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 305.4,
+            "x1": 538.6358822000002,
+            "bottom": 374.2595023999999
+          }
+        },
+        {
+          "text": "Chức năng đăng ký",
+          "bbox": {
+            "x0": 85.039,
+            "top": 404.8,
+            "x1": 193.20909279999998,
+            "bottom": 417.7135024
+          }
+        },
+        {
+          "text": "Đăng ký tài khoản là bước đầu tiên và bắt buộc đối với người dùng mới khi truy cập vàoCoupleApp.Ứngdụngchophépngườidùngtạotàikhoảnbằngsốđiệnthoạivàmật khẩu. Trong quá trình đăng ký, người dùng cần cung cấp đầy đủ các thông tin cá nhân cơ bản bao gồm: Họ và Tên, ngày sinh, số điện thoại hợp lệ và mật khẩu đủ mạnh theo yêu cầu hệ thống.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 438.1,
+            "x1": 538.6386940000002,
+            "bottom": 525.6295023999999
+          }
+        },
+        {
+          "text": "Khi người dùng gửi yêu cầu đăng ký, ứng dụng sẽ kiểm tra số điện thoại có tồn tại trong hệ thống hay chưa. Nếu số điện thoại đã được sử dụng trước đó, hệ thống sẽ hiển thị thông báo lỗi và yêu cầu người dùng nhập lại. Trong trường hợp thông tin hợp lệ, hệ thống sẽ tạo mới tài khoản và lưu dữ liệu người dùng vào Firebase Authentication và Firestore.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 537.3,
+            "x1": 538.6358822000003,
+            "bottom": 624.8575023999998
+          }
+        },
+        {
+          "text": "Việc xử lý đăng ký bằng Firebase giúp đảm bảo tính bảo mật, độ tin cậy cao và khả năng đồng bộ dữ liệu trên nhiều thiết bị. Sau khi đăng ký thành công, người dùng có thể tiến hành đăng nhập và sử dụng các chức năng của ứng dụng.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 636.5,
+            "x1": 538.6257426000001,
+            "bottom": 686.7845023999997
+          }
+        },
+        {
+          "text": "16",
+          "bbox": {
+            "x0": 305.33500000000004,
+            "top": 801.1,
+            "x1": 318.28640000000007,
+            "bottom": 814.0435024
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "width": 595.28,
+      "height": 841.89,
+      "paragraphs": [
+        {
+          "text": "Chức năng đăng nhập",
+          "bbox": {
+            "x0": 85.039,
+            "top": 73.7,
+            "x1": 207.6110496,
+            "bottom": 86.61550239999997
+          }
+        },
+        {
+          "text": "Saukhingườidùngđãcótàikhoản,họsẽtiếnhànhđăngnhậptạimànhìnhWelcome. CoupleApphỗtrợ2phươngthứcđăngnhậpnhằmtăngtínhlinhhoạtvàtiệnlợichongười dùng.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 107.0,
+            "x1": 538.6386940000001,
+            "bottom": 157.23150239999995
+          }
+        },
+        {
+          "text": "1. Đăng nhập bằng số điện thoại + mật khẩu. Người dùng nhập số điện thoại đã đăng kýcùngmậtkhẩutươngứng.HệthốngtiếnhànhkiểmtrathôngtinhợplệbằngFirebase Authentication. Nếu thông tin không đúng - ví dụ số điện thoại chưa được đăng ký hoặc mật khẩu không chính xác - ứng dụng sẽ hiển thị thông báo lỗi để người dùng nhập lại.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 168.9,
+            "x1": 538.6358822000002,
+            "bottom": 237.80950240000004
+          }
+        },
+        {
+          "text": "PhươngthứcnàyđảmbảosựquenthuộcvàdễsửdụngđốivớiđasốngườidùngViệt Nam vốn đã quen với việc đăng ký ứng dụng bằng số điện thoại.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 249.5,
+            "x1": 538.6257426000004,
+            "bottom": 281.0865024
+          }
+        },
+        {
+          "text": "2. Đăng nhập bằng tài khoản Google (Gmail) Bên cạnh hình thức đăng nhập truyền thống,ngườidùngcóthểđăngnhậpnhanhchỉvớimộtlầnchọntàikhoảnGmailđãđăng nhậptrênthiết bị.Firebase sẽtự độngxác thựcvà liênkết tàikhoảnnày vớihồ sơngười dùng trong hệ thống.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 292.8,
+            "x1": 538.6358822000004,
+            "bottom": 361.66350239999997
+          }
+        },
+        {
+          "text": "Phương thức này mang lại sự tiện lợi, giảm thao tác nhập liệu và tăng độ an toàn khi tránh phải ghi nhớ mật khẩu.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 373.3,
+            "x1": 538.638694,
+            "bottom": 404.94150239999993
+          }
+        },
+        {
+          "text": "Cả hai phương thức đều đảm bảo tính bảo mật và hỗ trợ duy trì phiên đăng nhập để người dùng không phải đăng nhập lại mỗi khi mở ứng dụng.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 416.6,
+            "x1": 538.6257426000003,
+            "bottom": 448.2185023999999
+          }
+        },
+        {
+          "text": "Chức năng ghép đôi",
+          "bbox": {
+            "x0": 85.039,
+            "top": 478.7,
+            "x1": 196.08430359999997,
+            "bottom": 491.6725024
+          }
+        },
+        {
+          "text": "Ghép đôi là chức năng quan trọng nhất của ứng dụng, xác định mối liên kết giữa hai tài khoản và kích hoạt những tính năng dành riêng cho các cặp đôi.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 512.0,
+            "x1": 538.6257426000002,
+            "bottom": 543.6395024
+          }
+        },
+        {
+          "text": "Sau khi đăng nhập lần đầu, mỗi người dùng sẽ được cấp một mã ghép đôi duy nhất. Người dùng cần nhập mã ghép đôi của đối phương để hoàn tất quá trình kết nối. Khi hai mã trùng khớp và xác nhận thành công, hệ thống sẽ liên kết hai tài khoản lại với nhau trong cơ sở dữ liệu Firebase.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 555.3,
+            "x1": 538.6358822000002,
+            "bottom": 624.2165024
+          }
+        },
+        {
+          "text": "Kểtừthờiđiểmđó,cặpđôicóthểsửdụngđầyđủcáctínhnăngnhư:nhắntin,lưu ảnh chung, đếm ngày yêu, xem lịch hẹn hò và chơi game hai người.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 635.9,
+            "x1": 538.6285544000002,
+            "bottom": 667.4945024
+          }
+        },
+        {
+          "text": "Quy trình này giúp đảm bảo chỉ những người thực sự mong muốn kết nối mới trở thànhcặp đôi tronghệ thống, đồngthời giúp bảovệ quyền riêngtư của mỗi ngườidùng.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 679.2,
+            "x1": 538.6257426000002,
+            "bottom": 710.7715023999999
+          }
+        },
+        {
+          "text": "17",
+          "bbox": {
+            "x0": 305.33500000000004,
+            "top": 801.1,
+            "x1": 318.28640000000007,
+            "bottom": 814.0435024
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "width": 595.28,
+      "height": 841.89,
+      "paragraphs": [
+        {
+          "text": "Quản lý hồ sơ cá nhân",
+          "bbox": {
+            "x0": 85.039,
+            "top": 73.7,
+            "x1": 208.4528906,
+            "bottom": 86.61550239999997
+          }
+        },
+        {
+          "text": "Ứng dụng cho phép người dùng xem và chỉnh sửa hồ sơ cá nhân bao gồm: họ tên, ngày sinh, ảnh đại diện, mô tả cá nhân hoặc các thông tin cơ bản khác.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 107.0,
+            "x1": 538.6127912000001,
+            "bottom": 138.58150239999998
+          }
+        },
+        {
+          "text": "Việc hỗ trợ tùy chỉnh giúp hồ sơ trở nên sinh động hơn và góp phần mang lại trải nghiệm cá nhân hóa.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 150.3,
+            "x1": 538.6257426000001,
+            "bottom": 181.8595024
+          }
+        },
+        {
+          "text": "Mọi thay đổi được cập nhật trực tiếp lên Firebase để đảm bảo dữ liệu luôn đồng bộ, không bị mất khi người dùng đổi thiết bị hoặc cài đặt lại ứng dụng.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 193.5,
+            "x1": 538.6257426000002,
+            "bottom": 225.13650240000004
+          }
+        },
+        {
+          "text": "Thông tin hồ sơ cũng hỗ trợ trong nhiều tính năng khác như hiển thị giao diện trò chuyện, ghép đôi hay gợi ý từ chatbot.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 236.8,
+            "x1": 538.6257426000002,
+            "bottom": 268.41450240000006
+          }
+        },
+        {
+          "text": "Chức năng đếm ngày yêu",
+          "bbox": {
+            "x0": 85.039,
+            "top": 298.9,
+            "x1": 225.21200220000003,
+            "bottom": 311.8685024
+          }
+        },
+        {
+          "text": "Ứngdụngcầntựđộngtínhtoánvàhiểnthịsốngàyyêucủacặpđôidựatrênngàybắt đầumàhọthiếtlập.Tínhnăngnàykhôngchỉmangýnghĩatinhthầnmàcòngiúpngười dùng có thể xác định các mốc quan trọng như kỉ niệm 100 ngày, 1000 ngày yêu nhau, 1 năm, 2 năm bên nhau. Dữ liệu sẽ được cập nhật theo thời gian thực và hiển thị trên giao diện chính của ứng dụng để người dùng dễ dàng theo dõi.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 332.2,
+            "x1": 538.6358822000004,
+            "bottom": 419.7845023999999
+          }
+        },
+        {
+          "text": "Chức năng nhắn tin",
+          "bbox": {
+            "x0": 85.039,
+            "top": 450.3,
+            "x1": 195.37197659999998,
+            "bottom": 463.23850239999996
+          }
+        },
+        {
+          "text": "Sau khi được ghép đôi, hai người dùng có thể nhắn tin trực tiếp với nhau thông qua hệ thống chat tích hợp. Tin nhắn sẽ được lưu trữ trên Firebase Realtime Database hoặc Firestorenhằmđảmbảotốcđộgửinhậnnhanhvàđồngbộtrênnhiềuthiếtbị.Tínhnăng này cho các cặp đôi có thể trao đổi nhắn tin với nhau tâm sự với nhau mọi lúc mọi nơi, bởivìđâylàkhônggiannhắntinriêngtưnênngườidùnghoàntoàncóthểyêntâm.Đây là chức năng thiết yếu để tăng cường tương tác giữa hai người dùng trong ứng dụng.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 483.6,
+            "x1": 538.6488336000002,
+            "bottom": 589.8045023999999
+          }
+        },
+        {
+          "text": "Chức năng lập kế hoạch hẹn hò",
+          "bbox": {
+            "x0": 85.039,
+            "top": 620.3,
+            "x1": 259.05401040000004,
+            "bottom": 633.2585024
+          }
+        },
+        {
+          "text": "Người dùng có thể tạo các kế hoạch hẹn hò như đi chơi, ăn uống, xem phim hoặc tham gia hoạt động nào đó. Mỗi kế hoạch có thể bao gồm mô tả, thời gian và địa điểm. Hệ thống sẽ gửi thông báo nhắc lịch giúp đôi bạn không bỏ lỡ các cuộc hẹn quan trọng. Chức năng này hỗ trợ quản lý thời gian hiệu quả và góp phần tăng sự chủ động trong mối quan hệ.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 653.6,
+            "x1": 538.6358822000001,
+            "bottom": 741.1755023999999
+          }
+        },
+        {
+          "text": "18",
+          "bbox": {
+            "x0": 305.33500000000004,
+            "top": 801.1,
+            "x1": 318.28640000000007,
+            "bottom": 814.0435024
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 5,
+      "width": 595.28,
+      "height": 841.89,
+      "paragraphs": [
+        {
+          "text": "Lưu trữ ảnh",
+          "bbox": {
+            "x0": 85.039,
+            "top": 73.7,
+            "x1": 153.83683680000001,
+            "bottom": 86.61550239999997
+          }
+        },
+        {
+          "text": "Ứng dụng cho phép người dùng tải lên và lưu trữ hình ảnh chung của cặp đôi, ví dụ như ảnh kỷ niệm, ảnh hẹn hò hoặc ảnh hoạt động hằng ngày. Các hình ảnh này sẽ được lưu trữ tập trung trong một thư viện chung và được đồng bộ qua Firebase Storage. Điều này giúp người dùng dễ dàng xem lại kỷ niệm thay vì lưu trữ phân tán ở nhiều ứng dụng khác nhau.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 107.0,
+            "x1": 538.6257426000001,
+            "bottom": 194.53150240000002
+          }
+        },
+        {
+          "text": "Game hai người",
+          "bbox": {
+            "x0": 85.039,
+            "top": 225.0,
+            "x1": 174.1057778,
+            "bottom": 237.98550239999997
+          }
+        },
+        {
+          "text": "CoupleApp tích hợp hai trò chơi giải trí dành cho cặp đôi là Caro và Gartic. Cả hai trò chơi đều được thiết kế để chơi trực tuyến giữa hai người dùng đã ghép đôi.Caro giúp tăngtínhchiếnthuậtvàsựtươngtácqualại.Garticmangtínhvuinhộn,giúpcảhaicùng vẽ– đoán từ khóa vàtạo tiếng cười. Đây là nhữngchức năng giải trí giúp cặpđôi duy trì năng lượng tích cực, đặc biệt phù hợp cho những người yêu xa.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 258.4,
+            "x1": 538.6488336000001,
+            "bottom": 345.90150239999997
+          }
+        },
+        {
+          "text": "ChatbotAIhỗtrợ ChứcnăngChatbotAIhỗtrợtrongứngdụngCoupleApphoạtđộng như một trợ lý ảo giúp các cặp đôi có thể lập kế hoạch và tổ chức các hoạt động hẹn hò mộtcáchdễdàngvàthuậntiệnhơn.Chatbotđượctíchhợptronghệthốngsửdụngcông nghệ xử lý ngôn ngữ tự nhiên cho phép người dùng giao tiếp bằng cách nhập tin nhắn hoặclựachọncácgợiýcósẵn.Mặcdùkhôngđảmnhiệmvaitròtưvấncảmxúchayxử lýmâuthuẫn,chatbotđóngvaitròtậptrungvàohỗtrợlậpkếhoạchhẹnhòthôngquaba nhóm chức năng chính: gợi ý địa điểm đi chơi, hỗ trợ quản lý lịch trình và đề xuất quà tặng phù hợp.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 357.6,
+            "x1": 538.6488336000003,
+            "bottom": 501.0795023999998
+          }
+        },
+        {
+          "text": "Trướchết,chatbotcókhảnănggợiýđịađiểmđichơidựatrênnhucầumàngườidùng nhập vào. Khi người dùng yêu cầu tìm nơi hẹn hò, chatbot sẽ đề xuất các địa điểm phổ biến như quán cà phê, rạp chiếu phim, khu vui chơi, nhà hàng hoặc các điểm check-in. Các gợi ý có thể được phân loại theo phong cách như lãng mạn, vui vẻ, riêng tư hoặc năngđộng.Ngườidùngcũngcóthểnhậpkhuvựcmìnhmuốnđếnđểchatbotlọcradanh sáchđịađiểmphùhợphơn.Khicầnthiết,chatbotcóthểcungcấpkèmmôtảngắn,gợiý thời gian phù hợp hoặc gợi ý địa điểm thay thế nếu thời tiết không thuận lợi. Tính năng này hỗ trợ cặp đôi tiết kiệm thời gian và dễ dàng quyết định địa điểm hẹn hò mà không cần tự tra cứu phức tạp.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 512.8,
+            "x1": 538.6488336000006,
+            "bottom": 674.9065023999997
+          }
+        },
+        {
+          "text": "Bên cạnh đó, chatbot còn hỗ trợ quản lý lịch trình hẹn hò của người dùng. Khi người dùng nhập nội dung như “tạo lịch đi chơi”, “nhắc hẹn ăn tối”, “lên kế hoạch xem phim tối thứ 7”, chatbot sẽ tự động chuyển yêu cầu này thành một mục trong tính năng Lịch Hẹn của ứng dụng. Chatbot có thể hỏi thêm thông tin bổ sung như thời gian, địa điểm",
+          "bbox": {
+            "x0": 85.039,
+            "top": 686.6,
+            "x1": 538.6358822000003,
+            "bottom": 755.4835023999996
+          }
+        },
+        {
+          "text": "19",
+          "bbox": {
+            "x0": 305.33500000000004,
+            "top": 801.1,
+            "x1": 318.28640000000007,
+            "bottom": 814.0435024
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "width": 595.28,
+      "height": 841.89,
+      "paragraphs": [
+        {
+          "text": "hoặc mô tả để hoàn thiện lịch trình. Ngoài ra, chatbot có thể truy xuất lại lịch đã tạo để nhắc người dùng, thông báo trước giờ hẹn và gợi ý sắp xếp lại khi có ngày quá gần nhau hoặc bị trùng với các hoạt động khác. Chức năng này giúp người dùng quản lý tốt hơn các kế hoạch của mình, tránh bỏ lỡ những buổi hẹn quan trọng.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 73.7,
+            "x1": 538.6488336000002,
+            "bottom": 142.56450239999992
+          }
+        },
+        {
+          "text": "3.2.3 Yêu cầu phi chức năng",
+          "bbox": {
+            "x0": 85.039,
+            "top": 174.8,
+            "x1": 275.70457559999994,
+            "bottom": 190.30800720000002
+          }
+        },
+        {
+          "text": "Bảo mật",
+          "bbox": {
+            "x0": 85.039,
+            "top": 210.1,
+            "x1": 131.4438662,
+            "bottom": 223.0655024
+          }
+        },
+        {
+          "text": "Hệ thống bắt buộc xác thực qua Firebase Authentication. Dữ liệu riêng tư của người dùng (tin nhắn, ảnh) được phân quyền nghiêm ngặt bằng Firebase Security Rules, đảm bảo người dùng chỉ có thể truy cập dữ liệu của chính mình và partner đã ghép đôi, ngăn chặn truy cập trái phép.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 243.4,
+            "x1": 538.6358822000001,
+            "bottom": 312.3315024
+          }
+        },
+        {
+          "text": "Hiệu năng",
+          "bbox": {
+            "x0": 85.039,
+            "top": 342.8,
+            "x1": 142.2582852,
+            "bottom": 355.7855024
+          }
+        },
+        {
+          "text": "Ứng dụng phải đảm bảo phản hồi nhanh và mượt mà, tuân thủ các chỉ số (KPIs) sau:",
+          "bbox": {
+            "x0": 102.047,
+            "top": 376.2,
+            "x1": 538.6127911999998,
+            "bottom": 389.1025024
+          }
+        },
+        {
+          "text": "ThờigianKhởiđộng(ColdStart):Thờigiantừkhinhấnbiểutượngđếnkhimànhình chính sẵn sàng tương tác phải dưới 3 giây (<= 3s).",
+          "bbox": {
+            "x0": 85.039,
+            "top": 400.8,
+            "x1": 538.6386940000002,
+            "bottom": 432.3795024
+          }
+        },
+        {
+          "text": "Độ mượt Giao diện: Tỷ lệ khung hình (FPS) khi cuộn danh sách (ví dụ: Chat) phải duy trì ổn định ở mức 60 FPS.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 444.1,
+            "x1": 538.6127912000001,
+            "bottom": 475.65750239999994
+          }
+        },
+        {
+          "text": "Độ trễ Đồng bộ Real-time:",
+          "bbox": {
+            "x0": 102.047,
+            "top": 487.3,
+            "x1": 240.8989594,
+            "bottom": 500.2855023999999
+          }
+        },
+        {
+          "text": "• Tin nhắn (In-app): Phải hiển thị trên máy người nhận dưới 1 giây (<= 1s).",
+          "bbox": {
+            "x0": 106.408,
+            "top": 512.0,
+            "x1": 499.2382234,
+            "bottom": 524.9125024
+          }
+        },
+        {
+          "text": "báo đẩy (Push Notification): Phải nhận được dưới 4 giây (<= 4s).",
+          "bbox": {
+            "x0": 117.418,
+            "top": 536.6,
+            "x1": 455.4495399999999,
+            "bottom": 549.5405023999999
+          }
+        },
+        {
+          "text": "ưuTải(Caching):TênvàảnhđạidiệnđượclưuvàoSharedPreferencesvàBộnhớ trong của máy, giúp màn hình chính hiển thị tức thì mà không cần chờ mạng.",
+          "bbox": {
+            "x0": 117.418,
+            "top": 561.2,
+            "x1": 538.6234307999999,
+            "bottom": 592.8175024
+          }
+        },
+        {
+          "text": "gianPhảnhồiAPIChatbot:ToànbộquátrìnhxửlýRAG(gọiCloudrun,Pinecone, Gemini) và trả về câu trả lời cho người dùng phải dưới 7 giây (<= 7s).",
+          "bbox": {
+            "x0": 117.418,
+            "top": 604.5,
+            "x1": 538.6104794000001,
+            "bottom": 636.0955024
+          }
+        },
+        {
+          "text": "Giao diện và trải nghiệm của người dùng",
+          "bbox": {
+            "x0": 85.039,
+            "top": 666.6,
+            "x1": 311.9216252,
+            "bottom": 679.5495023999999
+          }
+        },
+        {
+          "text": "Tính nhất quán (UI): Giao diện (font, màu sắc, bố cục) được thiết kế đồng nhất trên toàn bộ ứng dụng và đảm bảo tương thích (responsive) với nhiều kích cỡ màn hình.",
+          "bbox": {
+            "x0": 85.039,
+            "top": 699.9,
+            "x1": 538.6257426000001,
+            "bottom": 731.5155024
+          }
+        },
+        {
+          "text": "Phản hồi hệ thống (UX): Ứng dụng phải luôn cung cấp phản hồi rõ ràng cho người",
+          "bbox": {
+            "x0": 102.047,
+            "top": 743.2,
+            "x1": 538.5998398,
+            "bottom": 756.1435024
+          }
+        },
+        {
+          "text": "20",
+          "bbox": {
+            "x0": 305.33500000000004,
+            "top": 801.1,
+            "x1": 318.28640000000007,
+            "bottom": 814.0435024
+          }
+        }
+      ]
+    }
+  ]
+}

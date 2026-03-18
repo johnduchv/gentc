@@ -1,4 +1,4 @@
-Positive
+- Positive
 
 Mật khẩu hợp lệ (theo policy): ví dụ Abc123!@# — expect: accept.
 Negative — độ dài
@@ -13,7 +13,7 @@ Quá dài (vượt maxlength) — expect: trim hoặc lỗi tùy policy.
 
 Đúng boundary max (đúng maxlength) — expect: accept / trim theo spec.
 
-Negative — ký tự / policy
+- Negative — ký tự / policy
 
 Thiếu chữ hoa (toàn chữ thường) — expect: lỗi nếu yêu cầu chữ hoa.
 
@@ -27,7 +27,7 @@ Chỉ toàn khoảng trắng — expect: lỗi.
 
 Chứa ký tự unicode/emoji — expect: xử lý theo spec (allow/reject).
 
-Usability / UI
+- Usability / UI
 
 Paste chuỗi dài từ clipboard — expect: chấp nhận hoặc giới hạn theo maxlength.
 
@@ -37,7 +37,7 @@ Autofill / browser password manager — expect: form nhận giá trị đúng.
 
 Copy-paste trailing/leading spaces — expect: trim hoặc báo lỗi (theo spec).
 
-Security
+- Security
 
 Mật khẩu là common password (123456, password) — expect: cảnh báo / reject nếu check danh sách đen.
 
@@ -47,7 +47,7 @@ Lặp lại cố gắng đăng nhập (brute-force) — expect: khóa tạm th�
 
 Kiểm thử replay / reuse (password history) — expect: reject nếu tái sử dụng (nếu có policy).
 
-Edge / Integration
+- Edge / Integration
 
 Confirm password không khớp — expect: lỗi "không khớp".
 
@@ -57,6 +57,6 @@ Unicode normalization: chữ giống nhau bằng mã khác (NFC vs NFD) — expe
 
 Thử input bằng IME (tiếng Trung, Nhật) trước khi commit — expect: nhận đúng sau khi commit.
 
-Performance
+- Performance
 
 Mật khẩu cực dài (stress test, ví dụ 1M ký tự) — expect: xử lý/fail an toàn (không crash).

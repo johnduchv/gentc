@@ -1,0 +1,68 @@
+[SectionCutter] Thông tin các section:
+  Section 1: 3.4 - Đặc tả các usecase
+    - page_start: 27
+    - page_end: 28
+
+[OK] 3.4 - Đặc tả các usecase  →  001-3.4 - Đặc tả các usecase.pdf
+ Detecting tables in C:\Users\Admin\AppData\Local\Temp\b2_inline_llm_rvl0rxcl\selected_pdf\001-3.4 - Đặc tả các usecase.pdf
+   Table 1: page 1, shape=(9, 2), bbox=(66.48, 257.6744995022468, 546.0, 657.8617110197027)
+   Table 2: page 2, shape=(9, 2), bbox=(66.48, 118.06125714285714, 546.0, 508.4792761904762)
+
+Checking T1@p1  →  T2@p2
+    consecutive pages -> end(p1)=False, start(p2)=True => True
+    separator FOUND → split group
+  saved C:\Users\Admin\AppData\Local\Temp\b2_inline_llm_rvl0rxcl\UC_table\001-3.4 - Đặc tả các usecase\table_1_page1.json
+  saved C:\Users\Admin\AppData\Local\Temp\b2_inline_llm_rvl0rxcl\UC_table\001-3.4 - Đặc tả các usecase\table_2_page2.json
+
+[Table Extraction] Nội dung file JSON đầu tiên: table_001.json
+================================================================================
+{
+  "table_id": 1,
+  "description": "single",
+  "pages": {
+    "first": 1,
+    "last": 1,
+    "range": "1"
+  },
+  "rows": 9,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Actor",
+      "1": "Users hoặc admin"
+    },
+    {
+      "0": "Use Case Name",
+      "1": "Đăng nhập vào ứng dụng."
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng mở ứng dụng, chọn ‘Login’ ở màn hình giao diện"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng chưa đăng nhập vào hệ thống. \nNgười dùng phải có tài khoản trên hệ thống \nNgười dùng chưa đăng nhập \nChức năng đăng nhập là khả dụng"
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhập Email và Password rồi ấn ‘Log in’ để đăng \nnhập. \n2. Người dùng cũng có thể đăng nhập bằng tài khoản Google."
+    },
+    {
+      "0": "Alternative \nPaths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Nếu thông tin người dùng cung cấp là chính xác, hệ thống \nchuyến hướng người dùng đến trang ‘Home’. Nếu không, hiển \nthị thông báo với lỗi tương ứng."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1.  Người dùng nhập sai mật khẩu. \n2.  Người dùng quên mật khẩu, ấn chọn forgot password"
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}
+================================================================================

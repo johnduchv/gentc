@@ -1,0 +1,53 @@
+{
+  "table_id": 11,
+  "description": "single",
+  "caption": "Bang 3.11: Use Case: Admin thêm người dùng mới vào hệ thống",
+  "caption_bbox": {
+    "page": 9,
+    "x0": 182.275,
+    "x1": 441.3584904,
+    "top": 685.8893216,
+    "bottom": 695.8519216000001
+  },
+  "pages": {
+    "first": 9,
+    "last": 9,
+    "range": "9"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Admin thêm người dùng mới vào hệ thống"
+    },
+    {
+      "0": "Trigger",
+      "1": "Admin chọn ”thêm người dùng” trong trang quản lý người dùng."
+    },
+    {
+      "0": "Precondition",
+      "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là admin.\n3. Người dùng đã ở giao diện quản lý thông tin nhân viên của toàn hệ thống."
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Admin chọn ”Thêm người dùng” trong trang quản lý thông tin người dùng của\nhệ thống.\n2. Admin nhập đầy đủ các trường email và mật khẩu để đăng ký cho người dùng\nmới.\n3. Admin chọn ”Tạo”.\n4. Hệ thống ghi nhận thông tin admin vừa tạo và hiển thị thông báo tạo người dùng\nthành công.\n5. Admin vào phần hiển thị danh sách các email vừa được sử dụng để tạo người\ndùng mới.\n6. Admin chọn email trong danh sách đó.\n7. Admin điền đầy đủ các thông tin trong hồ sơ của người dùng mới vào công ty\nnhư: email, ngày sinh,\ntên đầy đủ, giới\ntính, mã nhân viên, vai\ntrò của người\ndùng mới trong công ty.\n8. Admin chọn ”Save”.\n9. Hệ thống ghi nhận thông tin chi tiết của người dùng mới và hiển thị thông báo\nlưu thông tin chi tiết của người dùng mới thành công."
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Người dùng mới được tạo và lưu thông tin chi tiết thành công."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1. Admin không điền đầy đủ các trường thông tin khi tạo người dùng\nmới.\n2. Admin điền sai định dạng mail được yêu cầu.\n3. Admin không điền đủ các trường khi\ntạo thông tin chi\ntiết của\nngười dùng."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

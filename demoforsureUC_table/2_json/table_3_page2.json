@@ -1,0 +1,53 @@
+{
+  "table_id": 3,
+  "description": "single",
+  "caption": "Bang 3.3: Use Case Tạo task",
+  "caption_bbox": {
+    "page": 2,
+    "x0": 254.261,
+    "x1": 369.35571639999995,
+    "top": 372.9813216,
+    "bottom": 382.94392159999995
+  },
+  "pages": {
+    "first": 2,
+    "last": 2,
+    "range": "2"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Tạo task"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng nhấn “Create Task”"
+    },
+    {
+      "0": "Precondition",
+      "1": "1. Người dùng đã nhấn vào trang chính của một dự án\n2. Người dùng đã đăng nhập vào hệ thống bằng tài khoản của quản lý"
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhấn “Add Task” để vào giao diện tạo task.\n2. Người dùng điền đầy đủ các thông tin yêu cầu gồm: Tên dự án, Người đảm nhận,\nThời gian hết hạn, Mô tả task.\n3. Người dùng nhấn “Create” để xác nhận tạo task.\n4. Hệ thống ghi nhận task mới được tạo và hiển thị trong danh sách task."
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Một task được tạo thành công"
+    },
+    {
+      "0": "Exception Paths",
+      "1": "Người dùng nhấn nút hủy trong quá trình tạo task"
+    },
+    {
+      "0": "Other",
+      "1": "Không"
+    }
+  ]
+}

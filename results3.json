@@ -1,0 +1,1567 @@
+{
+  "table_10_page6.json": {
+    "match_type": "none",
+    "similarity_score": 0.3,
+    "structure_match": true,
+    "content_match": false,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 0.0,
+        "matched_rows": 0,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 0.368421052631579,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors User",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "User"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 0.2682926829268293,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Description Ca sử dụng miêu tả",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một người dùng sử dụng danh sách yêu \nthích"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 0.7238805970149254,
+            "cell_matches": 1,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng muốn"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng muốn chỉnh sửa danh sách phim yêu thích"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 0.3513513513513513,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre-conditions  \nNgười dùng",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Pre-conditions",
+              "1": " \nNgười dùng đã đăng nhập và hệ thống có kết nối internet ổn \nđịnh \n \nPhim có sẵn trong hệ thống"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 0.29166666666666663,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-conditions Hiện thông báo thêm",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Post-conditions",
+              "1": "Hiện thông báo thêm thành công vào danh sách"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 0.1348314606741573,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal Flow 1. Người dùng thích 2. Người dùng 3. Hệ thống xử dùng 4. Điều chỉnh",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng chọn phim muốn thêm/xoá trong danh sách yêu \nthích \n2.  Người dùng ấn biểu tượng hình trái tim \n3.  Hệ thống xử lý, điều chỉnh danh sách yêu thích của người \ndùng \n4.  Điều chỉnh thành công, hệ thống hiển thị thông báo"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 0.29824561403508776,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative \nFlows Người dùng điều chỉnh",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": "Người dùng điều chỉnh yêu thích khi đang xem phim"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 0.24390243902439024,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Lỗi kết nối, hệ thống",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": "Lỗi kết nối, hệ thống hiển thị thông báo không thể điều chỉnh"
+            }
+          }
+        ]
+      },
+      "overall_score": 0.3
+    }
+  },
+  "table_11_page7.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors",
+              "1": "User"
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "User"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một người dùng đánh giá một bộ phim"
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một người dùng đánh giá một bộ phim"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng muốn đánh giá phim"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng muốn đánh giá phim"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre-conditions",
+              "1": " \nNgười dùng đã đăng nhập và hệ thống có kết nối internet ổn \nđịnh \n \nPhim có sẵn trong hệ thống"
+            },
+            "benchmark_row": {
+              "0": "Pre-conditions",
+              "1": " \nNgười dùng đã đăng nhập và hệ thống có kết nối internet ổn \nđịnh \n \nPhim có sẵn trong hệ thống"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-conditions",
+              "1": "Người dùng đánh giá phim thành công, hệ thống hiển thị đánh giá"
+            },
+            "benchmark_row": {
+              "0": "Post-conditions",
+              "1": "Người dùng đánh giá phim thành công, hệ thống hiển thị đánh giá"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng chọn phim muốn đánh giá \n2.  Người dùng nhập đánh giá, điều chỉnh rating \n3.  Người dùng ấn nút gửi đánh giá \n4.  Hệ thống ghi nhận và hiển thị đánh giá"
+            },
+            "benchmark_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng chọn phim muốn đánh giá \n2.  Người dùng nhập đánh giá, điều chỉnh rating \n3.  Người dùng ấn nút gửi đánh giá \n4.  Hệ thống ghi nhận và hiển thị đánh giá"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative \nFlows",
+              "1": "Người dùng chỉnh sửa đánh giá"
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": "Người dùng chỉnh sửa đánh giá"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception",
+              "1": "Người dùng đánh giá thiếu thông tin, hệ thống báo lỗi \nLỗi kết nối, hệ thống hiển thị thông báo không thể điều chỉnh/ đánh \ngiá"
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": "Người dùng đánh giá thiếu thông tin, hệ thống báo lỗi \nLỗi kết nối, hệ thống hiển thị thông báo không thể điều chỉnh/ đánh \ngiá"
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_12_page8.json": {
+    "match_type": "none",
+    "similarity_score": 0.3,
+    "structure_match": true,
+    "content_match": false,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 0.0,
+        "matched_rows": 0,
+        "total_rows": 0,
+        "details": []
+      },
+      "overall_score": 0.3
+    }
+  },
+  "table_1_merged_pages1-2.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors",
+              "1": "Administrator"
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "Administrator"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một admin sửa thông tin của 1 film"
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một admin sửa thông tin của 1 film"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Admin muốn thay đổi hoặc cập nhật thông tin của 1 film đã có sẵn trong \ndatabase"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Admin muốn thay đổi hoặc cập nhật thông tin của 1 film đã có sẵn trong \ndatabase"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre-conditions",
+              "1": "Phim đã có sẵn trong database và cần cập nhật thông tin mới"
+            },
+            "benchmark_row": {
+              "0": "Pre-conditions",
+              "1": "Phim đã có sẵn trong database và cần cập nhật thông tin mới"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-\nconditions",
+              "1": "Phim được admin cập nhật thành công"
+            },
+            "benchmark_row": {
+              "0": "Post-\nconditions",
+              "1": "Phim được admin cập nhật thành công"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal Flow",
+              "1": "1.  Admin vào cổng localhost và đăng nhập theo tài khoản của admin \n2.  Admin chọn Movies, tìm phim muốn sửa \n3.  Admin vào thực hiện thay đổi những trường thông tin muốn được \ncập nhật và chọn Update"
+            },
+            "benchmark_row": {
+              "0": "Normal Flow",
+              "1": "1.  Admin vào cổng localhost và đăng nhập theo tài khoản của admin \n2.  Admin chọn Movies, tìm phim muốn sửa \n3.  Admin vào thực hiện thay đổi những trường thông tin muốn được \ncập nhật và chọn Update"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative \nFlows",
+              "1": "N/A"
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": "N/A"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception",
+              "1": " \nKhông tìm thấy phim vì chưa thêm vào database \n \nAdmin bị mất kết nối mạng"
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": " \nKhông tìm thấy phim vì chưa thêm vào database \n \nAdmin bị mất kết nối mạng"
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_2_page2.json": {
+    "match_type": "none",
+    "similarity_score": 0.3,
+    "structure_match": true,
+    "content_match": false,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 0.0,
+        "matched_rows": 0,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 0.2333333333333333,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors Administrator",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "Administrator"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 0.2391304347826087,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Description Ca sử dụng miêu tả cách",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một admin xoá đi một phim trong database"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 0.17073170731707316,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger Khi admin cần xóa một phim",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Khi admin cần xóa một phim"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 0.3170731707317073,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre-conditions  \nCần biết thông",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Pre-conditions",
+              "1": " \nCần biết thông tin cổng và tài khoản của admin \n \nPhim đã tồn tại trong database"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 0.2641509433962264,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-conditions Phim được xoá thành công",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Post-conditions",
+              "1": "Phim được xoá thành công"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 0.2857142857142857,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal Flow 1.  Admin  vào  cổng",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Normal Flow",
+              "1": "1.  Admin  vào  cổng  localhost  và  đăng  nhập  theo  tài  khoản  của \nadmin \n2.  Admin chọn Movies, tìm phim muốn xoá \n3.  Admin tìm đến phim muốn xoá  \n4.  Admin ấn vào icon thùng rác"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 0.45945945945945943,
+            "cell_matches": 1,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative \nFlows N/A",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": "N/A"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 0.2857142857142857,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception  \nPhim không tồn",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": " \nPhim không tồn tại trong database \n \nAdmin bị mất kết nối mạng"
+            }
+          }
+        ]
+      },
+      "overall_score": 0.3
+    }
+  },
+  "table_3_merged_pages2-3.json": {
+    "match_type": "partial",
+    "similarity_score": 0.7375,
+    "structure_match": true,
+    "content_match": false,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 0.625,
+        "matched_rows": 5,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors",
+              "1": "Administrator"
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "Administrator"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 0.17391304347826086,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Ca sử dụng miêu tả cách một admin thêm phim vào database",
+              "1": "Description"
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một admin thêm phim vào database"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 0.12,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Khi admin muốn thêm phim mới vào database",
+              "1": "Trigger"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Khi admin muốn thêm phim mới vào database"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 0.4371584699453552,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre-conditions cổng và tài khoản của admin tồn tại trong database",
+              "1": "1.  Cần biết thông \n2.  Phim chưa được"
+            },
+            "benchmark_row": {
+              "0": "Pre-conditions",
+              "1": "1.  Cần biết thông tin cổng và tài khoản của admin \n2.  Phim chưa được tồn tại trong database"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-conditions",
+              "1": "Phim được thêm thành công vào database"
+            },
+            "benchmark_row": {
+              "0": "Post-conditions",
+              "1": "Phim được thêm thành công vào database"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal Flow",
+              "1": "1.  Admin  vào  cổng  localhost  và  đăng  nhập  theo  tài  khoản  của \nadmin \n2.  Admin chọn Movies và nhấn vào Create \n3.  Admin điền đầy đủ thông tin cần cho 1 phim  \n4.  Admin ấn Create để xác nhận tạo phim"
+            },
+            "benchmark_row": {
+              "0": "Normal Flow",
+              "1": "1.  Admin  vào  cổng  localhost  và  đăng  nhập  theo  tài  khoản  của \nadmin \n2.  Admin chọn Movies và nhấn vào Create \n3.  Admin điền đầy đủ thông tin cần cho 1 phim  \n4.  Admin ấn Create để xác nhận tạo phim"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative \nFlows",
+              "1": "N/A"
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": "N/A"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception",
+              "1": " \nAdmin bị mất mạng \n \nPhim đã tồn tại trong database"
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": " \nAdmin bị mất mạng \n \nPhim đã tồn tại trong database"
+            }
+          }
+        ]
+      },
+      "overall_score": 0.7375
+    }
+  },
+  "table_4_page3.json": {
+    "match_type": "none",
+    "similarity_score": 0.475,
+    "structure_match": true,
+    "content_match": false,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 0.25,
+        "matched_rows": 2,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors",
+              "1": "User"
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "User"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 0.2295081967213115,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Ca sử dụng miêu tả cách một user đăng kí tài khoản",
+              "1": "Description"
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một user đăng kí tài khoản"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 0.1132075471698113,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Người dùng ấn vào nút login đăng kí tài khoản",
+              "1": "Trigger"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng ấn vào nút login đăng kí tài khoản"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 0.677124183006536,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre-conditions Người dùng chưa có",
+              "1": "tài khoản, email chưa được đăng kí"
+            },
+            "benchmark_row": {
+              "0": "Pre-conditions",
+              "1": "Người dùng chưa có tài khoản, email chưa được đăng kí"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 0.7861702127659576,
+            "cell_matches": 1,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-conditions khoản thành",
+              "1": "Tạo tài công, chuyển về màn hình đăng nhập"
+            },
+            "benchmark_row": {
+              "0": "Post-conditions",
+              "1": "Tạo tài khoản thành công, chuyển về màn hình đăng nhập"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng truy cập trang đăng kí \n2.  Người  dùng  nhập \nrequired \ninformation  gồm:  email, \nusername, password \n3.  Hệ thống xác thực thông tin \n4.  Chuyển hướng người dùng về màn hình đăng nhập"
+            },
+            "benchmark_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng truy cập trang đăng kí \n2.  Người  dùng  nhập \nrequired \ninformation  gồm:  email, \nusername, password \n3.  Hệ thống xác thực thông tin \n4.  Chuyển hướng người dùng về màn hình đăng nhập"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 0.37061923583662715,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative \nFlows  \nTrùng username \n \nPassword không",
+              "1": "đạt điều kiện"
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": " \nTrùng username \n \nPassword không đạt điều kiện \n \nEmail không tồn tại/ email đã tồn tại trong cơ sở dữ liệu"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 0.5696640316205533,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception Kết nối internet bị mất,",
+              "1": "hệ thống hiển thị thông báo lỗi"
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": "Kết nối internet bị mất, hệ thống hiển thị thông báo lỗi"
+            }
+          }
+        ]
+      },
+      "overall_score": 0.475
+    }
+  },
+  "table_5_merged_pages3-4.json": {
+    "match_type": "fuzzy",
+    "similarity_score": 0.825,
+    "structure_match": true,
+    "content_match": false,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 0.75,
+        "matched_rows": 6,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors",
+              "1": "User"
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "User"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một người dùng sử dụng Web Film để đăng \nnhập tài khoản"
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một người dùng sử dụng Web Film để đăng \nnhập tài khoản"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 0.9609375,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng đã có tài khoản và muốn đăng nhập để xem phim \nUp)"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng đã có tài khoản và muốn đăng nhập để xem phim (nhấn Sign \nUp)"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre-conditions",
+              "1": "Người dùng đã sở hữu tài khoản được đăng kí thành công"
+            },
+            "benchmark_row": {
+              "0": "Pre-conditions",
+              "1": "Người dùng đã sở hữu tài khoản được đăng kí thành công"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-\nconditions",
+              "1": "Người dùng đăng nhập thành công, chuyển đến màn hình Home page"
+            },
+            "benchmark_row": {
+              "0": "Post-\nconditions",
+              "1": "Người dùng đăng nhập thành công, chuyển đến màn hình Home page"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 0.6679441554886394,
+            "cell_matches": 1,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal Flow 1.",
+              "1": "Người dùng ấn vào nút Sign up trên màn hình chính của Web"
+            },
+            "benchmark_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng ấn vào nút Sign up trên màn hình chính của Web \n2.  Người  dùng  điền  đúng  email  và  mật  khẩu  như  thông  tin  được \nđăng kí từ trước \n3.  Người dùng ấn vào nút Sign in  \n4.  Chuyển hướng người dùng về màn hình chính của phim"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 0.21052631578947367,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "N/A",
+              "1": "Alternative \nFlows"
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": "N/A"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception",
+              "1": " \nNgười dùng bị mất mạng \n \nĐăng nhập thông tin sai (email hoặc mật khẩu), hoặc tài khoản \nemail chưa được đăng kí từ trước \n \nNgười dùng nhập thiếu 1 trường thông tin"
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": " \nNgười dùng bị mất mạng \n \nĐăng nhập thông tin sai (email hoặc mật khẩu), hoặc tài khoản \nemail chưa được đăng kí từ trước \n \nNgười dùng nhập thiếu 1 trường thông tin"
+            }
+          }
+        ]
+      },
+      "overall_score": 0.825
+    }
+  },
+  "table_6_page4.json": {
+    "match_type": "none",
+    "similarity_score": 0.38749999999999996,
+    "structure_match": true,
+    "content_match": false,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 0.125,
+        "matched_rows": 1,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors",
+              "1": "User"
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "User"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 0.15873015873015872,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Ca sử dụng miêu tả hành động xem phim của người dùng",
+              "1": "Description"
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả hành động xem phim của người dùng"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 0.11764705882352944,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Người dùng ấn vào nút “Play”",
+              "1": "Trigger"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng ấn vào nút “Play”"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 0.1751004016064257,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre Người dùng đã đăng nhập và hệ thống có kết nối internet ổn định",
+              "1": "conditions"
+            },
+            "benchmark_row": {
+              "0": "Pre-\nconditions",
+              "1": "Người dùng đã đăng nhập và hệ thống có kết nối internet ổn định"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 0.2,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-\nconditions Phim bắt đầu phát, người dùng có thể xem phim",
+              "1": ""
+            },
+            "benchmark_row": {
+              "0": "Post-\nconditions",
+              "1": "Phim bắt đầu phát, người dùng có thể xem phim"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 0.3408653846153846,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal \nFlow truy cập trang chủ chọn bộ phim muốn xem",
+              "1": "1.  Người dùng \n2.  Người dùng"
+            },
+            "benchmark_row": {
+              "0": "Normal \nFlow",
+              "1": "1.  Người dùng truy cập trang chủ \n2.  Người dùng chọn bộ phim muốn xem \n3.  Người dùng ấn vào nút “Play” \n4.  Hệ thống truyền phim và bắt đầu phát"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 0.6950710108604846,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative \nFlows xem, hiển thị thông tin",
+              "1": "Người dùng thêm phim yêu thích, trước khi phim, \nsung"
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": "Người dùng thêm phim yêu thích, trước khi xem, hiển thị thông tin phim, bổ \nsung"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 0.5440335493709494,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception hiển thị thông báo lỗi",
+              "1": "Dữ liệu phim bị lỗi"
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": "Dữ liệu phim bị lỗi, hiển thị thông báo lỗi"
+            }
+          }
+        ]
+      },
+      "overall_score": 0.38749999999999996
+    }
+  },
+  "table_7_merged_pages4-5.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors",
+              "1": "User"
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "User"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Description",
+              "1": "Ca sử dụng mô tả cách người dùng chỉnh sửa thông tin cá nhân"
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng mô tả cách người dùng chỉnh sửa thông tin cá nhân"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng muốn thay đổi thông tin cá nhân"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng muốn thay đổi thông tin cá nhân"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre-conditions",
+              "1": "Người dùng đã đăng nhập và hệ thống có kết nối internet ổn định"
+            },
+            "benchmark_row": {
+              "0": "Pre-conditions",
+              "1": "Người dùng đã đăng nhập và hệ thống có kết nối internet ổn định"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-conditions",
+              "1": "Người dùng thay đổi thông tin thành công, hệ thống hiển thị thông \nbáo"
+            },
+            "benchmark_row": {
+              "0": "Post-conditions",
+              "1": "Người dùng thay đổi thông tin thành công, hệ thống hiển thị thông \nbáo"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng truy cập “settings” \n2.  Người dùng bấm “edit” \n3.  Người dùng nhập thông tin muốn thay đổi \n4.  Người dùng bấm “submit” \n5.  Hệ thống thông báo thành công"
+            },
+            "benchmark_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng truy cập “settings” \n2.  Người dùng bấm “edit” \n3.  Người dùng nhập thông tin muốn thay đổi \n4.  Người dùng bấm “submit” \n5.  Hệ thống thông báo thành công"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative \nFlows",
+              "1": "Người dùng không muốn sửa thì bấm “Cancel”"
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": "Người dùng không muốn sửa thì bấm “Cancel”"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception",
+              "1": "Mạng không ổn định hoặc database bị lỗi hiển thị thông báo lỗi"
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": "Mạng không ổn định hoặc database bị lỗi hiển thị thông báo lỗi"
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_8_page5.json": {
+    "match_type": "none",
+    "similarity_score": 0.38749999999999996,
+    "structure_match": true,
+    "content_match": false,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 0.125,
+        "matched_rows": 1,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors",
+              "1": "User"
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "User"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 0.16949152542372878,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Ca sử dụng miêu tả cách người dùng tìm kiếm phim",
+              "1": "Description"
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách người dùng tìm kiếm phim"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 0.11111111111111116,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Người dùng muốn tìm kiếm phim",
+              "1": "Trigger"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng muốn tìm kiếm phim"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 0.20739630184907543,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre-conditions Người đã đăng nhập và hệ thống có kết nối internet ổn định",
+              "1": "dùng"
+            },
+            "benchmark_row": {
+              "0": "Pre-conditions",
+              "1": "Người dùng đã đăng nhập và hệ thống có kết nối internet ổn định"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 0.4516129032258065,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-conditions công, trả về kết quả phim tìm được",
+              "1": "Tìm kiếm thành"
+            },
+            "benchmark_row": {
+              "0": "Post-conditions",
+              "1": "Tìm kiếm thành công, trả về kết quả phim tìm được"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 0.2737140160453043,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal Flow dùng ấn vào thanh tìm kiếm",
+              "1": "1.  Người"
+            },
+            "benchmark_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng ấn vào thanh tìm kiếm \n2.  Người dùng nhập tên bộ phim muốn tìm và ấn enter \n3.  Hệ thống hiển thị các bộ phim tìm được theo truy vấn của \nngười dùng"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 0.24717024717024716,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative \nFlows dùng chọn tìm kiếm nâng cao (lọc theo tìm kiếm khi người dùng nhập kí tự đầu",
+              "1": " \nNgười \nGợi ý"
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": " \nNgười dùng chọn tìm kiếm nâng cao (lọc theo năm, thể loại,..) \n \nGợi ý tìm kiếm khi người dùng nhập kí tự đầu tiên"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 0.21443059982613738,
+            "cell_matches": 0,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception có kết quả phù hợp, hiển thị thông báo",
+              "1": " \nKhông"
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": " \nKhông có kết quả phù hợp, hiển thị thông báo không tìm thấy \nkết quả \n \nLỗi kết nối với hệ thống, hiển thị thông báo lỗi"
+            }
+          }
+        ]
+      },
+      "overall_score": 0.38749999999999996
+    }
+  },
+  "table_9_merged_pages5-6.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 8,
+        "total_rows": 8,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Actors",
+              "1": "User"
+            },
+            "benchmark_row": {
+              "0": "Actors",
+              "1": "User"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một người dùng sử dụng trợ lý ảo"
+            },
+            "benchmark_row": {
+              "0": "Description",
+              "1": "Ca sử dụng miêu tả cách một người dùng sử dụng trợ lý ảo"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Trigger",
+              "1": "Người dùng muốn hỗ trợ thông tin"
+            },
+            "benchmark_row": {
+              "0": "Trigger",
+              "1": "Người dùng muốn hỗ trợ thông tin"
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Pre-conditions",
+              "1": " \nChatbot đã được tích hợp vào hệ thống \n \nNgười dùng đã đăng nhập và hệ thống có kết nối internet ổn \nđịnh"
+            },
+            "benchmark_row": {
+              "0": "Pre-conditions",
+              "1": " \nChatbot đã được tích hợp vào hệ thống \n \nNgười dùng đã đăng nhập và hệ thống có kết nối internet ổn \nđịnh"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Post-\nconditions",
+              "1": "Người dùng nhận được phản hồi từ chatbot"
+            },
+            "benchmark_row": {
+              "0": "Post-\nconditions",
+              "1": "Người dùng nhận được phản hồi từ chatbot"
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng mở cửa sổ chatbot \n2.  Người dùng nhập câu hỏi hoặc chọn chủ đề trợ giúp \n3.  Chatbot xử lý và trả lời  \n4.  Người dùng tiếp tục sử dụng hoặc kết thúc phiên trò chuyện"
+            },
+            "benchmark_row": {
+              "0": "Normal Flow",
+              "1": "1.  Người dùng mở cửa sổ chatbot \n2.  Người dùng nhập câu hỏi hoặc chọn chủ đề trợ giúp \n3.  Chatbot xử lý và trả lời  \n4.  Người dùng tiếp tục sử dụng hoặc kết thúc phiên trò chuyện"
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Alternative \nFlows",
+              "1": "Người dùng gửi từ khoá sai, chatbot yêu cầu làm rõ"
+            },
+            "benchmark_row": {
+              "0": "Alternative \nFlows",
+              "1": "Người dùng gửi từ khoá sai, chatbot yêu cầu làm rõ"
+            }
+          },
+          {
+            "row_index": 7,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Exception",
+              "1": " \nChatbot không hiểu câu hỏi, hiện về thông báo chưa hiểu cần \ncung cấp thêm thông tin \n \nMất kết nối với hệ thống, hiển thị thông báo kết nối không thành \ncông"
+            },
+            "benchmark_row": {
+              "0": "Exception",
+              "1": " \nChatbot không hiểu câu hỏi, hiện về thông báo chưa hiểu cần \ncung cấp thêm thông tin \n \nMất kết nối với hệ thống, hiển thị thông báo kết nối không thành \ncông"
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "summary": {
+    "total_files_evaluated": 12,
+    "exact_matches": 4,
+    "fuzzy_matches": 1,
+    "partial_matches": 1,
+    "no_matches": 6,
+    "match_percentage": 50.0,
+    "exact_match_percentage": 33.33,
+    "average_similarity": 0.643
+  }
+}

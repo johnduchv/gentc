@@ -1,0 +1,53 @@
+{
+  "table_id": 6,
+  "description": "single",
+  "caption": "Bang 3.6: Use Case: Chỉnh sửa thông tin tài khoản",
+  "caption_bbox": {
+    "page": 5,
+    "x0": 210.878,
+    "x1": 412.74796240000006,
+    "top": 426.52332160000003,
+    "bottom": 436.4859216
+  },
+  "pages": {
+    "first": 5,
+    "last": 5,
+    "range": "5"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Chỉnh sửa thông tin tài khoản"
+    },
+    {
+      "0": "Trigger",
+      "1": "1. Người dùng đã ở trang giao diện chỉnh sửa hồ sơ người dùng\n2. Người dùng nhấn vào biểu tượng cây bút trên ứng dụng."
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng đã đăng nhập vào hệ thống."
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhấn vào biểu tượng cây bút.\n2. Thực hiện các thao tác chỉnh sửa: tên hiển thị, giới tính, v.v..., sau đó nhấn “Lưu”.\n3. Hệ thống kiểm tra tính hợp lệ và lưu trữ dữ liệu."
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Không."
+    },
+    {
+      "0": "Postcondition",
+      "1": "Thông tin tài khoản được cập nhật thành công."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1. Dữ liệu nhập sai định dạng."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

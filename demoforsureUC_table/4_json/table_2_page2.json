@@ -1,0 +1,57 @@
+{
+  "table_id": 2,
+  "description": "single",
+  "caption": "3.4.2 Đăng ký",
+  "caption_bbox": {
+    "page": 2,
+    "x0": 108.02,
+    "x1": 186.70591999999996,
+    "top": 209.6926400000001,
+    "bottom": 223.73264000000006
+  },
+  "pages": {
+    "first": 2,
+    "last": 2,
+    "range": "2"
+  },
+  "rows": 9,
+  "columns": 2,
+  "data": [
+    {
+      "0": "ctor",
+      "1": "Users hoặc admin"
+    },
+    {
+      "0": "Use Case Name",
+      "1": "Đăng ký"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng nhấn “Register” trên giao diện trang chủ"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng chưa đăng nhập vào hệ thống. \nChức năng đăng ký là khả dụng"
+    },
+    {
+      "0": "Basic Path",
+      "1": "1.  Người dùng nhấn chọn “ Register” trên thanh điều \nhướng trên app \n2.  Hệ thống điều hướng đến giao diện đăng ý \n3.  Khác đăng nhập thông tin vào biểu mẫu trang đăng ký \nvà nhấn nút đăng ký \n4.  Hệ thống ghi nhận dữ liệu và xác thực dữ liệu \n5.  Hệ thống điều hướng khách đến trang đăng nhập"
+    },
+    {
+      "0": "Alternative \nPaths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Người dùng đăng ký tài khoản thành công"
+    },
+    {
+      "0": "Exception Paths",
+      "1": "• \nNếu người dùng đã có tài khoản, người dùng chọn login \n• \nNếu thông tin người dùng đăng ký trùng với thông tin \nngười đăng nhập, hệ thống sẽ hiện thông báo"
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

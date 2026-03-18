@@ -1,0 +1,53 @@
+{
+  "table_id": 1,
+  "description": "single",
+  "caption": "Bang 3.1: Use Case: Đăng nhập vào ứng dụng",
+  "caption_bbox": {
+    "page": 1,
+    "x0": 219.601,
+    "x1": 404.0154872,
+    "top": 276.2731916,
+    "bottom": 286.2357916
+  },
+  "pages": {
+    "first": 1,
+    "last": 1,
+    "range": "1"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Đăng nhập vào ứng dụng."
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng mở ứng dụng, giao diện hiển thị form đăng nhập cho người dùng."
+    },
+    {
+      "0": "Precondition",
+      "1": "1. Người dùng phải có tài khoản trên hệ thống.\n2. Người dùng đang ở giao diện đăng nhập."
+    },
+    {
+      "0": "Basic Path",
+      "1": "Người dùng nhập Email và Password rồi ấn ‘Log in’ để đăng nhập."
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Không."
+    },
+    {
+      "0": "Postcondition",
+      "1": "Nếu thông tin người dùng cung cấp là chính xác và đúng vai\ntrò, hệ thống chuyển\nhướng người dùng đến trang ‘Home’. Nếu không, hiển thị\nthông báo với\nlỗi\ntương\nứng."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1. Người dùng nhập sai mật khẩu hoặc email.\n2. Người dùng quên mật khẩu, ấn chọn ”Forgot password”."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

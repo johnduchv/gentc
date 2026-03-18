@@ -1,0 +1,53 @@
+{
+  "table_id": 9,
+  "description": "single",
+  "caption": "Bang 3.9: Use Case: Báo cáo",
+  "caption_bbox": {
+    "page": 7,
+    "x0": 253.709,
+    "x1": 369.90956500000004,
+    "top": 386.5623216,
+    "bottom": 396.52492159999997
+  },
+  "pages": {
+    "first": 7,
+    "last": 7,
+    "range": "7"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Báo cáo"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng nhấn vào biểu tượng máy ảnh"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng đã đăng nhập vào ứng dụng trên thiết bị di động bằng tài khoản nhân viên"
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhấn vào biểu tượng chụp ảnh để mở giao diện quét Barcode.\n2. Người dùng đưa Barcode vào khung hình và chụp ảnh.\n3. Hệ thống hiện thị thông tin chi tiết của task.\n4. Người dùng nhấn vào nút ”Nhập báo cáo” để sang trang viết báo cáo.\n5. Người dùng điền nội dung báo cáo và nhấn nút gửi."
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Báo cáo được gửi thành công"
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1. Người dùng thoát sang trang khác không gửi báo cáo nữa.\n2. Không quét được mã barcode\n3. Mã barcode không có trong database."
+    },
+    {
+      "0": "Other",
+      "1": "Không"
+    }
+  ]
+}

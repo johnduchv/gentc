@@ -1,0 +1,53 @@
+{
+  "table_id": 7,
+  "description": "single",
+  "caption": "Bang 3.7: User Case: Tạo dự án",
+  "caption_bbox": {
+    "page": 6,
+    "x0": 248.105,
+    "x1": 375.51349,
+    "top": 397.4003216,
+    "bottom": 407.3629216
+  },
+  "pages": {
+    "first": 6,
+    "last": 6,
+    "range": "6"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Tạo dự án"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng nhấn nút “Create Project”"
+    },
+    {
+      "0": "Precondition",
+      "1": "1. Người dùng đã đăng nhập vào hệ thống bằng tài khoản của quản lý\n2. Người dùng đã ở trang quản lý tất cả dự án"
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhấn nút “Create Project” để mở giao diện tạo dự án\n2. Người dùng điền đầy đủ các thông tin cần thiết bao gồm: Tên dự án, Leader,\nClient, Due date của dự án.\n3. Người dùng nhấn nút Create để xác nhận tạo dự án mới"
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Người dùng tạo thông báo thành công"
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1. Người dùng nhấn hủy không tạo nữa\n2. Người dùng nhập thông tin không hợp lệ hoặc không nhập đủ thông tin yêu cầu"
+    },
+    {
+      "0": "Other",
+      "1": "Không"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "table_id": 6,
+  "description": "single",
+  "caption": "3.4.6 Chỉnh sửa thông tin tài khoản",
+  "caption_bbox": {
+    "page": 6,
+    "x0": 108.02,
+    "x1": 307.07,
+    "top": 93.53264000000001,
+    "bottom": 107.57263999999998
+  },
+  "pages": {
+    "first": 6,
+    "last": 6,
+    "range": "6"
+  },
+  "rows": 9,
+  "columns": 2,
+  "data": [
+    {
+      "0": "ctor",
+      "1": "Users hoặc admin"
+    },
+    {
+      "0": "Use Case Name",
+      "1": "Chỉnh sửa thông tin tài khoản"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng nhấn vào biểu tượng avatar trên app"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng đã đăng nhập vào hệ thống."
+    },
+    {
+      "0": "Basic Path",
+      "1": "1.  Người dùng nhấn vào biểu tượng avatar  \n2.  Thực hiện các thao tác chỉnh sửa: ảnh đại diện, tên \nhiển thị, tên đăng nhập,…. Sau đó nhấn lưu \n3.  Hệ thống kiểm tra tính hợp lệ sau đó lưu trữ dữ \nliệu"
+    },
+    {
+      "0": "Alternative \nPaths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Tài khoản cập nhật thành công"
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1.  Dữ liệu nhập sai định dạng. \n2.  Tên đăng nhập đã tồn tại. \n3.  Ảnh không hợp lệ về định dạng, dung lượng hoặc kích \nthước."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

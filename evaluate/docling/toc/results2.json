@@ -1,0 +1,371 @@
+{
+  "file_id": "2",
+  "total_act_entries": 60,
+  "total_benchmark_entries": 60,
+  "matched_entries": 57,
+  "unmatched_act_entries": 3,
+  "match_percentage": 95.0,
+  "exact_matches": 52,
+  "fuzzy_matches": 4,
+  "partial_matches": 1,
+  "exact_percentage": 86.67,
+  "average_similarity": 0.997,
+  "matched_benchmark_entries": 57,
+  "unmatched_benchmark_entries": 3,
+  "recall_percentage": 95.0,
+  "overall_score": 95.0,
+  "matches": [
+    {
+      "act": " Lời cam đoan ... 1",
+      "benchmark": " Lời cam đoan ... 1",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Đóng góp thành viên trong nhóm ... 2",
+      "benchmark": " Đóng góp thành viên trong nhóm ... 2",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Danh mục hình vẽ ... 5",
+      "benchmark": " Danh mục hình vẽ ... 5",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " . . . . . . . . . . . . . . . . . . . . . Danh mục bảng biểu ... 7",
+      "benchmark": " Danh mục bảng biểu ... 7",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": " Danh mục thuật ngữ, viết tắt ... 8",
+      "benchmark": " Danh mục thuật ngữ, viết tắt ... 8",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.2 Mô tả bối cảnh ... 11",
+      "benchmark": "1.1 Mô tả bối cảnh ... 11",
+      "similarity": 0.85,
+      "type": "partial"
+    },
+    {
+      "act": " Những sản phẩm tương tự ... 11",
+      "benchmark": "1.2 Những sản phẩm tương tự ... 11",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "1.3 Xác định bài toán, động cơ thực hiện bài toán ... 13",
+      "benchmark": "1.3 Xác định bài toán, động cơ thực hiện bài toán ... 13",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.4 Mô tả hệ thống ... 14",
+      "benchmark": "1.4 Mô tả hệ thống ... 14",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2 Kiến thức nền tảng ... 16",
+      "benchmark": "2 Kiến thức nền tảng ... 16",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.1 Công nghệ sử dụng ... 16",
+      "benchmark": "2.1 Công nghệ sử dụng ... 16",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.1.1 Công nghệ xây dựng hệ thống Backend ... 16",
+      "benchmark": "2.1.1 Công nghệ xây dựng hệ thống Backend ... 16",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.1.2 Công nghệ xây dựng hệ thống Frontend ... 17",
+      "benchmark": "2.1.2 Công nghệ xây dựng hệ thống Frontend ... 17",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.1.3 Công nghệ xây dựng AI ... 17",
+      "benchmark": "2.1.3 Công nghệ xây dựng AI ... 17",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3 Thu thập phân tích đặc tả yêu cầu ... 18",
+      "benchmark": "3 Thu thập phân tích đặc tả yêu cầu ... 18",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.1 Đối tượng sử dụng ... 18",
+      "benchmark": "3.1 Đối tượng sử dụng ... 18",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.2 Thu thập yêu cầu ... 18",
+      "benchmark": "3.2 Thu thập yêu cầu ... 18",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.2.1 Yêu cầu chức năng ... 18",
+      "benchmark": "3.2.1 Yêu cầu chức năng ... 18",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.2.2 Yêu cầu phi chức năng ... 19",
+      "benchmark": "3.2.2 Yêu cầu phi chức năng ... 19",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Phân tích và đặc tả các ca sử dụng ... 20",
+      "benchmark": "3.3 Phân tích và đặc tả các ca sử dụng ... 20",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "3.3.2 Mô tả ca sử dụng ... 21",
+      "benchmark": "3.3.2 Mô tả ca sử dụng ... 21",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.3.3 Biểu đồ hoạt động ... 31",
+      "benchmark": "3.3.3 Biểu đồ hoạt động ... 31",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.4 Tổng kết chương 3 ... 39",
+      "benchmark": "3.4 Tổng kết chương 3 ... 39",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Phân tích thiết kế hệ thống ... 40",
+      "benchmark": "4 Phân tích thiết kế hệ thống ... 40",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "4.1 Kiến trúc hệ thống ... 40",
+      "benchmark": "4.1 Kiến trúc hệ thống ... 40",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.2 Biểu đồ tuần tự ... 41",
+      "benchmark": "4.2 Biểu đồ tuần tự ... 41",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.3 Cơ sở dữ liệu ... 47",
+      "benchmark": "4.3 Cơ sở dữ liệu ... 47",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.3.1 Lược đồ cơ sở dữ liệu ... 47",
+      "benchmark": "4.3.1 Lược đồ cơ sở dữ liệu ... 47",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.3.2 Mô tả các collection và bảng của cơ sở dữ liệu ... 50",
+      "benchmark": "4.3.2 Mô tả các collection và bảng của cơ sở dữ liệu ... 50",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5 Xây dựng chức năng AI ... 56",
+      "benchmark": "5 Xây dựng chức năng AI ... 56",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1 Cơ sở lý thuyết ... 56",
+      "benchmark": "5.1 Cơ sở lý thuyết ... 56",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1.1 Thuật toán BM42 ... 56",
+      "benchmark": "5.1.1 Thuật toán BM42 ... 56",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1.2 Tổng quan về RAG ... 57",
+      "benchmark": "5.1.2 Tổng quan về RAG ... 57",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1.3 Kiến trúc RAG với Hybrid Search, Reranker và Contextual Compressor ... 58",
+      "benchmark": "5.1.3 Kiến trúc RAG với Hybrid Search, Reranker và Contextual Compressor ... 58",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.2 Giới thiệu tổng quan về hệ thống AI ... 60",
+      "benchmark": "5.2 Giới thiệu tổng quan về hệ thống AI ... 60",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.3 Mô tả thành phần và chức năng của hệ thống AI ... 60",
+      "benchmark": "5.3 Mô tả thành phần và chức năng của hệ thống AI ... 60",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.4 Kỹ thuật về AI và mô hình được sử dụng ... 61",
+      "benchmark": "5.4 Kỹ thuật về AI và mô hình được sử dụng ... 61",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.4.1 Kỹ thuật sử dụng ... 61",
+      "benchmark": "5.4.1 Kỹ thuật sử dụng ... 61",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.4.2 Mô hình sử dụng: ... 63",
+      "benchmark": "5.4.2 Mô hình sử dụng: ... 63",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.5 Tinh chỉnh mô hình Reranker ... 63",
+      "benchmark": "5.5 Tinh chỉnh mô hình Reranker ... 63",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.6 Dữ liệu được sử dụng ... 64",
+      "benchmark": "5.6 Dữ liệu được sử dụng ... 64",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.7 Prompt ... 65",
+      "benchmark": "5.7 Prompt ... 65",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.8 Cài đặt tham số ... 66",
+      "benchmark": "5.8 Cài đặt tham số ... 66",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.8.1 Tham số LLM ... 66",
+      "benchmark": "5.8.1 Tham số LLM ... 66",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.8.2 Tham số RAG: ... 67",
+      "benchmark": "5.8.2 Tham số RAG: ... 67",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.8.3 Tham số pipeline thu thập dữ liệu ... 67",
+      "benchmark": "5.8.3 Tham số pipeline thu thập dữ liệu ... 67",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6 Cài đặt và kiểm thử ... 69",
+      "benchmark": "6 Cài đặt và kiểm thử ... 69",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.1 Giao diện hệ thống, mô tả giao diện ... 69",
+      "benchmark": "6.1 Giao diện hệ thống, mô tả giao diện ... 69",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.1.1 Giao diện mobile ... 69",
+      "benchmark": "6.1.1 Giao diện mobile ... 69",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.1.2 Giao diện web ... 78",
+      "benchmark": "6.1.2 Giao diện web ... 78",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.2 Kiểm thử hệ thống ... 93",
+      "benchmark": "6.2 Kiểm thử hệ thống ... 93",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.2.1 Kiểm thử yêu cầu phi chức năng ... 93",
+      "benchmark": "6.2.1 Kiểm thử yêu cầu phi chức năng ... 93",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.2.2 Kiểm thử yêu cầu chức năng ... 95",
+      "benchmark": "6.2.2 Kiểm thử yêu cầu chức năng ... 95",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.2.3 Kiểm thử mô hình Reranker ... 105",
+      "benchmark": "6.2.3 Kiểm thử mô hình Reranker ... 105",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.2.4 Kiểm thử chatbot ... 106",
+      "benchmark": "6.2.4 Kiểm thử chatbot ... 106",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "7 Kết luận ... 112",
+      "benchmark": "7 Kết luận ... 112",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Tài liệu tham khảo ... 114",
+      "benchmark": " Tài liệu tham khảo ... 114",
+      "similarity": 1.0,
+      "type": "exact"
+    }
+  ],
+  "unmatched": [
+    "1.1  ... 11",
+    "3.3  ... 20",
+    "4.4  ... 54"
+  ],
+  "unmatched_benchmark": [
+    "1 Đặt vấn đề ... 11",
+    "3.3.1 Biểu đồ ca sử dụng ... 20",
+    "4.4 Tổng kết chương 4 ... 54"
+  ]
+}

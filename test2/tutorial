@@ -1,0 +1,26 @@
+python selected_heading_extractor.py --input "D:\extractv3\test2\output_headings.json" --output out.json
+
+
+python b2.py "D:\extractv3\test2\DocKTHDV.pdf" "D:\extractv3\test2\toc.txt" output_headings.json
+
+
+python heading_txt_extractor_merge.py "D:\extractv3\test2\DocKTHDV.pdf" -o toc.txt -f txt
+python selected_heading_extractor.py --input "D:\extractv3\test2\output_headings.json" --output out.json
+python b2.py "D:\extractv3\test2\DocKTHDV.pdf" "D:\extractv3\test2\toc.txt" output_headings.json
+
+D:\extractv3\input\1_letuanminh.pdf
+python heading_txt_extractor_merge.py "D:\extractv3\input\1_letuanminh.pdf" -o toc.txt -f txt
+python b2.py "D:\extractv3\input\1_letuanminh.pdf" "D:\extractv3\test2\toc.txt" output_headings.json
+python selected_heading_extractor.py --input "D:\extractv3\test2\output_headings.json" --output out.json
+
+
+D:\extractv3\input\2_nguyenngoctuan.pdf
+python heading_txt_extractor_merge.py "D:\extractv3\input\2_nguyenngoctuan.pdf" -o toc.txt -f txt
+python b2.py "D:\extractv3\input\2_nguyenngoctuan.pdf" "D:\extractv3\test2\toc.txt" output_headings.json
+python selected_heading_extractor.py --input "D:\extractv3\test2\output_headings.json" --output out.json
+
+
+D:\extractv3\test2\test.pdf
+python heading_txt_extractor_merge.py "D:\extractv3\test2\test.pdf" -o toc.txt -f txt
+python b2.py "D:\extractv3\test2\test.pdf" "D:\extractv3\test2\toc.txt" output_headings.json
+python selected_heading_extractor.py --input "D:\extractv3\test2\output_headings.json" --output out.json

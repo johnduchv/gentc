@@ -101,4 +101,85 @@ python struc18_v11_with_headings_v1.py --pdf "D:/extractv3/input/thangkieuduc.pd
 
 
 
+demoforsure
+python UC_table.py "D:\extractv3\benchmark\selected_pdf\1-013-3.3 - . Ca sử dụng.pdf" --out "D:\extractv3\demoforsure\UC_table\1_json" --export json
+
+
+python UC.py "D:\extractv3\benchmark\selected_pdf\1-013-3.3 - . Ca sử dụng.pdf" --out "D:\extractv3\demoforsure\UC_table\1.1_json" --export json
+python UC.py "D:\extractv3\benchmark\selected_pdf\3-026-3.3 - . Các ca sử dụng chính.pdf" --out "D:\extractv3\demoforsure\UC_table\3_json" --export json
+
+
+python UC_.py "D:\extractv3\benchmark\selected_pdf\1-013-3.3 - . Ca sử dụng.pdf" --out "D:\extractv3\demoforsure\UC_table\1.2_json" --export json
+
+python UC_2.py "D:\extractv3\benchmark\selected_pdf\1-013-3.3 - . Ca sử dụng.pdf" --out "D:\extractv3\demoforsure\UC_table\1.3_json" --export json
+python UC_2.py "D:\extractv3\benchmark\selected_pdf\2-022-3.3.2 - Môtảcasửdụng.pdf" --out "D:\extractv3\demoforsure\UC_table\2.1_json" --export json
+python UC_2.py "D:\extractv3\benchmark\selected_pdf\3-026-3.3 - . Các ca sử dụng chính.pdf" --out "D:\extractv3\demoforsure\UC_table\3_json" --export json
+
+
+python UC_3.py "D:\extractv3\benchmark\selected_pdf\1-013-3.3 - . Ca sử dụng.pdf" --out "D:\extractv3\demoforsure\UC_table\1.3_json" --export json
+python UC_3.py "D:\extractv3\benchmark\selected_pdf\2-022-3.3.2 - Môtảcasửdụng.pdf" --out "D:\extractv3\demoforsure\UC_table\2.3_json" --export json
+python UC_3.py "D:\extractv3\benchmark\selected_pdf\3-026-3.3 - . Các ca sử dụng chính.pdf" --out "D:\extractv3\demoforsure\UC_table\3_json" --export json
+python UC_4.py "D:\extractv3\benchmark\selected_pdf\3-026-3.3 - . Các ca sử dụng chính.pdf" --out "D:\extractv3\demoforsure\UC_table\3_json" --export json
+
+
+python UC.py "D:\extractv3\benchmark\selected_pdf\1-013-3.3 - . Ca sử dụng.pdf" --out "D:\extractv3\UC_table\1_json" --export json
+python UC.py "D:\extractv3\benchmark\selected_pdf\2-022-3.3.2 - Môtảcasửdụng.pdf" --out "D:\extractv3\UC_table\2_json" --export json
+python UC.py "D:\extractv3\benchmark\selected_pdf\3-026-3.3 - . Các ca sử dụng chính.pdf" --out "D:\extractv3\UC_table\3_excel" --export json
+python UC.py "D:\extractv3\benchmark\selected_pdf\4-022-3.4 - Đặc tả các usecase.pdf" --out "D:\extractv3\UC_table\4_json" --export json
+
+python UC_5.py "D:\extractv3\benchmark\selected_pdf\4-022-3.4 - Đặc tả các usecase.pdf" --out "D:\extractv3\UC_table\4_json" --export json
+
+python UC_5.py "D:\extractv3\benchmark\selected_pdf\1-013-3.3 - . Ca sử dụng.pdf" --out "D:\extractv3\demoforsure\UC_table\1_json" --export json
+python UC_5.py "D:\extractv3\benchmark\selected_pdf\3-026-3.3 - . Các ca sử dụng chính.pdf" --out "D:\extractv3\demoforsure\UC_table\3_json" --export json
+python UC_5.py "D:\extractv3\benchmark\selected_pdf\3-026-3.3 - . Các ca sử dụng chính.pdf" --out "D:\extractv3\demoforsure\UC_table\3_excel" --export json
+python UC_5.py "D:\extractv3\benchmark\selected_pdf\2-022-3.3.2 - Môtảcasửdụng.pdf" --out "D:\extractv3\demoforsure\UC_table\2_json" --export json
+
+
+python UC_6.py "D:\extractv3\benchmark\selected_pdf\2-022-3.3.2 - Môtảcasửdụng.pdf" --out "D:\extractv3\demoforsureUC_table\2_json" --export json
+python UC_6.py "D:\extractv3\benchmark\selected_pdf\4-022-3.4 - Đặc tả các usecase.pdf" --out "D:\extractv3\demoforsureUC_table\4_json" --export json
+python UC_6.py "D:\extractv3\benchmark\selected_pdf\3-026-3.3 - . Các ca sử dụng chính.pdf" --out "D:\extractv3\demoforsure\UC_table\3_json" --export json
+
+
+python selected_heading_extractor.py --input data.json --output ketqua.json
+
+fe: 4.1.2
+be: 4.2.2
+
+
+
+
+
+
+
+
+
+
+Đồ thị phân cấp -> entity -> actor -> action 
+Trace -> conflict -> component
+
+
+
+Các loại conflict: 
+- Vd: khai báo nhưng không giải thích ngữ nghĩa
+- Phần này không được viết
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

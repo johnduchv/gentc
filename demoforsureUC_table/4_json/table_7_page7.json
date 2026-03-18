@@ -1,0 +1,57 @@
+{
+  "table_id": 7,
+  "description": "single",
+  "caption": "3.4.7 Speedtotext",
+  "caption_bbox": {
+    "page": 7,
+    "x0": 108.02,
+    "x1": 204.03764,
+    "top": 93.53264000000001,
+    "bottom": 107.57263999999998
+  },
+  "pages": {
+    "first": 7,
+    "last": 7,
+    "range": "7"
+  },
+  "rows": 9,
+  "columns": 2,
+  "data": [
+    {
+      "0": "ctor",
+      "1": "Users hoặc admin"
+    },
+    {
+      "0": "Use Case Name",
+      "1": "Speedtotext"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng đang ở giao diện của hệ thống"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng đã đăng nhập hệ thống"
+    },
+    {
+      "0": "Basic Path",
+      "1": "Người dùng ấn chọn biểu tượng micro trên giao diện \nNgười dùng nói ý tưởng vào \nHệ thống sẽ xuất hiện văn bản và ghi nhận"
+    },
+    {
+      "0": "Alternative \nPaths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Người dùng"
+    },
+    {
+      "0": "Exception Paths",
+      "1": "• \nNgười dùng nói quá nhanh, không đúng chữ \n• \nNgười dùng sử dụng ngôn ngữ không nằm trong hệ \nthống"
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

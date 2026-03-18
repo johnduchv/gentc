@@ -1,0 +1,57 @@
+{
+  "table_id": 1,
+  "description": "single",
+  "caption": "3.4.1 Đăng nhập vào ứng dụng",
+  "caption_bbox": {
+    "page": 1,
+    "x0": 108.02,
+    "x1": 282.59,
+    "top": 20.942330000000084,
+    "bottom": 34.98233000000005
+  },
+  "pages": {
+    "first": 1,
+    "last": 1,
+    "range": "1"
+  },
+  "rows": 9,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Actor",
+      "1": "Users hoặc admin"
+    },
+    {
+      "0": "Use Case Name",
+      "1": "Đăng nhập vào ứng dụng."
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng mở ứng dụng, chọn ‘Login’ ở màn hình giao diện"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng chưa đăng nhập vào hệ thống. \nNgười dùng phải có tài khoản trên hệ thống \nNgười dùng chưa đăng nhập \nChức năng đăng nhập là khả dụng"
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhập Email và Password rồi ấn ‘Log in’ để đăng \nnhập. \n2. Người dùng cũng có thể đăng nhập bằng tài khoản Google."
+    },
+    {
+      "0": "Alternative \nPaths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Nếu thông tin người dùng cung cấp là chính xác, hệ thống \nchuyến hướng người dùng đến trang ‘Home’. Nếu không, hiển \nthị thông báo với lỗi tương ứng."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1.  Người dùng nhập sai mật khẩu. \n2.  Người dùng quên mật khẩu, ấn chọn forgot password"
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

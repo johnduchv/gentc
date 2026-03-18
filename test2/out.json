@@ -1,0 +1,29 @@
+[
+  {
+    "level": 1,
+    "numbering": "1",
+    "title": "Giới thiệu",
+    "title_raw": "1. Giới thiệu",
+    "page_start": 3,
+    "bbox": [
+      113.41999816894531,
+      57.50434494018555,
+      224.5399932861328,
+      79.68862915039062
+    ],
+    "y_boundary_start": 79.68862915039062,
+    "page_end": 3,
+    "y_boundary_end": 392.338623046875,
+    "toc_ref": {
+      "page_hint": 3,
+      "toc_text": "1. Giới thiệu ... 3"
+    },
+    "match_score": 1.0,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 20.04,
+      "is_bold": true
+    },
+    "section_id": "sec-1-0"
+  }
+]

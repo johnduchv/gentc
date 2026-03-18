@@ -1,0 +1,24 @@
+================
+định nghĩa toán học chính thức cho Property Graph: 
+G=(N,E,ρ,λ,σ) trong đó:
+N: tập hợp các nodes
+E: tập hợp các edges
+ρ: hàm mapping edges đến các node pairs
+λ: hàm mapping nodes/edges sang tập hợp labels
+σ: hàm mapping nodes/edges sang properties (key-value pairs)
+chuyển tài liệu thành graph
+xác định rõ các đối tượng:  functional; non-functional & usecase, actor.
+ngoài ra xác định thêm những yếu tố phủ định trong tài liệu, cũng là mối liên hệ, ví dụ: "hệ thống không có chức năng A".. thì vẫn là 1 mối liên hệ.
+======
+Sau đó chuyển nội dung thành đồ thị grpah neo4j
+
+
+
+
+MATCH (n)
+DETACH DELETE n
+
+MATCH (n)-[r]->(m)
+RETURN n, r, m
+
+CALL apoc.schema.assert({},{},true)

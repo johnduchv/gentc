@@ -1,0 +1,53 @@
+{
+  "table_id": 4,
+  "description": "single",
+  "caption": "Bang 3.4: Use Case: Chỉnh sửa task",
+  "caption_bbox": {
+    "page": 3,
+    "x0": 240.348,
+    "x1": 383.27822080000004,
+    "top": 468.2513216,
+    "bottom": 478.2139216
+  },
+  "pages": {
+    "first": 3,
+    "last": 3,
+    "range": "3"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Chỉnh sửa task"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng chọn biểu tượng cây bút tại vị trí task cần chỉnh sửa."
+    },
+    {
+      "0": "Precondition",
+      "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là quản lý.\n3. Người dùng đã nhấn vào trang chính của một dự án."
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhấp vào biểu tượng cây bút.\n2. Người dùng chỉnh sửa các trường cần chỉnh sửa\n3. Người dùng nhấn nút ”Save Changes”\n4. Hệ thống ghi nhận những thay đổi và thông báo thay đổi thành công."
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Không."
+    },
+    {
+      "0": "Postcondition",
+      "1": "Hệ thống ghi nhận những thay đổi của người dùng và thông báo thay đổi thành công."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1. Người dùng quên không điền đầy đủ các trường yêu cầu.\n2. Người dùng thay đổi deadline của task sớm hơn thời gian bắt đầu\ncủa task."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

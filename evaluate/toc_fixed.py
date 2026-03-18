@@ -61,43 +61,48 @@ class TOCEvaluator:
         return entries
     
     def _parse_toc_line(self, line: str, line_num: int) -> TOCEntry:
-        """Parse một dòng TOC"""
-        # Loại bỏ các dấu chấm thừa và normalize
-        line = re.sub(r'\.{2,}', '...', line)
-        line = re.sub(r'\s+', ' ', line)
-        
-        # Tìm pattern: "text ... number" hoặc "text . number"
-        patterns = [
-            r'^(.*?)\s*\.{3,}\s*(\d+)\s*$',  # text ... number
-            r'^(.*?)\s*\.\s*(\d+)\s*$',      # text . number
-            r'^(.*?)\s+(\d+)\s*$',           # text number
-        ]
-        
-        for pattern in patterns:
-            match = re.match(pattern, line)
-            if match:
-                title_part = match.group(1).strip()
-                page = int(match.group(2))
-                
-                # Tách numbering và title
-                numbering, title = self._extract_numbering_and_title(title_part)
-                
-                return TOCEntry(
-                    numbering=numbering,
-                    title=title,
-                    page=page,
-                    raw_line=line
-                )
-        
-        return None
-    
+            """Parse một dòng TOC (robust cho dot-leader unicode như '…')"""
+            # Normalize whitespace (giữ nguyên nội dung nhưng gom tab/khoảng trắng)
+            line = re.sub(r'\s+', ' ', line.strip())
+            if not line:
+                return None
+
+            # Luôn ưu tiên bắt số trang ở cuối dòng (digits at end)
+            m = re.search(r'(\d+)\s*$', line)
+            if not m:
+                return None
+
+            page = int(m.group(1))
+            title_part = line[:m.start()].rstrip()
+
+            # Cắt bỏ các ký tự leader/phân cách giữa title và page:
+            # ví dụ "……27", "..... 27", "…...27"
+            title_part = re.sub(r'[\.\s…·•_‥]+$', '', title_part).strip()
+            if not title_part:
+                return None
+
+            # Tách numbering và title
+            numbering, title = self._extract_numbering_and_title(title_part)
+
+            return TOCEntry(
+                numbering=numbering,
+                title=title,
+                page=page,
+                raw_line=line
+            )
+
     def _extract_numbering_and_title(self, text: str) -> Tuple[str, str]:
         """Tách numbering và title từ text"""
         # Pattern cho numbering: "1.1", "Chương 1", "1.1.1", etc.
         numbering_patterns = [
-            r'^(Chương\s+\d+)\s+(.*)$',  # Chương 1 Title
-            r'^(\d+(?:\.\d+)*)\s+(.*)$',  # 1.1 Title
-            r'^(\d+)\s+(.*)$',            # 1 Title
+            # "Chương 1 Title", "Chương 1. Title", "Chương 1:Title", "Chương 6: ..."
+            r'^(Chương\s+\d+)\s*[:\.]?\s*(.*)$',
+
+            # "1.1 Title", "1.1.Title", "6.1Mục..." (không có dấu cách)
+            r'^(\d+(?:\.\d+)+)\.?\s*(.*)$',
+
+            # "1 Title" (thường vẫn có dấu cách)
+            r'^(\d+)\.?\s+(.*)$',
         ]
         
         for pattern in numbering_patterns:
@@ -293,6 +298,24 @@ class TOCEvaluator:
         
         # Tính điểm trung bình
         avg_similarity = sum(m.similarity_score for m in matches) / len(matches) if matches else 0
+        # Coverage benchmark (để tính unmatched_benchmark / recall)
+        bench_index = {id(b): i for i, b in enumerate(benchmark_entries)}
+        matched_bench_idx = set()
+        for m in matches:
+            be = m.benchmark_entry
+            if be is None:
+                continue
+            i = bench_index.get(id(be))
+            if i is not None:
+                matched_bench_idx.add(i)
+
+        matched_benchmark_entries = len(matched_bench_idx)
+        unmatched_benchmark = [benchmark_entries[i] for i in range(len(benchmark_entries)) if i not in matched_bench_idx]
+        unmatched_benchmark_entries = len(unmatched_benchmark)
+
+        recall_percentage = (matched_benchmark_entries / total_benchmark) * 100 if total_benchmark > 0 else 0
+        overall_score = (match_percentage + recall_percentage) / 2
+
         
         return {
             "file_id": file_id,
@@ -306,6 +329,10 @@ class TOCEvaluator:
             "partial_matches": partial_matches,
             "exact_percentage": round(exact_percentage, 2),
             "average_similarity": round(avg_similarity, 3),
+            "matched_benchmark_entries": matched_benchmark_entries,
+            "unmatched_benchmark_entries": unmatched_benchmark_entries,
+            "recall_percentage": round(recall_percentage, 2),
+            "overall_score": round(overall_score, 2),
             "matches": [
                 {
                     "act": str(m.act_entry),
@@ -315,7 +342,8 @@ class TOCEvaluator:
                 }
                 for m in matches
             ],
-            "unmatched": [str(entry) for entry in unmatched_act]
+            "unmatched": [str(entry) for entry in unmatched_act],
+            "unmatched_benchmark": [str(entry) for entry in unmatched_benchmark]
         }
     
     def evaluate_all_files(self) -> Dict[str, Any]:
@@ -450,6 +478,9 @@ if __name__ == "__main__":
 
 """
 
+python evaluate/toc.py --act-dir "D:\extractv3\Act\toc\" --benchmark-dir "D:\extractv3\benchmark\toc\" --file-id "4" --output "D:/extractv3/evaluate/output/results4.json"
+
+
 # Đánh giá tất cả files
 python evaluate/toc.py --output D:/extractv3/evaluate/output/all_results.json
 
@@ -458,43 +489,4 @@ python evaluate/toc.py --file-id 2 --output D:/extractv3/evaluate/output/results
 
 # Chỉ xem kết quả không lưu file
 python evaluate/toc.py --file-id 1
-
-
-
-
-
-
-
-
-
-
-
-
-python evaluate/toc.py --act-dir Act/toc --benchmark-dir benchmark/toc --output evaluate/toc.json
-
-
-python evaluate/toc.py --file-id 1 --verbose --output "D:\extractv3\evaluate\output\resultsToc1".json
-python evaluate/toc.py --output results.json
-
-python evaluate/toc.py --file-id 1 --output D:/extractv3/evaluate/output/results.json --verbose
-
-
-
-
-
-
-Đánh giá file cụ thể:
-python evaluate/toc.py --file-id 1 --verbose
-Đánh giá tất cả files:
-python evaluate/toc.py
-Lưu kết quả vào file:
-python evaluate/toc.py --output results.json
-Tùy chỉnh thư mục:
-python evaluate/toc.py --act-dir Act/toc --benchmark-dir benchmark/toc
-Ví dụ output:
-
-
-
-
-
 """

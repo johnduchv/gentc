@@ -1,0 +1,57 @@
+{
+  "table_id": 3,
+  "description": "single",
+  "caption": "3.4.3 Quên mật khẩu",
+  "caption_bbox": {
+    "page": 3,
+    "x0": 108.02,
+    "x1": 225.11,
+    "top": 112.85264000000006,
+    "bottom": 126.89264000000003
+  },
+  "pages": {
+    "first": 3,
+    "last": 3,
+    "range": "3"
+  },
+  "rows": 9,
+  "columns": 2,
+  "data": [
+    {
+      "0": "ctor",
+      "1": "Users hoặc admin"
+    },
+    {
+      "0": "Use Case Name",
+      "1": "Quên mật khẩu"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng mở ứng dụng, chọn ‘Login’ ở màn hình Welcome \nsau đó chọn ‘Forgot Password?’"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng chưa đăng nhập vào hệ thống."
+    },
+    {
+      "0": "Basic Path",
+      "1": "1.  Người dùng nhập Email rồi ấn ‘Send Reset Password Link’. \n2.  Hệ thống thông báo link đã được gửi nếu như email đó tồn \ntại trong cơ sở dữ liệu. \n3.  Hệ thống chuyển hướng người dùng quay lại trang đăng \nnhập."
+    },
+    {
+      "0": "Alternative \nPaths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Link được gửi nếu email mà người dùng cung cấp tồn tại, \nngười dùng sử dụng link đó để cập nhật lại mật khẩu."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1.  Người dùng nhập sai cú pháp Email."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

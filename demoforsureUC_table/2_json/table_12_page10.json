@@ -1,0 +1,53 @@
+{
+  "table_id": 12,
+  "description": "single",
+  "caption": "Bang 3.12: Use Case: Chat trong nhóm",
+  "caption_bbox": {
+    "page": 10,
+    "x0": 233.64,
+    "x1": 389.9895430000001,
+    "top": 435.14832160000003,
+    "bottom": 445.1109216
+  },
+  "pages": {
+    "first": 10,
+    "last": 10,
+    "range": "10"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Chat trong nhóm"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng chọn nhóm chat muốn chat"
+    },
+    {
+      "0": "Precondition",
+      "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng đã ở giao diện chat."
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng chọn nhóm chat muốn chat.\n2. Người dùng nhập tin nhắn.\n3. Người dùng nhấn gửi.\n4. Tin nhắn được gửi và hiển thị trên giao diện chat của các người dùng trong nhóm\nchat."
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Tin nhắn gửi thành công và hiển thị trên giao diện chat của các người dùng trong nhóm."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "Người dùng không nhập gì trước khi gửi."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

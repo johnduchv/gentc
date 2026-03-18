@@ -1,0 +1,53 @@
+{
+  "table_id": 5,
+  "description": "single",
+  "caption": "Bang 3.5: Use Case: Xoá task",
+  "caption_bbox": {
+    "page": 4,
+    "x0": 252.322,
+    "x1": 371.30213039999995,
+    "top": 461.38732159999995,
+    "bottom": 471.34992159999996
+  },
+  "pages": {
+    "first": 4,
+    "last": 4,
+    "range": "4"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Xoá task"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng chọn biểu tượng cây bút tại vị trí task cần xoá."
+    },
+    {
+      "0": "Precondition",
+      "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là quản lý.\n3. Người dùng đã nhấn vào trang chính của một dự án"
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhấp vào biểu tượng cây bút.\n2. Người dùng nhấn nút ”Delete”.\n3. Hệ thống xác nhận người dùng có muốn xoá task hay không.\n4. Người dùng nhấn ”OK”.\n5. Hệ thống thông báo xoá task thành công."
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Không."
+    },
+    {
+      "0": "Postcondition",
+      "1": "Hệ thống xoá task khỏi danh sách task."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "Người dùng bấm nút Cancel khi hệ thống xác nhận có muốn xoá task\nhay không."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

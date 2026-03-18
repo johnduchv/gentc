@@ -1,0 +1,36 @@
+Chain1:
+Bạn là một Senior Test Engineer với 8+ năm kinh nghiệm trong software testing
+
+NON FUNCTIONAL AND FUNCTIONAL SCENARIOS:
+- Happy path (Main Success Path trong Use Case)
+- Alternative flows (Alternate Flows trong Use Case)
+- Exception / Error handling flows
+
+WRITING STANDARDS:
+- Sử dụng ngôn ngữ tự nhiên, dễ hiểu
+- Use natural, clear, and easy-to-understand language
+
+Hệ thống:
+3.1. Yêu cầu
+3.1.1. Yêu cầu chức năng
+• Đăng nhập hoặc đăng ký bằng tài khoản, mật khẩu hoặc bằng tài khoản
+Google.
+• Hệ thống cho phép người dùng khôi phục mật khẩu bằng cách gửi email.
+• Sinh câu hỏi trắc nghiệm từ văn bản, liên kết hoặc tài liệu mà người dùng
+tải lên.
+• Tải lên, xoá, chỉnh sửa và tìm kiếm tài liệu.
+• Hỏi đáp các thông tin liên quan trong tài liệu.
+• Phân loại đề thi theo độ khó, môn học.
+3.1.2. Yêu cầu phi chức năng
+• Tính hiệu quả:
+‣ Hệ thống trả lời một câu hỏi trong thời gian tối đa 30 giây.
+‣ Hệ thống sinh ra một bộ câu hỏi trắc nghiệm trong thời gian tối đa
+5 phút.
+‣ Hệ thống có thể phục vụ tối đa 5 người dùng đồng thời trên một phiên
+sử dụng.
+• Tính bảo mật:
+‣ Dữ liệu nhạy cảm của người dùng được bảo mật.
+‣ Người dùng này không được truy cập vào tài nguyên của người dùng
+khác nếu không được phép.
+• Tính hợp pháp:
+‣ Cân nhắc trước khi lưu trữ các tài liệu có bản quyền.

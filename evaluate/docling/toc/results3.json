@@ -1,0 +1,371 @@
+{
+  "file_id": "3",
+  "total_act_entries": 58,
+  "total_benchmark_entries": 59,
+  "matched_entries": 58,
+  "unmatched_act_entries": 0,
+  "match_percentage": 100.0,
+  "exact_matches": 55,
+  "fuzzy_matches": 3,
+  "partial_matches": 0,
+  "exact_percentage": 94.83,
+  "average_similarity": 0.999,
+  "matched_benchmark_entries": 58,
+  "unmatched_benchmark_entries": 1,
+  "recall_percentage": 98.31,
+  "overall_score": 99.15,
+  "matches": [
+    {
+      "act": " Đặt vấn đề ... 15",
+      "benchmark": " Đặt vấn đề ... 15",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.1 Bối cảnh và vấn đề ... 15",
+      "benchmark": "1.1 Bối cảnh và vấn đề ... 15",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.2 Phân tích hệ thống tương tự và lý do phát triển ... 15",
+      "benchmark": "1.2 Phân tích hệ thống tương tự và lý do phát triển ... 15",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.3 Tổng quan hệ thống ... 16",
+      "benchmark": "1.3 Tổng quan hệ thống ... 16",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "1.4 Cấu trúc tài liệu ... 17",
+      "benchmark": "1.4 Cấu trúc tài liệu ... 17",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Kiến thức cơ sở ... 18",
+      "benchmark": " Kiến thức cơ sở ... 18",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.1 Mô tả các công nghệ ... 18",
+      "benchmark": "2.1 Mô tả các công nghệ ... 18",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.2 Quy trình phát triển giải pháp học máy ... 20",
+      "benchmark": "2.2 Quy trình phát triển giải pháp học máy ... 20",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.2.1 Xác định vấn đề và bối cảnh (Problem Formulation and Context Understanding): ... 21",
+      "benchmark": "2.2.1 Xác định vấn đề và bối cảnh (Problem Formulation and Context Understanding): ... 21",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.2.2 Thu thập và Chuẩn bị dữ liệu (Data Collection and Preparation): ... 21",
+      "benchmark": "2.2.2 Thu thập và Chuẩn bị dữ liệu (Data Collection and Preparation): ... 21",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.2.3 Khám phá và Phân tích dữ liệu (Data Exploration and Analysis): ... 21",
+      "benchmark": "2.2.3 Khám phá và Phân tích dữ liệu (Data Exploration and Analysis): ... 21",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.2.4 Phát triểnMô hình (Model Development): ... 21",
+      "benchmark": "2.2.4 Phát triển Mô hình (Model Development): ... 21",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "2.2.5 Đánh giá Mô hình (Model Evaluation): ... 22",
+      "benchmark": "2.2.5 Đánh giá Mô hình (Model Evaluation): ... 22",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.2.6 Triển khaiMô hình (Model Deployment): ... 22",
+      "benchmark": "2.2.6 Triển khai Mô hình (Model Deployment): ... 22",
+      "similarity": 1.0,
+      "type": "fuzzy"
+    },
+    {
+      "act": "2.2.7 Giám sát và Bảo trì Mô hình (Model Monitoring and Maintenance): ... 22",
+      "benchmark": "2.2.7 Giám sát và Bảo trì Mô hình (Model Monitoring and Maintenance): ... 22",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.2.8 Vòng lặp phản hồi (Feedback Loop): ... 22",
+      "benchmark": "2.2.8 Vòng lặp phản hồi (Feedback Loop): ... 22",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.3 Các mô hình ngôn ngữ lớnLLM - GroqAPI ... 23",
+      "benchmark": "2.3 Các mô hình ngôn ngữ lớn LLM - GroqAPI ... 23",
+      "similarity": 0.933,
+      "type": "fuzzy"
+    },
+    {
+      "act": "2.4 Hệ thống truy xuất tri thức (RAG) ... 23",
+      "benchmark": "2.4 Hệ thống truy xuất tri thức (RAG) ... 23",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.5 Cơ chế Embedding và tìm kiếm vector ... 24",
+      "benchmark": "2.5 Cơ chế Embedding và tìm kiếm vector ... 24",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "2.6 Hệ thống đề xuất phim theo nội dung (Content-based) ... 24",
+      "benchmark": "2.6 Hệ thống đề xuất phim theo nội dung (Content-based) ... 24",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Mô tả, phân tích đặc tả yêu cầu ... 26",
+      "benchmark": " Mô tả, phân tích đặc tả yêu cầu ... 26",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.1 Thu thập yêu cầu, mô tả yêu cầu chức năng và phi chức năng ... 26",
+      "benchmark": "3.1 Thu thập yêu cầu, mô tả yêu cầu chức năng và phi chức năng ... 26",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.1.1 Thu thập yêu cầu ... 26",
+      "benchmark": "3.1.1 Thu thập yêu cầu ... 26",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.1.2 Yêu cầu chức năng ... 26",
+      "benchmark": "3.1.2 Yêu cầu chức năng ... 26",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.1.3 Yêu cầu phi chức năng ... 33",
+      "benchmark": "3.1.3 Yêu cầu phi chức năng ... 33",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.2 Biểu đồ ca sử dụng ... 34",
+      "benchmark": "3.2 Biểu đồ ca sử dụng ... 34",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.3 Các ca sử dụng chính ... 34",
+      "benchmark": "3.3 Các ca sử dụng chính ... 34",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.4 Các biểu đồ hoạt động ... 41",
+      "benchmark": "3.4 Các biểu đồ hoạt động ... 41",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "3.5 Tổng kết ... 45",
+      "benchmark": "3.5 Tổng kết ... 45",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Phân tích và thiết kế hệ thống ... 47",
+      "benchmark": " Phân tích và thiết kế hệ thống ... 47",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.1 Kiến trúc hệ thống ... 47",
+      "benchmark": "4.1 Kiến trúc hệ thống ... 47",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.1.1 Model (Mô hình dữ liệu) ... 48",
+      "benchmark": "4.1.1 Model (Mô hình dữ liệu) ... 48",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.1.2 View (Giao diện người dùng) ... 49",
+      "benchmark": "4.1.2 View (Giao diện người dùng) ... 49",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.1.3 Controller (Bộ điều khiển) ... 49",
+      "benchmark": "4.1.3 Controller (Bộ điều khiển) ... 49",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.1.4 Lợi ích của kiến trúc MVC ... 49",
+      "benchmark": "4.1.4 Lợi ích của kiến trúc MVC ... 49",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.2 Biểu đồ tuần tự ... 50",
+      "benchmark": "4.2 Biểu đồ tuần tự ... 50",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.3 Cơ sở dữ liệu ... 53",
+      "benchmark": "4.3 Cơ sở dữ liệu ... 53",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "4.4 Tổng kết chương ... 54",
+      "benchmark": "4.4 Tổng kết chương ... 54",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Các công nghệ AI ... 56",
+      "benchmark": " Các công nghệ AI ... 56",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1 Chatbot ... 56",
+      "benchmark": "5.1 Chatbot ... 56",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1.1 Mục tiêu ... 56",
+      "benchmark": "5.1.1 Mục tiêu ... 56",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1.2 Bộ dữ liệu ... 56",
+      "benchmark": "5.1.2 Bộ dữ liệu ... 56",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1.3 Các loại câu hỏi hỗ trợ ... 57",
+      "benchmark": "5.1.3 Các loại câu hỏi hỗ trợ ... 57",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1.4 Ngữ cảnh ... 57",
+      "benchmark": "5.1.4 Ngữ cảnh ... 57",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1.5 Công nghệ sử dụng ... 59",
+      "benchmark": "5.1.5 Công nghệ sử dụng ... 59",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1.6 Tổng quan về hệ thống chatbot và luồng hoạt động ... 60",
+      "benchmark": "5.1.6 Tổng quan về hệ thống chatbot và luồng hoạt động ... 60",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.1.7 Đặc tả yêu cầu ... 63",
+      "benchmark": "5.1.7 Đặc tả yêu cầu ... 63",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.2 Hệ thống đề xuất (Recommender System) ... 73",
+      "benchmark": "5.2 Hệ thống đề xuất (Recommender System) ... 73",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.2.1 Bộ dữ liệu ... 73",
+      "benchmark": "5.2.1 Bộ dữ liệu ... 73",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.2.2 Phương pháp xây dựng ... 74",
+      "benchmark": "5.2.2 Phương pháp xây dựng ... 74",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "5.2.3 Ứng dụng thực tế ... 78",
+      "benchmark": "5.2.3 Ứng dụng thực tế ... 78",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Cài đặt và kiểm thử ... 79",
+      "benchmark": " Cài đặt và kiểm thử ... 79",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.1 Giao diện hệ thống mô tả giao diện ... 79",
+      "benchmark": "6.1 Giao diện hệ thống mô tả giao diện ... 79",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.2 Kiểm thử hệ thống ... 89",
+      "benchmark": "6.2 Kiểm thử hệ thống ... 89",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.2.1 Kiểm thử yêu cầu chức năng ... 89",
+      "benchmark": "6.2.1 Kiểm thử yêu cầu chức năng ... 89",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.2.2 : Kiểm thử yêu cầu phi chức năng ... 109",
+      "benchmark": "6.2.2 : Kiểm thử yêu cầu phi chức năng ... 109",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": "6.2.3 : Kiểm thử AI ... 110",
+      "benchmark": "6.2.3 : Kiểm thử AI ... 110",
+      "similarity": 1.0,
+      "type": "exact"
+    },
+    {
+      "act": " Tổng kết ... 114",
+      "benchmark": " Tổng kết ... 114",
+      "similarity": 1.0,
+      "type": "exact"
+    }
+  ],
+  "unmatched": [],
+  "unmatched_benchmark": [
+    " Tài liệu tham khảo ... 116"
+  ]
+}

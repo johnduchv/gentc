@@ -1,0 +1,12 @@
+Trong ví dụ caption_bbox đó, các giá trị là toạ độ hình chữ nhật của dòng caption trong hệ toạ độ của pdfplumber:
+Hệ toạ độ:
+pdfplumber
+Gốc (0,0) nằm ở góc trên bên trái trang.
+Ý nghĩa từng field:
+x0: hoành độ (theo trục X) của mép trái dòng, tính từ lề trái trang.
+x1: hoành độ của mép phải dòng, cũng tính từ lề trái.
+top: tung độ (theo trục Y) của mép trên dòng , tính từ mép trên trang đi xuống.
+bottom: tung độ của mép dưới dòng, cũng tính từ mép trên trang đi xuống.
+Từ đó có thể suy ra:
+Chiều rộng =x1−x0.
+Chiều cao =bottom−top.

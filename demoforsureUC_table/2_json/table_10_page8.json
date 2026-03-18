@@ -1,0 +1,53 @@
+{
+  "table_id": 10,
+  "description": "single",
+  "caption": "Bang 3.10: Use Case: Trò chuyện với trợ lý ảo",
+  "caption_bbox": {
+    "page": 8,
+    "x0": 219.01,
+    "x1": 404.6196992,
+    "top": 612.3553216,
+    "bottom": 622.3179216000001
+  },
+  "pages": {
+    "first": 8,
+    "last": 8,
+    "range": "8"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Trò chuyện với trợ lý ảo"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng truy cập vào giao diện chatbot của hệ thống"
+    },
+    {
+      "0": "Precondition",
+      "1": "1. Người dùng đã đăng nhập vào hệ thống.\n2. Người dùng là quản lý."
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng ấn nút có biểu tượng ”+” để tạo 1 cuộc trò chuyện mới\n2. Người dùng nhập vào yêu cầu muốn chatbot thực hiện\n3. Người dùng nhấn nút ”Gửi”.\n4. Chatbot phản hồi lại yêu cầu người dùng"
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "1. Người dùng có thể chọn 1 cuộc trò chuyện đã tồn tại\ntừ trước thay vì\ntạo cuộc\ntrò chuyện mới, sau đó tiếp tục bước 2 của luồng cơ bản\n2. Người dùng có thể gửi tài liệu dưới định dang pdf cho chatbot trước khi hỏi\n3. Nếu tại bước 4 của luồng cơ bản, chatbot phản hồi không vừa ý người dùng hoặc\nyêu cầu cung cấp thêm thông tin, quay lại bước 2 và tiếp tục luồng cơ bản"
+    },
+    {
+      "0": "Postcondition",
+      "1": "1. Chatbot thực hiện thành công yêu cầu của người dùng và phản hồi lại cho người\ndùng 1 cách ngắn gọn, dễ hiểu\n2. Lịch sử hội thoại sẽ được lưu vào DB ngay sau khi chatbot đưa ra phản hồi"
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1. Khi chatbot trả lời sai quá 3 lần sẽ ngừng trả lời và đề xuất người\ndùng tìm sự tư vấn của chuyên gia\n2. Xảy ra lỗi khi gửi file tài liệu cho chatbot: Hiện thông báo chi\ntiết lỗi lên giao diện chatbot cho người dùng xem"
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

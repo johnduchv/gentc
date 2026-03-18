@@ -1,0 +1,53 @@
+{
+  "table_id": 2,
+  "description": "single",
+  "caption": "Bang 3.2: Use Case: Quên mật khẩu",
+  "caption_bbox": {
+    "page": 1,
+    "x0": 239.458,
+    "x1": 384.1615636,
+    "top": 621.6311916,
+    "bottom": 631.5937916
+  },
+  "pages": {
+    "first": 1,
+    "last": 1,
+    "range": "1"
+  },
+  "rows": 8,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Use Case Name",
+      "1": "Quên mật khẩu"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng mở ứng dụng, chọn ‘Forgot Password?’"
+    },
+    {
+      "0": "Precondition",
+      "1": "1. Người dùng đã có tài khoản trong hệ thống.\n2. Người dùng chưa đăng nhập vào hệ thống."
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhập Email rồi ấn ‘Send email’.\n2. Hệ thống gửi đến mail mà người dùng nhập vào 1 form để người dùng đổi mật\nkhẩu.\n3. Người dùng nhập mật khẩu mới vào trong form và gửi đi.\n4. Hệ thống cập nhật mật khẩu mới của nguồi dùng và hướng người dùng đến trang\nđăng nhập."
+    },
+    {
+      "0": "Alternative Paths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Mật khẩu mới được cập nhật và được sử dụng để nhập vào trường ”mật khẩu” cho\nnhững lần đăng nhập sau."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "Người dùng nhập sai email của mình."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

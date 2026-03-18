@@ -1,0 +1,1012 @@
+{
+  "table_1_page1.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 7,
+        "total_rows": 7,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tên Use Case",
+              "1": "Đăng nhập vào ứng dụng"
+            },
+            "benchmark_row": {
+              "0": "Tên Use Case",
+              "1": "Đăng nhập vào ứng dụng"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Người dùng mở ứng dụng, chọn “Login“ ở màn hình Welcome."
+            },
+            "benchmark_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Người  dùng  mở  ứng  dụng,  chọn  “Login”  ở  màn\nhình Welcome."
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng chưa đăng nhập vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng chưa đăng nhập vào hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Người dùng chọn “Login“ ở màn hình Welcome. 2. Hệ thống hiển thị giao diện màn hình đăng nhập. 3. Người dùng nhập email và mật khẩu rồi ấn “Log in“."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Người dùng chọn “Login” ở màn hình Welcome.\n2. Hệ  thống  hiển  thị  giao  diện  màn  hình  đăng\nnhập.\n3. Người  dùng  nhập  email  và  mật  khẩu  rồi  ấn\n“Log in”."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Người dùng chọn đăng nhập bằng tài khoản Google thay vì điền email và mật khẩu."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Người  dùng  chọn  đăng  nhập  bằng  tài  khoản\nGoogle thay vì điền email và mật khẩu."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. Người dùng điền thiếu thông tin vào các trường. 2. Người dùng huỷ quá trình đăng nhập với Google. 3. Người dùng điền sai thông tin tài khoản."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. Người dùng điền thiếu thông tin vào các trường.\n2. Người  dùng  huỷ  quá  trình  đăng  nhập  với\nGoogle.\n3. Người dùng điền sai thông tin tài khoản."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Hậu điều kiện",
+              "1": "Người dùng đăng nhập thành công vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Hậu điều kiện",
+              "1": "Người dùng đăng nhập thành công vào hệ thống."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_2_page2.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 7,
+        "total_rows": 7,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tên Use Case",
+              "1": "Đăng ký tài khoản"
+            },
+            "benchmark_row": {
+              "0": "Tên Use Case",
+              "1": "Đăng ký tài khoản"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Người dùng mở ứng dụng, chọn “Register” ở màn\nhình Welcome."
+            },
+            "benchmark_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Người dùng mở ứng dụng, chọn “Register” ở màn\nhình Welcome."
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng chưa đăng nhập vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng chưa đăng nhập vào hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Người  dùng \nchọn  “Register”  ở  màn  hình\nWelcome.\n2. Hệ thống hiển thị màn hình đăng ký.\n3. Người dùng nhập các thông tin cần thiết.\n4. Người dùng ấn nút “Register”.\n5. Hệ thống gửi thông tin tài khoản đến Firebase\nAuth.\n6. Hệ  thống  nhận  dữ  liệu  người  dùng  và  Token\nđăng nhập từ Firebase Auth.\n7. Hệ  thống  lưu  Token  để  xác  thực  người  dùng\ncho các phiên sau mà không cần đăng nhập lại."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Người  dùng \nchọn  “Register”  ở  màn  hình\nWelcome.\n2. Hệ thống hiển thị màn hình đăng ký.\n3. Người dùng nhập các thông tin cần thiết.\n4. Người dùng ấn nút “Register”.\n5. Hệ thống gửi thông tin tài khoản đến Firebase\nAuth.\n6. Hệ  thống  nhận  dữ  liệu  người  dùng  và  Token\nđăng nhập từ Firebase Auth.\n7. Hệ  thống  lưu  Token  để  xác  thực  người  dùng\ncho các phiên sau mà không cần đăng nhập lại."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Người dùng chọn đăng ký bằng tài khoản Google\nthay vì nhập thông tin."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Người dùng chọn đăng ký bằng tài khoản Google\nthay vì nhập thông tin."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. Người dùng nhập thiếu thông tin.\n2. Người dùng đăng ký tài khoản đã có sẵn trên\nhệ thống.\n3. Người dùng nhập mật khẩu không trùng khớp\nnhau."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. Người dùng nhập thiếu thông tin.\n2. Người dùng đăng ký tài khoản đã có sẵn trên\nhệ thống.\n3. Người dùng nhập mật khẩu không trùng khớp\nnhau."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Hậu điều kiện",
+              "1": "Tài khoản mới được tạo và lưu trữ trong cơ sở dữ\nliệu Firebase."
+            },
+            "benchmark_row": {
+              "0": "Hậu điều kiện",
+              "1": "Tài khoản mới được tạo và lưu trữ trong cơ sở dữ\nliệu Firebase."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_3_page3.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 7,
+        "total_rows": 7,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tên Use Case",
+              "1": "Quên mật khẩu"
+            },
+            "benchmark_row": {
+              "0": "Tên Use Case",
+              "1": "Quên mật khẩu"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Người  dùng  mở  ứng  dụng,  chọn  “Login”  ở  màn\nhình Welcome sau đó chọn “Forgot Password?”"
+            },
+            "benchmark_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Người  dùng  mở  ứng  dụng,  chọn  “Login”  ở  màn\nhình Welcome sau đó chọn “Forgot Password?”"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng chưa đăng nhập vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng chưa đăng nhập vào hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Người dùng chọn “Login” ở màn hình Welcome\nsau đó chọn “Forgot Password?”.\n2. Người  dùng  nhập  Email  rồi  ấn  “Send  Reset\nPassword Link”.\n3. Hệ thống gửi một email chứa đường dẫn đặt lại\nmật khẩu đến email đã chọn.\n4. Hệ  thống  chuyển  hướng  người  dùng  quay  lại\ntrang đăng nhập."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Người dùng chọn “Login” ở màn hình Welcome\nsau đó chọn “Forgot Password?”.\n2. Người  dùng  nhập  Email  rồi  ấn  “Send  Reset\nPassword Link”.\n3. Hệ thống gửi một email chứa đường dẫn đặt lại\nmật khẩu đến email đã chọn.\n4. Hệ  thống  chuyển  hướng  người  dùng  quay  lại\ntrang đăng nhập."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "Người dùng nhập Email sai định dạng, hoặc không\ntồn tại trên hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "Người dùng nhập Email sai định dạng, hoặc không\ntồn tại trên hệ thống."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Hậu điều kiện",
+              "1": "Mật  khẩu  của  người  dùng  được  thay  đổi  thành\ncông,  thay  đổi  được  lưu  lại  vào  cơ  sở  dữ  liệu\nFirebase."
+            },
+            "benchmark_row": {
+              "0": "Hậu điều kiện",
+              "1": "Mật  khẩu  của  người  dùng  được  thay  đổi  thành\ncông,  thay  đổi  được  lưu  lại  vào  cơ  sở  dữ  liệu\nFirebase."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_4_page4.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 7,
+        "total_rows": 7,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tên Use Case",
+              "1": "Sinh câu hỏi"
+            },
+            "benchmark_row": {
+              "0": "Tên Use Case",
+              "1": "Sinh câu hỏi"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Người dùng chọn tính năng “Create Quiz” từ tab\n“Quizzes”"
+            },
+            "benchmark_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Người dùng chọn tính năng “Create Quiz” từ tab\n“Quizzes”"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Người  dùng  chọn  vào  tab  “Quizzes”,  sau  đó\nchọn “Create Quiz”.\n2. Hệ  thống  yêu  cầu  người  dùng  nhập  văn  bản,\nliên kết hoặc tải tài liệu.\n3. Người dùng cung cấp đầu vào.\n4. Hệ  thống  xử  lý  tài  liệu  và  gửi  truy  vấn  đến\nGemini.\n5. Hệ thống xử lý câu trả lời từ Gemini.\n6. Hệ thống hiển thị danh sách câu hỏi đã sinh,\nvà lưu lại câu hỏi vào cơ sở dữ liệu."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Người  dùng  chọn  vào  tab  “Quizzes”,  sau  đó\nchọn “Create Quiz”.\n2. Hệ  thống  yêu  cầu  người  dùng  nhập  văn  bản,\nliên kết hoặc tải tài liệu.\n3. Người dùng cung cấp đầu vào.\n4. Hệ  thống  xử  lý  tài  liệu  và  gửi  truy  vấn  đến\nGemini.\n5. Hệ thống xử lý câu trả lời từ Gemini.\n6. Hệ thống hiển thị danh sách câu hỏi đã sinh,\nvà lưu lại câu hỏi vào cơ sở dữ liệu."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. Tài  liệu  thuộc  định  dạng  không  hợp  lệ  hoặc\nvượt ngưỡng giới hạn dung lượng.\n2. Gemini trả ra kết quả không hợp lí."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. Tài  liệu  thuộc  định  dạng  không  hợp  lệ  hoặc\nvượt ngưỡng giới hạn dung lượng.\n2. Gemini trả ra kết quả không hợp lí."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Hậu điều kiện",
+              "1": "Câu hỏi được sinh thành công, và được lưu lại vào\ntrong cơ sở dữ liệu."
+            },
+            "benchmark_row": {
+              "0": "Hậu điều kiện",
+              "1": "Câu hỏi được sinh thành công, và được lưu lại vào\ntrong cơ sở dữ liệu."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_5_page5.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 7,
+        "total_rows": 7,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tên Use Case",
+              "1": "Tải lên, lưu trữ tài liệu"
+            },
+            "benchmark_row": {
+              "0": "Tên Use Case",
+              "1": "Tải lên, lưu trữ tài liệu"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Tại  màn  hình \nchính,  người  dùng \nchọn \ntab\n“Materials”"
+            },
+            "benchmark_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Tại  màn  hình \nchính,  người  dùng \nchọn \ntab\n“Materials”"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Tại  màn  hình  chính,  người  dùng  chọn  tab\n“Materials”.\n2. Tại màn hình “Materials”, người dùng ấn vào\nnút có biểu tượng dấu cộng (‘+’) phía dưới bên\nphải giao diện.\n3. Người dùng duyệt file và chọn tài liệu cần tải\nlên.\n4. Tùy vào phần mềm duyệt file, người dùng ấn\n“Next” hoặc “Done”.\n5. Hệ thống kiểm tra dung lượng và chuẩn hóa lại\ntên  tài  liệu,  sau  đó  tiến  hành  tải  lên  Storage\nserver để lưu trữ.\n6. Hệ thống cập nhật trạng thái tải lên ở giao diện,\nnếu thành công người dùng sẽ thấy file được tải\nlên hiển thị trong danh sách tài liệu, nếu không\nhệ thống sẽ hiển thị thông báo tương ứng."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Tại  màn  hình  chính,  người  dùng  chọn  tab\n“Materials”.\n2. Tại màn hình “Materials”, người dùng ấn vào\nnút có biểu tượng dấu cộng (‘+’) phía dưới bên\nphải giao diện.\n3. Người dùng duyệt file và chọn tài liệu cần tải\nlên.\n4. Tùy vào phần mềm duyệt file, người dùng ấn\n“Next” hoặc “Done”.\n5. Hệ thống kiểm tra dung lượng và chuẩn hóa lại\ntên  tài  liệu,  sau  đó  tiến  hành  tải  lên  Storage\nserver để lưu trữ.\n6. Hệ thống cập nhật trạng thái tải lên ở giao diện,\nnếu thành công người dùng sẽ thấy file được tải\nlên hiển thị trong danh sách tài liệu, nếu không\nhệ thống sẽ hiển thị thông báo tương ứng."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. File  được  chọn  vượt  quá  ngưỡng  dung  lượng\ncho phép.\n2. File tải lên không đúng định dạng cho phép."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. File  được  chọn  vượt  quá  ngưỡng  dung  lượng\ncho phép.\n2. File tải lên không đúng định dạng cho phép."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Hậu điều kiện",
+              "1": "Tài liệu được tải lên và lưu trữ, hiển thị ra giao\ndiện người dùng gồm tên, dung lượng, thời gian\ntải lên."
+            },
+            "benchmark_row": {
+              "0": "Hậu điều kiện",
+              "1": "Tài liệu được tải lên và lưu trữ, hiển thị ra giao\ndiện người dùng gồm tên, dung lượng, thời gian\ntải lên."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_6_page6.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 7,
+        "total_rows": 7,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tên Use Case",
+              "1": "Hỏi đáp, tra cứu từ tài liệu"
+            },
+            "benchmark_row": {
+              "0": "Tên Use Case",
+              "1": "Hỏi đáp, tra cứu từ tài liệu"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Tại màn hình chính, người dùng chọn tab “Chat”."
+            },
+            "benchmark_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Tại màn hình chính, người dùng chọn tab “Chat”."
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Người dùng chọn vào tab “Chat”.\n2. Người  dùng  nhập  nội  dung  cần  hỏi,  chọn  tài\nliệu cần tra cứu nếu chưa có, sau đó ấn nút gửi.\n3. Hệ thống đọc nội dung từ tài liệu, và chia thành\ncác chunk, sau đó tải lên vector database.\n4. Hệ thống tìm các chunk liên quan đến câu hỏi,\nsau đó gửi các chunk này kèm nội dung câu hỏi\nđến Gemini.\n5. Hệ thống nhận câu trả lời từ Gemini, sau đó\nhiển thị câu trả lời nhận được lên màn hình."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Người dùng chọn vào tab “Chat”.\n2. Người  dùng  nhập  nội  dung  cần  hỏi,  chọn  tài\nliệu cần tra cứu nếu chưa có, sau đó ấn nút gửi.\n3. Hệ thống đọc nội dung từ tài liệu, và chia thành\ncác chunk, sau đó tải lên vector database.\n4. Hệ thống tìm các chunk liên quan đến câu hỏi,\nsau đó gửi các chunk này kèm nội dung câu hỏi\nđến Gemini.\n5. Hệ thống nhận câu trả lời từ Gemini, sau đó\nhiển thị câu trả lời nhận được lên màn hình."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. Tài  liệu  thuộc  định  dạng  không  hợp  lệ  hoặc\nvượt ngưỡng giới hạn dung lượng.\n2. Người dùng nhập truy vấn khác ngôn ngữ trong\ntài liệu hoặc không liên quan đến nội dung tài\nliệu."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. Tài  liệu  thuộc  định  dạng  không  hợp  lệ  hoặc\nvượt ngưỡng giới hạn dung lượng.\n2. Người dùng nhập truy vấn khác ngôn ngữ trong\ntài liệu hoặc không liên quan đến nội dung tài\nliệu."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Hậu điều kiện",
+              "1": "Người dùng nhận được câu trả lời phù hợp."
+            },
+            "benchmark_row": {
+              "0": "Hậu điều kiện",
+              "1": "Người dùng nhận được câu trả lời phù hợp."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_7_page7.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 7,
+        "total_rows": 7,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tên Use Case",
+              "1": "Tuỳ chỉnh, chỉnh sửa thông tin tài khoản"
+            },
+            "benchmark_row": {
+              "0": "Tên Use Case",
+              "1": "Tuỳ chỉnh, chỉnh sửa thông tin tài khoản"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Tại màn hình chính, người dùng chọn tab có hình\navatar, nếu không có avatar mặc định sẽ là logo\ncủa ứng dụng."
+            },
+            "benchmark_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Tại màn hình chính, người dùng chọn tab có hình\navatar, nếu không có avatar mặc định sẽ là logo\ncủa ứng dụng."
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Tại  màn  hình  chính,  người  dùng  chọn  tab  có\nhình avatar, nếu không có avatar mặc định sẽ\nlà logo của ứng dụng.\n2. Tại màn hình “Profile”, người dùng ấn vào nút\ncó biểu tượng bánh răng ở góc phải trên.\n3. Người dùng điền, chỉnh sửa các thông tin.\n4. Người  dùng  ấn  “Save”  để  lưu  thông  tin  tài\nkhoản.\n5. Nếu avatar được thay đổi, hệ thống sẽ gửi file\nảnh  đến  server  lưu  trữ  ảnh,  sau  đó  nhận  lại\nđường dẫn tới ảnh đó, thêm đường dẫn này vào\nthông tin sẽ được cập nhật.\n6. Hệ thống kiểm tra thông tin.\n7. Hệ thống gửi thông tin tài khoản đến Firebase\nAuth và Firebase Firestore để cập nhật, sau đó\nhiển thị dữ liệu mới lên trên giao diện"
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Tại  màn  hình  chính,  người  dùng  chọn  tab  có\nhình avatar, nếu không có avatar mặc định sẽ\nlà logo của ứng dụng.\n2. Tại màn hình “Profile”, người dùng ấn vào nút\ncó biểu tượng bánh răng ở góc phải trên.\n3. Người dùng điền, chỉnh sửa các thông tin.\n4. Người  dùng  ấn  “Save”  để  lưu  thông  tin  tài\nkhoản.\n5. Nếu avatar được thay đổi, hệ thống sẽ gửi file\nảnh  đến  server  lưu  trữ  ảnh,  sau  đó  nhận  lại\nđường dẫn tới ảnh đó, thêm đường dẫn này vào\nthông tin sẽ được cập nhật.\n6. Hệ thống kiểm tra thông tin.\n7. Hệ thống gửi thông tin tài khoản đến Firebase\nAuth và Firebase Firestore để cập nhật, sau đó\nhiển thị dữ liệu mới lên trên giao diện"
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. Các  thông  tin  người  dùng  nhập  không  đúng\nđịnh dạng cho phép.\n2. Username được chọn đã tồn tại.\n3. File ảnh không đúng định dạng cho phép, vượt\nquá ngưỡng dung lượng hoặc kích thước."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "1. Các  thông  tin  người  dùng  nhập  không  đúng\nđịnh dạng cho phép.\n2. Username được chọn đã tồn tại.\n3. File ảnh không đúng định dạng cho phép, vượt\nquá ngưỡng dung lượng hoặc kích thước."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Hậu điều kiện",
+              "1": "Thông  tin  người  dùng  được  lưu  thành  công  vào\ntrong  cơ  sở  dữ  liệu,  và  được  hiển  thị  cho  người\ndùng thấy."
+            },
+            "benchmark_row": {
+              "0": "Hậu điều kiện",
+              "1": "Thông  tin  người  dùng  được  lưu  thành  công  vào\ntrong  cơ  sở  dữ  liệu,  và  được  hiển  thị  cho  người\ndùng thấy."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "table_8_page8.json": {
+    "match_type": "exact",
+    "similarity_score": 1.0,
+    "structure_match": true,
+    "content_match": true,
+    "details": {
+      "structure": {
+        "score": 1.0,
+        "details": {
+          "table_id_match": true,
+          "description_match": true,
+          "pages_match": true,
+          "rows_match": true,
+          "columns_match": true,
+          "data_length_match": true
+        }
+      },
+      "content": {
+        "score": 1.0,
+        "matched_rows": 7,
+        "total_rows": 7,
+        "details": [
+          {
+            "row_index": 0,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tên Use Case",
+              "1": "Phân loại, tìm kiếm và sắp xếp tài liệu"
+            },
+            "benchmark_row": {
+              "0": "Tên Use Case",
+              "1": "Phân loại, tìm kiếm và sắp xếp tài liệu"
+            }
+          },
+          {
+            "row_index": 1,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Tại  màn  hình \nchính,  người  dùng \nchọn \ntab\n“Materials”"
+            },
+            "benchmark_row": {
+              "0": "Sự kiện kích hoạt",
+              "1": "Tại  màn  hình \nchính,  người  dùng \nchọn \ntab\n“Materials”"
+            }
+          },
+          {
+            "row_index": 2,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            },
+            "benchmark_row": {
+              "0": "Tiền điều kiện",
+              "1": "Người dùng đã đăng nhập vào hệ thống."
+            }
+          },
+          {
+            "row_index": 3,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Tại  màn  hình  chính,  người  dùng  chọn  tab\n“Materials”.\n2. Tại màn hình “Materials”, người dùng nhập tên\ntài liệu cần tìm kiếm.\n3. Người dùng có thể kết hợp với bộ lọc theo định\ndạng  tài  liệu,  sắp  xếp  theo  dung  lượng,  ngày\ntải lên của tài liệu bằng cách nhấn vào nút có\nbiểu tưởng cái phễu ở góc phải trên.\n4. Hệ thống tìm kiếm và lọc tài liệu theo các giá\ntrị mà người dùng đã nhập.\n5. Hệ  thống  trả  về  danh  sách  các  tài  liệu  thỏa\nmãn, hiển thị ra giao diện.\n6. Nếu không có tài liệu nào thỏa mãn, hệ thống\nsẽ hiển thị thống báo tương ứng."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện chính",
+              "1": "1. Tại  màn  hình  chính,  người  dùng  chọn  tab\n“Materials”.\n2. Tại màn hình “Materials”, người dùng nhập tên\ntài liệu cần tìm kiếm.\n3. Người dùng có thể kết hợp với bộ lọc theo định\ndạng  tài  liệu,  sắp  xếp  theo  dung  lượng,  ngày\ntải lên của tài liệu bằng cách nhấn vào nút có\nbiểu tưởng cái phễu ở góc phải trên.\n4. Hệ thống tìm kiếm và lọc tài liệu theo các giá\ntrị mà người dùng đã nhập.\n5. Hệ  thống  trả  về  danh  sách  các  tài  liệu  thỏa\nmãn, hiển thị ra giao diện.\n6. Nếu không có tài liệu nào thỏa mãn, hệ thống\nsẽ hiển thị thống báo tương ứng."
+            }
+          },
+          {
+            "row_index": 4,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện thay thế",
+              "1": "Không có."
+            }
+          },
+          {
+            "row_index": 5,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "Không có."
+            },
+            "benchmark_row": {
+              "0": "Luồng sự kiện ngoại lệ",
+              "1": "Không có."
+            }
+          },
+          {
+            "row_index": 6,
+            "match_score": 1.0,
+            "cell_matches": 2,
+            "total_cells": 2,
+            "act_row": {
+              "0": "Hậu điều kiện",
+              "1": "Hiển  thị  tài  liệu  thỏa  mãn  bộ  lọc  ra  giao  diện\nngười dùng, hiển thị đúng thông báo với trường\nhợp không có tài liệu nào thỏa mãn."
+            },
+            "benchmark_row": {
+              "0": "Hậu điều kiện",
+              "1": "Hiển  thị  tài  liệu  thỏa  mãn  bộ  lọc  ra  giao  diện\nngười dùng, hiển thị đúng thông báo với trường\nhợp không có tài liệu nào thỏa mãn."
+            }
+          }
+        ]
+      },
+      "overall_score": 1.0
+    }
+  },
+  "summary": {
+    "total_files_evaluated": 8,
+    "exact_matches": 8,
+    "fuzzy_matches": 0,
+    "partial_matches": 0,
+    "no_matches": 0,
+    "match_percentage": 100.0,
+    "exact_match_percentage": 100.0,
+    "average_similarity": 1.0
+  }
+}

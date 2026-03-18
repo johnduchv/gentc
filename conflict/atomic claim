@@ -1,0 +1,116 @@
+1
+"Trong bối cảnh nhịp sống hiện đại, các cặp đôi thường mong muốn duy trì sự kết nối bền chặt và có những trải nghiệm gắn kết hơn trong quá trình yêu nhau. Tuy nhiên, việc quản lý các kỷ niệm chung, kế hoạch hẹn hò, theo dõi những mốc quan trọng hoặc đơn giảnchỉlàduytrìsựgiaotiếpthânmậtlạithườnggặpnhiềukhókhănkhithiếumộtnền tảngtổnghợpvàchuyênbiệt.Nhiềucặpđôihiệnđangsửdụngrờirạccácứngdụngnhư ghichú,albumảnh,lịchhẹnhoặcmạngxãhộiđểchiasẻkhoảnhkhắc,dẫnđếnphântán thông tin, khó lưu trữ lâu dài và thiếu tính riêng tư."
+
+1. Trong bối cảnh nhịp sống hiện đại, các cặp đôi thường mong muốn duy trì sự kết nối bền chặt và có những trải nghiệm gắn kết hơn trong quá trình yêu nhau.
+2. Tuy nhiên, việc quản lý các kỷ niệm chung, kế hoạch hẹn hò, theo dõi những mốc quan trọng hoặc đơn giản chỉ là duy trì sự giao tiếp thâm mật lại thường gặp nhiều khó khăn khi thiếu một nền tảng tổng hợp và chuyên biệt.
+3. Hiện nay, nhiều cặp đôi đang sử dụng các ứng dụng như ghi chú, album ảnh, lịch hẹn hò hoặc mạng xã hội để chia sẻ khoảnh khắc, dẫn đến phân tán thông tin, khó lưu trữ lâu dài và thiếu tính riêng tư.
+
+2
+
+Chính vì vậy, bài toán đặt ra là xây dựng một ứng dụng di động hỗ trợ các cặp đôi yêu nhau, giúp tập trung hóa và số hóa toàn bộ các hoạt động gắn kết giữa hai người: từ theo dõi số ngày yêu, lưu trữ ảnh kỷ niệm, trò chuyện riêng tư, cùng lập kế hoạch, cho đến các tiện ích mở rộng như trò chơi hai người, chatbot hỗ trợ cảm xúc, gợi ý quà tặng và địa điểm đi chơi. Ứng dụng được kỳ vọng không chỉ mang lại sự thuận tiện, mà còn tăng cường tính kết nối cảm xúc, tạo ra trải nghiệm nhẹ nhàng, thân mật và an toàn cho các cặp đôi.
+
+
+1. Bài toán đặt ra là xây dựng một ứng dụng di động hỗ trợ các cặp đôi yêu nhau.
+2. Ứng dụng này giúp tập trung hóa và số hóa toàn bộ các hoạt động gắn kết giữa hai người.
+3. Các hoạt động bao gồm theo dõi số ngày yêu.
+4. Ứng dụng cho phép lưu trữ ảnh kỷ niệm.
+5. Ứng dụng cung cấp chức năng trò chuyện riêng tư.
+6. Hai người có thể cùng lập kế hoạch trong ứng dụng.
+7. Ứng dụng có các tiện ích mở rộng như trò chơi hai người.
+8. Ứng dụng tích hợp chatbot hỗ trợ cảm xúc.
+9. Ứng dụng có chức năng gợi ý quà tặng.
+10. Ứng dụng cũng gợi ý địa điểm đi chơi.
+11. Ứng dụng được kỳ vọng mang lại sự thuận tiện.
+12. Ứng dụng sẽ tăng cường tính kết nối cảm xúc.
+13. Ứng dụng tạo ra trải nghiệm nhẹ nhàng.
+14. Trải nghiệm của ứng dụng là thân mật.
+15. Trải nghiệm của ứng dụng là an toàn cho các cặp đôi.
+
+3
+
+1. Hệ thống được xây dựng dành riêng cho các cặp đôi yêu nhau.
+2. Các cặp đôi yêu nhau là những người mong muốn lưu giữ kỷ niệm.
+3. Các cặp đôi yêu nhau mong muốn duy trì sự kết nốicảm xúc và đồng hành cùng nhau trong các hoạt động hàng ngày.
+4. Đây là nhóm người dùng chính và duy nhất mà hệ thống hướng đến.
+5. Mỗi cá nhân trong cặp đôi sau khi cài đặt ứng dụng có thể tạo tài khoản.
+6. Mỗi cá nhân có thể kết nối với đối phương thông qua mã ghép đôi mà hệ thống cung cấp.
+
+4
+1. Khách hàng yêu cầu ứng dụng cần giúp họ lưu giữ các kỷ niệm.
+2. Ứng dụng cần thông báo các mốc thời gian đáng nhớ.
+3. Ứng dụng cần có những tiện ích giải trí.
+4. Tiện ích giải trí giúp hai người kết nối với nhau hơn.
+5. Khách hàng cần ứng dụng hỗ trợ xử lý khúc mắc khi có mâu thuẫn xảy ra.
+6. Ứng dụng cần quản lý các lịch hẹn hò của họ.
+
+5
+1. Sau quá trình trao đổi giữa các thành viên trong nhóm, chúng em đã thống nhất.
+2. Chúng em sẽ phát triển với các chức năng dưới đây.
+3. Các chức năng này nhằm đáp ứng tối đa các yêu cầu của khách hàng.
+4. Các chức năng này cũng nhằm cung cấp một công cụ tốt nhất để hỗ trợ cho mối quan hệ của họ.
+
+6
+1. Quá trình khảo sát, phỏng vấn và phân tích yêu cầu từ phía khách hàng đã được thực hiện.
+2. Nhóm đã xác định được các chức năng cốt lõi mà ứng dụng CoupleApp cần triển khai.
+3. Các yêu cầu chức năng được mô tả chi tiết.
+4. Mục đích của việc mô tả chi tiết các yêu cầu chức năng là để đảm bảo ứng dụng vận hành hiệu quả.
+5. Các yêu cầu chức năng được thiết kế để đáp ứng đúng nhu cầu thực tế.
+6. Các yêu cầu chức năng được thiết kế để mang lại trải nghiệm tốt nhất cho người dùng.
+
+7
+1. Đăng ký tài khoản là bước đầu tiên và bắt buộc đối với người dùng mới khi truy cập vào CoupleApp.
+2. Ứng dụng cho phép người dùng tạo tài khoản bằng số điện thoại và mật khẩu.
+3. Trong quá trình đăng ký, người dùng cần cung cấp đầy đủ các thông tin cá nhân cơ bản.
+4. Thông tin cá nhân cơ bản bao gồm: Họ và Tên.
+5. Thông tin cá nhân cơ bản bao gồm: Ngày sinh.
+6. Thông tin cá nhân cơ bản bao gồm: Số điện thoại hợp lệ.
+7. Thông tin cá nhân cơ bản bao gồm: Mật khẩu đủ mạnh theo yêu cầu hệ thống.
+
+8
+1. Khi người dùng gửi yêu cầu đăng ký, ứng dụng sẽ kiểm tra số điện thoại có tồn tại trong hệ thống hay chưa.
+2. Nếu số điện thoại đã được sử dụng trước đó, hệ thống sẽ hiển thị thông báo lỗi và yêu cầu người dùng nhập lại.
+3. Trong trường hợp thông tin hợp lệ, hệ thống sẽ tạo mới tài khoản.
+4. Hệ thống sẽ lưu dữ liệu người dùng vào Firebase Authentication và Firestore.
+
+9
+1. Việc xử lý đăng ký bằng Firebase giúp đảm bảo tính bảo mật.
+2. Việc xử lý đăng ký bằng Firebase giúp đảm bảo độ tin cậy cao.
+3. Việc xử lý đăng ký bằng Firebase giúp đảm bảo khả năng đồng bộ dữ liệu trên nhiều thiết bị.
+4. Sau khi đăng ký thành công, người dùng có thể tiến hành đăng nhập.
+5. Sau khi đăng ký thành công, người dùng có thể sử dụng các chức năng của ứng dụng.
+
+10 Chức năng đăng nhập
+
+1. Sau khi người dùng đã có tài khoản, họ sẽ tiến hành đăng nhập tại màn hình Welcome.
+2. CoupleApp hỗ trợ 2 phương thức đăng nhập.
+3. Phương thức 1: Đăng nhập bằng số điện thoại + mật khẩu.
+4. Người dùng nhập số điện thoại đã đăng ký cùng mật khẩu tương ứng.
+5. Hệ thống tiến hành kiểm tra thông tin hợp lệ bằng Firebase Authentication.
+6. Nếu thông tin không đúng, ví dụ số điện thoại chưa được đăng ký hoặc mật khẩu không chính xác, ứng dụng sẽ hiển thị thông báo lỗi để người dùng nhập lại.
+7. Phương thức này đảm bảo sự quen thuộc và dễ sử dụng đối với đa số người dùng Việt Nam vốn đã quen với việc đăng ký ứng dụng bằng số điện thoại.
+8. Phương thức 2: Đăng nhập bằng tài khoản Google (Gmail).
+9. Bên cạnh hình thức đăng nhập truyền thống, người dùng có thể đăng nhập nhanh chỉ với một lần chọn tài khoản Gmail đã đăng nhập trên thiết bị.
+10. Firebase sẽ tự động xác thực và liên kết tài khoản này với hồ sơ người dùng trong hệ thống.
+11. Phương thức này mang lại sự tiện lợi, giảm thao tác nhập liệu và tăng độ an toàn khi tránh phải ghi nhớ mật khẩu.
+12. Cả hai phương thức đều đảm bảo tính bảo mật và hỗ trợ duy trì phiên đăng nhập để người dùng không phải đăng nhập lại mỗi khi mở ứng dụng.
+
+11 Chức năng ghép đôi
+1. Ghép đôi là chức năng quan trọng nhất của ứng dụng.
+2. Ghép đôi xác định mối liên kết giữa hai tài khoản.
+3. Ghép đôi kích hoạt những tính năng dành riêng cho các cặp đôi.
+4. Sau khi đăng nhập lần đầu, mỗi người dùng sẽ được cấp một mã ghép đôi duy nhất.
+5. Người dùng cần nhập mã ghép đôi của đối phương để hoàn tất quá trình kết nối.
+6. Khi hai mã trùng khớp và xác nhận thành công, hệ thống sẽ liên kết hai tài khoản lại với nhau trong cơ sở dữ liệu Firebase.
+7. Kể từ thời điểm đó, cặp đôi có thể sử dụng đầy đủ các tính năng như: nhắn tin, lưu ảnh chung, đếm ngày yêu, xem lịch hẹn hò và chơi game hai người.
+8. Quy trình này giúp đảm bảo chỉ những người thực sự mong muốn kết nối mới trở thành cặp đôi trong hệ thống.
+9. Quy trình này giúp bảo vệ quyền riêng tư của mỗi người dùng.
+
+12 Game hai Người
+
+1. Chatbot AI hỗ trợ trong ứng dụng CoupleApp hoạt động như một trợ lý ảo.
+2. Các cặp đôi có thể lập kế hoạch và tổ chức các hoạt động hẹn hò một cách dễ dàng và thuận tiện hơn.
+3. Chatbot được tích hợp trong hệ thống sử dụng công nghệ xử lý ngôn ngữ tự nhiên.
+4. Người dùng có thể giao tiếp bằng cách nhập tin nhắn hoặc lựa chọn các gợi ý có sẵn.
+5. Chatbot không đảm nhiệm vai trò tư vấn cảm xúc hay xử lý mâu thuẫn.
+6. Chatbot đóng vai trò tập trung vào hỗ trợ lập kế hoạch hẹn hò.
+7. Ba nhóm chức năng chính của chatbot bao gồm: gợi ý địa điểm đi chơi, hỗ trợ quản lý lịch trình và đề xuất quà tặng phù hợp.

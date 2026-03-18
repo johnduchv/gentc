@@ -1,0 +1,57 @@
+{
+  "table_id": 4,
+  "description": "single",
+  "caption": "3.4.4 Tạo, chỉnh sửa, xóa và phân loại công việc",
+  "caption_bbox": {
+    "page": 4,
+    "x0": 108.02,
+    "x1": 380.70376000000005,
+    "top": 267.92264,
+    "bottom": 281.96263999999996
+  },
+  "pages": {
+    "first": 4,
+    "last": 4,
+    "range": "4"
+  },
+  "rows": 9,
+  "columns": 2,
+  "data": [
+    {
+      "0": "ctor",
+      "1": "Users hoặc admin"
+    },
+    {
+      "0": "Use Case Name",
+      "1": "Tạo, chỉnh sửa, xóa và phân loại công việc"
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng chọn tính năng “Create task” từ giao diện"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng đã đăng nhập vào hệ thống."
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng chọn vào phần “Creat Task”, sau đó tạo task  \n2. Người dùng nhập loại công việc, thời gian và mức độ mung \nmuốn dự định làm  \n3. Người dùng nhấn nút save \n4. Hệ thống ghi nhận thông tin chi tiết"
+    },
+    {
+      "0": "Alternative \nPaths",
+      "1": "Không."
+    },
+    {
+      "0": "Postcondition",
+      "1": "Người dùng tạo lịch trình thành công"
+    },
+    {
+      "0": "",
+      "1": "Exception Paths  Người dùng chọn mốc thời gian trùng với một sự kiện khác, hệ \nthống sẽ hiện ra thông báo."
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}

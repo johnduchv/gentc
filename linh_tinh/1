@@ -1,0 +1,27 @@
+   {
+      "S_id": "S_003",
+      "s_id": "S_007",
+      "Steps": [
+         "Người dùng nhấn chọn “Register” trên thanh điều hướng trên app",
+         "Hệ thống điều hướng đến giao diện đăng ký",
+         "Người dùng nhập thông tin trùng với thông tin người dùng đã tồn tại và nhấn nút đăng ký",
+         "Hệ thống kiểm tra và phát hiện thông tin trùng lặp"
+      ],
+      "Title": "Thông tin đăng ký trùng với người dùng hiện có",
+      "UC_id": "3.4.2 Đăng ký",
+      "Precondition": "Người dùng chưa đăng nhập vào hệ thống. Chức năng đăng ký là khả dụng",
+      "caption_bbox": {
+         "x0": 108.02,
+         "x1": 186.70591999999996,
+         "top": 209.6926400000001,
+         "page": 2,
+         "bottom": 223.7326400000001
+      },
+      "Expected Result": "Hệ thống hiển thị thông báo thông tin đăng ký trùng với người dùng hiện có"
+   }
+
+ý tưởng:
+- ta sẽ lấy text + toạ độ
+- sau đó gửi cho deepseek --> chuyển thành neo4j
+- sau đó request xem cái nào xung đột: mình có thể fake xung đột :))
+- sau đó hiển thị trên màn hình

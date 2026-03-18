@@ -122,21 +122,31 @@ def _paragraph_after(lines, idx, med_font):
         if ln.font_size <= med_font + 0.8:
             total_chars += len(t)
             valid_lines += 1
-    return (valid_lines >= 1 and total_chars >= 60)
+    return valid_lines >= 1 and total_chars >= 60
+
 
 def _indent_ref(lines):
     xs = sorted(ln.bbox[0] for ln in lines if isinstance(ln.bbox[0], (int, float)))
     if not xs:
         return 0.0
     import statistics as _st
+
     # 10th percentile as reference left margin
     k = max(0, int(0.1 * len(xs)) - 1)
     return xs[k]
 
-_chuong_re = re.compile(r"^(?:chương|chuong|chapter)\s*\d+\s*[:.\-–—/]?\s*", re.IGNORECASE)
-_muc_re = re.compile(r"^(?:mục|muc|section)\s*\d+(?:\.\d+)*\s*[:.\-–—/]?\s*", re.IGNORECASE)
+
+_chuong_re = re.compile(
+    r"^(?:chương|chuong|chapter)\s*\d+\s*[:.\-–—/]?\s*", re.IGNORECASE
+)
+_muc_re = re.compile(
+    r"^(?:mục|muc|section)\s*\d+(?:\.\d+)*\s*[:.\-–—/]?\s*", re.IGNORECASE
+)
+
+
 def _strip_structural_prefix(s: str) -> str:
-    if not s: return s
+    if not s:
+        return s
     ss = normalize_unicode(s or "")
     ss = normalize_dots(ss)
     ss = _chuong_re.sub("", ss)
@@ -621,7 +631,6 @@ def build_joined_candidates(doc: fitz.Document, conf: _JOIN_CONF):
     return out
 
 
-
 # --------------------- Matching logic ---------------------
 
 
@@ -930,4 +939,3 @@ if __name__ == "__main__":
         print(f"Wrote {len(results)} headings -> {args.out}")
     else:
         print(json.dumps(results, ensure_ascii=False, indent=2))
-

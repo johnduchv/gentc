@@ -1,0 +1,569 @@
+[
+  {
+    "level": 1,
+    "numbering": "1",
+    "title": "Giới thiệu",
+    "title_raw": "1. Giới thiệu",
+    "page_start": 3,
+    "bbox": [
+      113.41999816894531,
+      57.50434494018555,
+      224.5399932861328,
+      79.68862915039062
+    ],
+    "y_boundary_start": 79.68862915039062,
+    "page_end": 3,
+    "y_boundary_end": 392.338623046875,
+    "toc_ref": {
+      "page_hint": 3,
+      "toc_text": "1. Giới thiệu ... 3"
+    },
+    "match_score": 1.0,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 20.04,
+      "is_bold": true
+    },
+    "section_id": "sec-1-0"
+  },
+  {
+    "level": 1,
+    "numbering": "2",
+    "title": "Hệ thống Quy chuẩn Thiết kế",
+    "title_raw": "2. Hệ thống Quy chuẩn Thiết kế",
+    "page_start": 3,
+    "bbox": [
+      113.41999816894531,
+      370.1543273925781,
+      391.0,
+      392.338623046875
+    ],
+    "y_boundary_start": 392.338623046875,
+    "page_end": 5,
+    "y_boundary_end": 343.6186218261719,
+    "toc_ref": {
+      "page_hint": 3,
+      "toc_text": "2. Hệ thống Quy chuẩn Thiết kế ... 3"
+    },
+    "match_score": 1.0,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 20.04,
+      "is_bold": true
+    },
+    "section_id": "sec-2-1"
+  },
+  {
+    "level": 2,
+    "numbering": "2.1",
+    "title": "Hệ thống Màu sắc",
+    "title_raw": "2.1. Hệ thống Màu sắc",
+    "page_start": 3,
+    "bbox": [
+      113.41999816894531,
+      472.1203308105469,
+      249.9199981689453,
+      487.6626281738281
+    ],
+    "y_boundary_start": 487.6626281738281,
+    "page_end": 5,
+    "y_boundary_end": 343.6186218261719,
+    "toc_ref": {
+      "page_hint": 3,
+      "toc_text": "2.1. Hệ thống Màu sắc ... 3"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-2.1-2"
+  },
+  {
+    "level": 1,
+    "numbering": "3",
+    "title": "Đặc tả chi tiết các trang",
+    "title_raw": "3. Đặc tả chi tiết các trang",
+    "page_start": 5,
+    "bbox": [
+      113.41999816894531,
+      321.434326171875,
+      341.20001220703125,
+      343.6186218261719
+    ],
+    "y_boundary_start": 343.6186218261719,
+    "page_end": 17,
+    "y_boundary_end": 181.58859252929688,
+    "toc_ref": {
+      "page_hint": 5,
+      "toc_text": "3. Đặc tả chi tiết các trang ... 5"
+    },
+    "match_score": 1.0,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 20.04,
+      "is_bold": true
+    },
+    "section_id": "sec-3-3"
+  },
+  {
+    "level": 2,
+    "numbering": "3.1",
+    "title": "Trang đăng nhập",
+    "title_raw": "3.1. Trang đăng nhập",
+    "page_start": 5,
+    "bbox": [
+      113.41999816894531,
+      358.9403381347656,
+      244.39999389648438,
+      374.4826354980469
+    ],
+    "y_boundary_start": 374.4826354980469,
+    "page_end": 6,
+    "y_boundary_end": 247.0126190185547,
+    "toc_ref": {
+      "page_hint": 5,
+      "toc_text": "3.1. Trang đăng nhập ... 5"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-3.1-4"
+  },
+  {
+    "level": 2,
+    "numbering": "3.2",
+    "title": "Header và Menu Tài khoản",
+    "title_raw": "3.2. Header và Menu Tài khoản",
+    "page_start": 6,
+    "bbox": [
+      113.41999816894531,
+      231.4703369140625,
+      305.8399963378906,
+      247.0126190185547
+    ],
+    "y_boundary_start": 247.0126190185547,
+    "page_end": 7,
+    "y_boundary_end": 330.3226318359375,
+    "toc_ref": {
+      "page_hint": 6,
+      "toc_text": "3.2. Header và Menu Tài khoản ... 6"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-3.2-5"
+  },
+  {
+    "level": 2,
+    "numbering": "3.3",
+    "title": "Trang chủ",
+    "title_raw": "3.3. Trang chủ",
+    "page_start": 7,
+    "bbox": [
+      113.41999816894531,
+      314.78033447265625,
+      202.75999450683594,
+      330.3226318359375
+    ],
+    "y_boundary_start": 330.3226318359375,
+    "page_end": 10,
+    "y_boundary_end": 72.87260437011719,
+    "toc_ref": {
+      "page_hint": 7,
+      "toc_text": "3.3. Trang chủ ... 7"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-3.3-6"
+  },
+  {
+    "level": 2,
+    "numbering": "3.4",
+    "title": "Trang Bài Nộp",
+    "title_raw": "3.4. Trang Bài Nộp",
+    "page_start": 10,
+    "bbox": [
+      113.41999816894531,
+      57.330326080322266,
+      229.63999938964844,
+      72.87260437011719
+    ],
+    "y_boundary_start": 72.87260437011719,
+    "page_end": 12,
+    "y_boundary_end": 667.212646484375,
+    "toc_ref": {
+      "page_hint": 10,
+      "toc_text": "3.4. Trang Bài Nộp ... 10"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-3.4-7"
+  },
+  {
+    "level": 2,
+    "numbering": "3.5",
+    "title": "Trang Xếp Hạng",
+    "title_raw": "3.5. Trang Xếp Hạng",
+    "page_start": 12,
+    "bbox": [
+      113.41999816894531,
+      651.6703491210938,
+      241.27999877929688,
+      667.212646484375
+    ],
+    "y_boundary_start": 667.212646484375,
+    "page_end": 16,
+    "y_boundary_end": 197.57261657714844,
+    "toc_ref": {
+      "page_hint": 12,
+      "toc_text": "3.5. Trang Xếp Hạng ... 12"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-3.5-8"
+  },
+  {
+    "level": 2,
+    "numbering": "3.6",
+    "title": "Điều hướng",
+    "title_raw": "3.6. Điều hướng",
+    "page_start": 16,
+    "bbox": [
+      113.41999816894531,
+      182.03033447265625,
+      211.63999938964844,
+      197.57261657714844
+    ],
+    "y_boundary_start": 197.57261657714844,
+    "page_end": 17,
+    "y_boundary_end": 181.58859252929688,
+    "toc_ref": {
+      "page_hint": 16,
+      "toc_text": "3.6. Điều hướng ... 16"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-3.6-9"
+  },
+  {
+    "level": 1,
+    "numbering": "4",
+    "title": "Quy tắc Trải nghiệm và Trạng thái Tương tác",
+    "title_raw": "4. Quy tắc Trải nghiệm và Trạng thái Tương tác",
+    "page_start": 17,
+    "bbox": [
+      113.41999816894531,
+      159.40431213378906,
+      527.7100219726562,
+      181.58859252929688
+    ],
+    "y_boundary_start": 181.58859252929688,
+    "page_end": 18,
+    "y_boundary_end": 542.9586181640625,
+    "toc_ref": {
+      "page_hint": 17,
+      "toc_text": "4. Quy tắc Trải nghiệm và Trạng thái Tương tác ... 17"
+    },
+    "match_score": 1.0,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 20.04,
+      "is_bold": true
+    },
+    "section_id": "sec-4-10"
+  },
+  {
+    "level": 2,
+    "numbering": "4.1",
+    "title": "Hiển thị trạng thái hệ thống",
+    "title_raw": "4.1. Hiển thị trạng thái hệ thống",
+    "page_start": 17,
+    "bbox": [
+      113.41999816894531,
+      241.9403076171875,
+      308.3600158691406,
+      257.48260498046875
+    ],
+    "y_boundary_start": 257.48260498046875,
+    "page_end": 17,
+    "y_boundary_end": 524.1426391601562,
+    "toc_ref": {
+      "page_hint": 17,
+      "toc_text": "4.1. Hiển thị trạng thái hệ thống ... 17"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-4.1-11"
+  },
+  {
+    "level": 2,
+    "numbering": "4.2",
+    "title": "Đặc tả trạng thái phần tử tương tác",
+    "title_raw": "4.2. Đặc tả trạng thái phần tử tương tác",
+    "page_start": 17,
+    "bbox": [
+      113.41999816894531,
+      508.600341796875,
+      353.9800109863281,
+      524.1426391601562
+    ],
+    "y_boundary_start": 524.1426391601562,
+    "page_end": 18,
+    "y_boundary_end": 72.87260437011719,
+    "toc_ref": {
+      "page_hint": 17,
+      "toc_text": "4.2. Đặc tả trạng thái phần tử tương tác ... 17"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-4.2-12"
+  },
+  {
+    "level": 2,
+    "numbering": "4.3",
+    "title": "Quy tắc Điều hướng và Phân cấp",
+    "title_raw": "4.3. Quy tắc Điều hướng và Phân cấp",
+    "page_start": 18,
+    "bbox": [
+      113.41999816894531,
+      57.330326080322266,
+      338.8600158691406,
+      72.87260437011719
+    ],
+    "y_boundary_start": 72.87260437011719,
+    "page_end": 18,
+    "y_boundary_end": 211.0126190185547,
+    "toc_ref": {
+      "page_hint": 18,
+      "toc_text": "4.3. Quy tắc Điều hướng và Phân cấp ... 18"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-4.3-13"
+  },
+  {
+    "level": 2,
+    "numbering": "4.4",
+    "title": "Phòng tránh và xử lý lỗi (Error Prevention & Recovery)",
+    "title_raw": "4.4. Phòng tránh và xử lý lỗi (Error Prevention & Recovery)",
+    "page_start": 18,
+    "bbox": [
+      113.41999816894531,
+      195.4703369140625,
+      476.1700134277344,
+      211.0126190185547
+    ],
+    "y_boundary_start": 211.0126190185547,
+    "page_end": 18,
+    "y_boundary_end": 349.0426330566406,
+    "toc_ref": {
+      "page_hint": 18,
+      "toc_text": "4.4. Phòng tránh và xử lý lỗi (Error Prevention & Recovery) ... 18"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-4.4-14"
+  },
+  {
+    "level": 2,
+    "numbering": "4.5",
+    "title": "Quy tắc hiển thị Danh sách và Bảng",
+    "title_raw": "4.5. Quy tắc hiển thị Danh sách và Bảng",
+    "page_start": 18,
+    "bbox": [
+      113.41999816894531,
+      333.5003356933594,
+      355.9000244140625,
+      349.0426330566406
+    ],
+    "y_boundary_start": 349.0426330566406,
+    "page_end": 18,
+    "y_boundary_end": 542.9586181640625,
+    "toc_ref": {
+      "page_hint": 18,
+      "toc_text": "4.5. Quy tắc hiển thị Danh sách và Bảng ... 18"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-4.5-15"
+  },
+  {
+    "level": 1,
+    "numbering": "5",
+    "title": "Tính Đáp ứng và Khả năng Tiếp cận",
+    "title_raw": "5. Tính Đáp ứng và Khả năng Tiếp cận",
+    "page_start": 18,
+    "bbox": [
+      113.41999816894531,
+      520.7743530273438,
+      450.07000732421875,
+      542.9586181640625
+    ],
+    "y_boundary_start": 542.9586181640625,
+    "page_end": 20,
+    "y_boundary_end": 842.0399780273438,
+    "toc_ref": {
+      "page_hint": 18,
+      "toc_text": "5. Tính Đáp ứng và Khả năng Tiếp cận ... 18"
+    },
+    "match_score": 1.0,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 20.04,
+      "is_bold": true
+    },
+    "section_id": "sec-5-16"
+  },
+  {
+    "level": 2,
+    "numbering": "5.1",
+    "title": "Hệ thống Điểm ngắt và Lưới co giãn",
+    "title_raw": "5.1. Hệ thống Điểm ngắt và Lưới co giãn",
+    "page_start": 18,
+    "bbox": [
+      113.41999816894531,
+      624.6703491210938,
+      357.94000244140625,
+      640.212646484375
+    ],
+    "y_boundary_start": 640.212646484375,
+    "page_end": 19,
+    "y_boundary_end": 205.4925994873047,
+    "toc_ref": {
+      "page_hint": 18,
+      "toc_text": "5.1. Hệ thống Điểm ngắt và Lưới co giãn ... 18"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-5.1-17"
+  },
+  {
+    "level": 2,
+    "numbering": "5.2",
+    "title": "Tỷ lệ quy mô và Bố cục Phản hồi",
+    "title_raw": "5.2. Tỷ lệ quy mô và Bố cục Phản hồi",
+    "page_start": 19,
+    "bbox": [
+      113.41999816894531,
+      189.9503173828125,
+      337.1800231933594,
+      205.4925994873047
+    ],
+    "y_boundary_start": 205.4925994873047,
+    "page_end": 19,
+    "y_boundary_end": 460.7826232910156,
+    "toc_ref": {
+      "page_hint": 19,
+      "toc_text": "5.2. Tỷ lệ quy mô và Bố cục Phản hồi ... 19"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-5.2-18"
+  },
+  {
+    "level": 2,
+    "numbering": "5.3",
+    "title": "Khả năng tiếp cận",
+    "title_raw": "5.3. Khả năng tiếp cận",
+    "page_start": 19,
+    "bbox": [
+      113.41999816894531,
+      445.2403259277344,
+      250.75999450683594,
+      460.7826232910156
+    ],
+    "y_boundary_start": 460.7826232910156,
+    "page_end": 19,
+    "y_boundary_end": 716.0526123046875,
+    "toc_ref": {
+      "page_hint": 19,
+      "toc_text": "5.3. Khả năng tiếp cận ... 19"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-5.3-19"
+  },
+  {
+    "level": 2,
+    "numbering": "5.4",
+    "title": "Hiệu ứng đồ họa và Khoảng cách đồng bộ",
+    "title_raw": "5.4. Hiệu ứng đồ họa và Khoảng cách đồng bộ",
+    "page_start": 19,
+    "bbox": [
+      113.41999816894531,
+      700.5103149414062,
+      391.05999755859375,
+      716.0526123046875
+    ],
+    "y_boundary_start": 716.0526123046875,
+    "page_end": 20,
+    "y_boundary_end": 842.0399780273438,
+    "toc_ref": {
+      "page_hint": 19,
+      "toc_text": "5.4. Hiệu ứng đồ họa và Khoảng cách đồng bộ ... 19"
+    },
+    "match_score": 0.9704,
+    "match_method": "p+0_A_strict",
+    "style_features": {
+      "font_size": 14.04,
+      "is_bold": true
+    },
+    "section_id": "sec-5.4-20"
+  }
+]

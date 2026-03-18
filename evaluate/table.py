@@ -414,7 +414,7 @@ python evaluate/table.py
 python evaluate/table.py --output results.json
 python evaluate/table.py --act-dir Act/table --benchmark-dir benchmark/table
 
-
+python evaluate/table.py --act-dir "D:\extractv3\Act\docling\table\2" --benchmark-dir "D:\extractv3\benchmark\table\2" --output results2.json      
 python evaluate/table.py --act-dir "D:\extractv3\Act\table\2" --benchmark-dir "D:\extractv3\benchmark\table\2" --output results2.json
 
 python evaluate/table.py --act-dir "D:\extractv3\Act\table\1" --benchmark-dir "D:\extractv3\benchmark\table\1" --output results1.json

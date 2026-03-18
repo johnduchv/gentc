@@ -1,0 +1,589 @@
+https://ielts-thanhloan.com/blog/listening/ielts-listening-cam-13-test-4.html
+
+https://dolacademy.vn/luyen-thi-ielts/cambridge-ielts-13-reading-listening-test-1-2-3-4-questions-answer-key-de-bai-dap-an-giai-thich-chi-tiet-free-pdf-download
+
+https://dolacademy.vn/luyen-thi-ielts/ielts-listening-practice-answer-key-alex's-training
+
+https://ieltssongngu.com/ielts/de-thi-ielts/ielts-cambridge-13/cau-hoi-va-dap-an-cam13-test-4-section-1-alexs-training/
+
+https://zim.vn/cac-phan-cua-mot-bai-nghien-cuu-va-ung-dung-doc-hieu-cho-ielts
+
+================================================================================
+
+1_letuanminh.pdf
+2_nguyenngoctuan.pdf
+3_tungluuquang.pdf
+4_vietlehoang.pdf
+5_thangkieuduc.pdf
+
+
+================================================================================
+
+python heading_txt.py "D:\extractv3\input\1_letuanminh.pdf"
+python heading_txt.py "D:\extractv3\input\2_nguyenngoctuan.pdf"
+python heading_txt.py "D:\extractv3\input\3_tungluuquang.pdf"
+python heading_txt.py "D:\extractv3\input\4_vietlehoang.pdf"
+python heading_txt.py "D:\extractv3\input\5_thangkieuduc.pdf"
+
+================================================================================
+
+python heading_txt_1.py "D:\extractv3\input\1_letuanminh.pdf"
+python heading_txt_1.py "D:\extractv3\input\2_nguyenngoctuan.pdf"
+python heading_txt_1.py "D:\extractv3\input\3_tungluuquang.pdf"
+python heading_txt_1.py "D:\extractv3\input\4_vietlehoang.pdf"
+python heading_txt_1.py "D:\extractv3\input\5_thangkieuduc.pdf"
+
+================================================================================
+
+
+python heading_txt.py "D:\extractv3\input\thangkieuduc.pdf"
+D:\extractv3\input\letuanminh.pdf
+D:\extractv3\input\nguyenngoctuan.pdf
+
+
+python heading_json_1.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json" --debug
+python heading_json_1.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json"
+
+================================================================================
+
+python heading_json.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1.json"
+python heading_json.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json"
+python heading_json.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3.1.json"
+python heading_json.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4.json"
+python heading_json.py --pdf "D:\extractv3\input\5_thangkieuduc.pdf" --toc "D:\extractv3\Act\toc\5.txt" --out "D:\extractv3\heading_json\5.json"
+
+================================================================================
+
+
+
+python heading_json_6.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1_6.json"
+python heading_json_6.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2_6.json"
+python heading_json_6.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3_6.json"
+python heading_json_6.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_6.json"
+python heading_json_6.py --pdf "D:\extractv3\input\5_thangkieuduc.pdf" --toc "D:\extractv3\Act\toc\5.txt" --out "D:\extractv3\heading_json\5_6.json"
+
+
+
+python heading_json_7.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1_7.json"
+python heading_json_7.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2_7.json"
+python heading_json_7.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3_7.json"
+python heading_json_7.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_7.json"
+python heading_json_7.py --pdf "D:\extractv3\input\5_thangkieuduc.pdf" --toc "D:\extractv3\Act\toc\5.txt" --out "D:\extractv3\heading_json\5_7.json"
+
+
+python selected_heading.py --input "D:\extractv3\heading_json\1_7.json" --output "D:\extractv3\selected_heading\selected_heading.json"
+
+
+
+python selected_pdf.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --json "D:\extractv3\heading_json\1_7.json" --out "D:\extractv3\out\1" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+python selected_pdf.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --json "D:\extractv3\heading_json\2_7.json" --out "D:\extractv3\out\2" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+python selected_pdf.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --json "D:\extractv3\heading_json\3_7.json" --out "D:\extractv3\out\3" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+python selected_pdf.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --json "D:\extractv3\heading_json\4_7.json" --out "D:\extractv3\out\4" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+
+
+
+
+
+python pdf-table-merge-textual report.pdf --out output_data
+python pdf-table-merge-textual data/input.pdf --export excel
+python pdf-table-merge-textual doc.pdf --out processed_tables --min-gap-pt 5.5 --header-band 30.0 --no-debug --export json
+
+python UC_table_1.py "D:\extractv3\benchmark\selected_pdf\1-013-3.3 - . Ca sử dụng.pdf" --out "D:\extractv3\UC_table\1_json" --export json
+python UC_table_1.py "D:\extractv3\benchmark\selected_pdf\2-022-3.3.2 - Môtảcasửdụng.pdf" --out "D:\extractv3\UC_table\2_json" --export json
+python UC_table_1.py "D:\extractv3\benchmark\selected_pdf\3-026-3.3 - . Các ca sử dụng chính.pdf" --out "D:\extractv3\UC_table\3_excel" --export excel
+python UC_table_1.py "D:\extractv3\benchmark\selected_pdf\4-022-3.4 - Đặc tả các usecase.pdf" --out "D:\extractv3\UC_table\4_json" --export json
+
+1-013-3.3 - . Ca sử dụng.pdf
+2-022-3.3.2 - Môtảcasửdụng.pdf
+3-026-3.3 - . Các ca sử dụng chính.pdf
+4-022-3.4 - Đặc tả các usecase.pdf
+
+
+
+python heading_json_2.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4.json"
+python heading_json_2.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json"
+
+python heading_json_4.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json"
+python heading_json_4.py --pdf "D:\extractv3\input\5_thangkieuduc.pdf" --toc "D:\extractv3\Act\toc\5.txt" --out "D:\extractv3\heading_json\5.json"
+python heading_json_4.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3.2.json"
+
+python heading_json_5.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json"
+python heading_json_5.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3.1.json"
+python heading_json_5.py --pdf "D:\extractv3\input\5_thangkieuduc.pdf" --toc "D:\extractv3\Act\toc\5.txt" --out "D:\extractv3\heading_json\5.json"
+python heading_json_5.py --pdf "D:\extractv3\input\5_thangkieuduc.pdf" --toc "D:\extractv3\Act\toc\5.txt" --out "D:\extractv3\heading_json\5.json"
+
+
+python heading_json.py --pdf "D:\extractv3\input\tungluuquang.pdf" --toc "D:\extractv3\heading_txt\tungluuquang.txt" --out "D:\extractv3\heading_json\tungluuquang.json"
+
+
+D:\extractv3\input\4_vietlehoang.pdf
+
+python evaluate/toc.py --file-id 3 --output D:/extractv3/evaluate/output/results3.json
+
+python 22.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --headings "D:\extractv3\heading_txt\thangkieuduc.txt"
+
+Trong khi các bên khác sử dụng LLM/DL dùng để extract nội dung nhưng vẫn xảy ra việc lỗi Tiếng Việt như JPedal, lấy thừa thông tin của , đồng thời chưa có khả năng nhận biết được 
+
+
+
+
+
+python heading_json_7.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_8.json"
+
+python selected_pdf.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --json "D:\extractv3\heading_json\4_8.json" --out "D:\extractv3\out\4_8" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+python heading_json_8.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_8.json"
+
+python heading_ne.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_4.json"
+python heading_ne.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2_ne.json"
+
+
+python heading_ne.py --pdf "D:\extractv3\input\2_demo.pdf" --toc "D:\extractv3\Act\toc\2_demo.txt" --out "D:\extractv3\heading_json\2_n4e.json"
+
+
+heading_ne.py
+heading_joined_v3.py
+
+
+python heading_joined_v3_.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_4.json" --boundary-pad 1.0
+python selected_pdf.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --json "D:\extractv3\heading_json\3_10.json" --out "D:\extractv3\out\3" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+
+python heading_json.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1.json"
+python heading_joined_v3_.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json"
+python selected_pdf.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --json "D:\extractv3\heading_json\2.json" --out "D:\extractv3\out\2" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+
+python heading_joined_v3_.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3_10.json"
+
+
+
+python heading_json.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4.json"
+python heading_json.py --pdf "D:\extractv3\input\5_thangkieuduc.pdf" --toc "D:\extractv3\Act\toc\5.txt" --out "D:\extractv3\heading_json\5.json"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+python patch_heading_v3_topbounder.py "D:\extractv3\path\to\heading_joined_v3_.py"
+
+python heading_joined_v3_1.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_4_4.json" --join-max-gap 52 --join-x-tol 16 --join-size-delta 1.5 --join-triplet --boundary-pad 0.5
+
+python heading_joined_v3_2.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_4_4.json"
+
+python heading_joined_v3_1.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_4_4.json"
+python selected_pdf.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --json "D:\extractv3\heading_json\4_4_4.json" --out "D:\extractv3\out\4_4_4" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+python heading_joined_v3.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_4.json"
+python selected_pdf.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --json "D:\extractv3\heading_json\4_4.json" --out "D:\extractv3\out\4he" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+python heading_joined_v3.py --pdf "D:\extractv3\input\2_demo.pdf" --toc "D:\extractv3\Act\toc\2_demo.txt" --out "D:\extractv3\heading_json\2_2.json"
+python selected_pdf.py --pdf "D:\extractv3\input\2_demo.pdf" --json "D:\extractv3\heading_json\2_2.json" --out "D:\extractv3\out\2he" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+
+python heading_joined_v3.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1_1.json"
+
+
+python heading_joined_v3.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1_e.json"
+python heading_joined_v3.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2_e.json"
+python heading_joined_v3.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3_e.json"
+python heading_joined_v3.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_e.json"
+python heading_joined_v3.py --pdf "D:\extractv3\input\5_thangkieuduc.pdf" --toc "D:\extractv3\Act\toc\5.txt" --out "D:\extractv3\heading_json\5_e.json"
+
+
+
+
+python selected_pdf.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --json "D:\extractv3\heading_json\3_e.json" --out "D:\extractv3\out\3_e" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+
+
+
+python selected_pdf.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --json "D:\extractv3\heading_json\3.1.json" --out "D:\extractv3\out\3.1" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+
+{
+    "level": 2,
+    "numbering": "3.1",
+    "title": ". Danh sách các tác nhân",
+    "title_raw": "3.1. Danh sách các tác nhân",
+    "page_start": 14,
+    "bbox": [
+      72.02400207519531,
+      127.19036865234375,
+      235.27999877929688,
+      142.73265075683594
+    ],
+    "y_boundary_start": 142.73265075683594,
+    "page_end": 14,
+    "y_boundary_end": 742.416015625,
+    "page_hint": 14,
+    "match_score": 0.9473684210526315,
+    "match_method": "T",
+    "font_size": 14.039999961853027,
+    "is_bold": true,
+    "section_id": "sec-3.1-13"
+  },
+
+python heading_json_7c_1.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_7c_1.json"
+
+python heading_json_7c_2.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_7c_2.json"
+
+python heading_json_7c_3.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_7c_3.json"
+
+python selected_pdf.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --json "D:\extractv3\heading_json\4_7c_3.json" --out "D:\extractv3\out\4_7c_3" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+
+python selected_pdf.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --json "D:\extractv3\heading_json\4_7c.json" --out "D:\extractv3\out\4_7c" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+
+python heading_json.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4.json" 
+python selected_pdf.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --json "D:\extractv3\heading_json\4.json" --out "D:\extractv3\out\4dm" --legacy_top_origin top --resnap_first --resnap_last --fallback_page_edges --min_gap_pt 0.5
+
+
+
+
+heading_json_7c.py
+
+
+
+
+
+
+
+
+
+
+
+
+Những gì mình vừa thêm/sửa
+
+TOC-suppressor
+
+Mỗi Candidate có cờ is_toc_like (nhận diện dòng mục lục: có dot leaders .../—/–/•/· + số trang ở cuối).
+
+Trong run(), tự phát hiện trang mục lục (toc_pages) nếu trang có ≥5 dòng is_toc_like hoặc chứa “MỤC LỤC”/“TABLE OF CONTENTS”.
+
+Trong chấm điểm score_match(...):
+• Trừ 0.25 nếu dòng is_toc_like hoặc thuộc toc_pages.
+• Trừ thêm điểm theo khoảng cách so với page_hint (−0.02 * số trang, tối đa −0.20).
+
+Fallback quét toàn tài liệu sẽ bỏ qua hẳn các trang thuộc toc_pages.
+
+Pre-pass kiểu “legacy p+0_*” (±1 trang quanh hint)
+
+Chạy trước pass thường: chỉ xét trang hint-1, hint, hint+1, bỏ qua TOC, và yêu cầu có numbering (nếu anchor có numbering).
+
+Nếu điểm ≥ thr−0.03 thì chấp nhận ngay (in [match-legacy] trong --debug).
+
+Sửa lỗi nhỏ
+
+Fix typo truy cập bbox: s["bbox") → s["bbox"].
+
+
+
+
+==============================================================================
+
+
+python heading_joined_v3_.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_4.json" --boundary-pad 1.0
+python selected_pdf.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --json "D:\extractv3\heading_json\4_4.json" --out "D:\extractv3\out\4_he" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+python heading_joined_v3_.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json"
+python selected_pdf.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --json "D:\extractv3\heading_json\2.json" --out "D:\extractv3\out\2" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+
+python heading_joined_v3_.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3_10.json"
+python selected_pdf.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --json "D:\extractv3\heading_json\3_10.json" --out "D:\extractv3\out\3_10" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+python doibuon.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3_10.json"
+
+python funny.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1_10.json"
+
+python sadvl.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1_10.json"
+
+python fml.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1_10.json"
+python selected_pdf.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --json "D:\extractv3\heading_json\1_10.json" --out "D:\extractv3\out\1_10" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+python fml.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_4.json" --boundary-pad 1.0
+python selected_pdf.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --json "D:\extractv3\heading_json\4_4.json" --out "D:\extractv3\out\4_he" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+python fml.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json"
+python selected_pdf.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --json "D:\extractv3\heading_json\2.json" --out "D:\extractv3\out\2" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+python fml.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1_10.json"
+python selected_pdf.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --json "D:\extractv3\heading_json\1_6.json" --out "D:\extractv3\out\1_6" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+python fml.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3_9.json"
+python selected_pdf.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --json "D:\extractv3\heading_json\3_10.json" --out "D:\extractv3\out\3_10" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+python d_test.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3_1.json"
+python selected_pdf.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --json "D:\extractv3\heading_json\3_1.json" --out "D:\extractv3\out\3_1" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+python d_test.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json"
+
+python d_test.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2.json"
+
+
+python selected_pdf.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --json "D:\extractv3\heading_json\2.json" --out "D:\extractv3\out\2_d_test" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+
+=================
+1 -> 3.3. Ca sử dụng
+2 -> 3.3.2 Môtảcasửdụng
+3 -> 3.3. Các ca sử dụng chính 
+4 -> 3.4.Đặc tả các usecase
+4_vietlehoang.pdf
+
+===1===
+python d_test.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1_.json"
+python selected_heading_extractor.py --input "D:\extractv3\heading_json\1_.json" --output "D:\extractv3\out\ketqua1"
+
+
+
+===2===
+
+python heading_finder_merged.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2.txt" --out "D:\extractv3\heading_json\2__.json"
+
+python selected_heading_extractor.py --input "D:\extractv3\heading_json\2__.json" --output "D:\extractv3\out\ketqua2__"
+
+python d_test.py --pdf "D:\extractv3\input\2_nguyenngoctuan.pdf" --toc "D:\extractv3\Act\toc\2_demo.txt" --out "D:\extractv3\heading_json\2__.json"
+
+
+====3===
+python d_test.py --pdf "D:\extractv3\input\3_tungluuquang.pdf" --toc "D:\extractv3\Act\toc\3.txt" --out "D:\extractv3\heading_json\3_.json"
+python selected_heading_extractor.py --input "D:\extractv3\heading_json\3_.json" --output "D:\extractv3\out\ketqua3"
+
+
+
+
+
+
+===4===
+python d_test.py --pdf "D:\extractv3\input\4_vietlehoang.pdf" --toc "D:\extractv3\Act\toc\4.txt" --out "D:\extractv3\heading_json\4_.json"
+
+python selected_heading_extractor.py --input "D:\extractv3\heading_json\4_.json" --output "D:\extractv3\out\ketqua4"
+
+
+===5===
+python d_test.py --pdf "D:\extractv3\input\5_thangkieuduc.pdf" --toc "D:\extractv3\Act\toc\5.txt" --out "D:\extractv3\heading_json\5_.json"
+
+python selected_heading_extractor.py --input "D:\extractv3\heading_json\5_.json" --output "D:\extractv3\out\ketqua5"
+
+==================
+
+
+
+
+
+python selected_pdf.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --json "D:\extractv3\heading_json\1_10.json" --out "D:\extractv3\out\1_6" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+
+đang chạy tốt với những file pdf :
+1. có số ở heading mục lục, heading thực tế là chương
+2. heading mục lục đúng với heading thực tế
+
+nên tôi chỉ cần bạn cải tiến để có thể chạy được với file pdf lệch kia thôi (có thể bổ sung thêm .
+
+
+
+# 1) Lưu patcher thành patch_toc_chapter_prefix.py
+# 2) Chạy:
+python xem.py --target "D:\extractv3\heading_joined_v3_.py"
+
+heading_joined_v3
+xem
+chanvcl
+sadboi
+heading_json
+heading_json_6
+heading_joined_v3.py
+heading_json_8
+heading_json_7c_4
+sadboi2.py
+heading_json_7
+funny.py
+sadv1
+fml.py
+doibuon.py
+d_test.py
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+python heading_json_7c_4.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --toc "D:\extractv3\Act\toc\1.txt" --out "D:\extractv3\heading_json\1_7c.json"
+
+python selected_pdf.py --pdf "D:\extractv3\input\1_letuanminh.pdf" --json "D:\extractv3\heading_json\1_7c.json" --out "D:\extractv3\out\1_7c" --legacy_top_origin top --fallback_page_edges --min_gap_pt 0.5
+
+
+
+
+
+
+
+
+
+3.4.1 Đăng nhập vào ứng dụng
+3.4.1 Đăng nhập vào ứng dụng
+3.4.1 Đăng nhập vào ứng dụng  
+3.4.1 Đăng nhập vào ứng dụng
+
+3.4.2 Đăng ký
+3.4.2 Đăng ký
+
+
+
+{"S_id": "S_003", 
+
+"s_id": "S_039", 
+
+"Steps": ["Người dùng chọn phim muốn đánh giá", "Người dùng không nhập đầy đủ thông tin đánh giá bắt buộc", "Người dùng ấn nút gửi đánh giá"], 
+
+"Title": "Người dùng đánh giá thiếu thông tin", 
+
+"UC_id": "Bảng 11: Ca sử dụng miêu tả cách một người dùng đánh giá một bộ phim", 
+
+"Precondition": "Người dùng đã đăng nhập và hệ thống có kết nối internet ổn định. Phim có sẵn trong hệ thống.", 
+
+"Expected Result": "Hệ thống báo lỗi và yêu cầu người dùng nhập đầy đủ thông tin"}
+
+
+
+
+{
+  "table_id": 1,
+  "description": "single",
+  "caption": "3.4.1 Đăng nhập vào ứng dụng",
+  "caption_bbox": {
+    "page": 1,
+    "x0": 108.02,
+    "x1": 282.59,
+    "top": 20.942330000000084,
+    "bottom": 34.98233000000005
+  },
+  "pages": {
+    "first": 1,
+    "last": 1,
+    "range": "1"
+  },
+  "rows": 9,
+  "columns": 2,
+  "data": [
+    {
+      "0": "Actor",
+      "1": "Users hoặc admin"
+    },
+    {
+      "0": "Use Case Name",
+      "1": "Đăng nhập vào ứng dụng."
+    },
+    {
+      "0": "Trigger",
+      "1": "Người dùng mở ứng dụng, chọn ‘Login’ ở màn hình giao diện"
+    },
+    {
+      "0": "Precondition",
+      "1": "Người dùng chưa đăng nhập vào hệ thống. \nNgười dùng phải có tài khoản trên hệ thống \nNgười dùng chưa đăng nhập \nChức năng đăng nhập là khả dụng"
+    },
+    {
+      "0": "Basic Path",
+      "1": "1. Người dùng nhập Email và Password rồi ấn ‘Log in’ để đăng \nnhập. \n2. Người dùng cũng có thể đăng nhập bằng tài khoản Google."
+    },
+    {
+      "0": "Alternative \nPaths",
+      "1": "Không"
+    },
+    {
+      "0": "Postcondition",
+      "1": "Nếu thông tin người dùng cung cấp là chính xác, hệ thống \nchuyến hướng người dùng đến trang ‘Home’. Nếu không, hiển \nthị thông báo với lỗi tương ứng."
+    },
+    {
+      "0": "Exception Paths",
+      "1": "1.  Người dùng nhập sai mật khẩu. \n2.  Người dùng quên mật khẩu, ấn chọn forgot password"
+    },
+    {
+      "0": "Other",
+      "1": "Không."
+    }
+  ]
+}
+================================================================================
+
+2025-11-28 23:08:07,845 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+
+→ [1/2] Gửi: table_001.json
+2025-11-28 23:08:08,832 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+   ✓ Nhận 4 case
+
+→ [2/2] Gửi: table_002.json
+2025-11-28 23:08:33,372 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+   ✓ Nhận 3 case
+
+
+
+
+   {"S_id": "S_003", "s_id": "S_007", "Steps": ["Người dùng nhấn chọn “Register” trên thanh điều hướng trên app", "Hệ thống điều hướng đến giao diện đăng ký", "Khách nhập thông tin đăng ký trùng với thông tin người dùng đã tồn tại", "Khách nhấn nút đăng ký"], "Title": "Thông tin đăng ký trùng với người dùng hiện có", "UC_id": "3.4.2 Đăng ký", "Precondition": "Người dùng chưa đăng nhập vào hệ thống. Chức năng đăng ký là khả dụng", "caption_bbox": {"x0": 108.02, "x1": 186.70591999999996, "top": 209.6926400000001, "page": 2, "bottom": 223.7326400000001}, "Expected Result": "Hệ thống hiện thông báo thông tin đăng ký bị trùng"}
+
+
+   {"S_id": "S_003", "s_id": "S_007", "Steps": ["Người dùng nhấn chọn “Register” trên thanh điều hướng trên app", "Hệ thống điều hướng đến giao diện đăng ký", "Người dùng nhập thông tin trùng với thông tin người dùng đã tồn tại và nhấn nút đăng ký", "Hệ thống kiểm tra và phát hiện thông tin trùng lặp"], "Title": "Thông tin đăng ký trùng với người dùng hiện có", "UC_id": "3.4.2 Đăng ký", "Precondition": "Người dùng chưa đăng nhập vào hệ thống. Chức năng đăng ký là khả dụng", "caption_bbox": {"x0": 108.02, "x1": 186.70591999999996, "top": 209.6926400000001, "page": 2, "bottom": 223.7326400000001}, "Expected Result": "Hệ thống hiển thị thông báo thông tin đăng ký trùng với người dùng hiện có"}
